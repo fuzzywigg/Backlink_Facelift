@@ -12,14 +12,14 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "hono": "^4.13.9"
+    "hono": "^4.13.23"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20260927.1",
-    "@types/node": "^22.20.4",
-    "@vitest/coverage-v8": "^5.0.2",
+    "@cloudflare/workers-types": "^5.20261128.1",
+    "@types/node": "^22.20.7",
+    "@vitest/coverage-v8": "^5.1.2",
     "typescript": "^5.7.0",
     "vitest": "^5.0.0",
-    "wrangler": "^4.142.0"
+    "wrangler": "^4.169.0"
   }
 }
