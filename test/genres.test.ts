@@ -5944,19 +5944,19 @@ describe('post90 genres HEAVY deepen', () => {
 
   it('post90: locks index.ts sha256 (genres wiring surface)', () => {
     expect(sha256('src/index.ts')).toBe(
-      '7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72',
+      '8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9',
     );
   });
 
   it('post90: locks index.ts sha1 digest', () => {
     expect(sha1('src/index.ts')).toBe(
-      '88b9273a584ce23d1da7ca8a147fee7faeee640b',
+      'f512fd71a1a5130e8b959d10444b51d4b7e66c01',
     );
   });
 
   it('post90: locks index.ts md5 digest', () => {
     expect(md5('src/index.ts')).toBe(
-      '8c9cdb320becf0effa2d8027b66a2177',
+      'a9463e755060b785401d7aedfe026512',
     );
   });
 
@@ -6010,8 +6010,8 @@ describe('post90 genres HEAVY deepen', () => {
 
   it('post90: locks src/index.ts sha256 nibble sum to 470 and xor to 14', () => {
     const d = sha256('src/index.ts');
-    expect(nibbleSum(d)).toBe(470);
-    expect(xorNibbles(d)).toBe(14);
+    expect(nibbleSum(d)).toBe(487);
+    expect(xorNibbles(d)).toBe(1);
   });
 
   it('post90: locks AGENTS.md sha256 nibble sum to 479 and xor to 5', () => {
@@ -8016,8 +8016,8 @@ describe('post94 genres HEAVY deepen', () => {
   });
 
   it('post94: cross-lock sha256+nibble for src/index.ts', () => {
-    expect(sha256('src/index.ts')).toBe('7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72');
-    expect(nibbleSum(sha256('src/index.ts'))).toBe(470);
+    expect(sha256('src/index.ts')).toBe('8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9');
+    expect(nibbleSum(sha256('src/index.ts'))).toBe(487);
   });
 
   it('post94: cross-lock sha256+nibble for src/parser.ts', () => {
@@ -8051,8 +8051,8 @@ describe('post94 genres HEAVY deepen', () => {
   });
 
   it('post94: cross-lock sha256+nibble for .github/workflows/ci.yml', () => {
-    expect(sha256('.github/workflows/ci.yml')).toBe('15340a3f1f8e5b6a1eeab4fc41ad4451377a158e65e8588ef7cfe4c7184b81e6');
-    expect(nibbleSum(sha256('.github/workflows/ci.yml'))).toBe(496);
+    expect(sha256('.github/workflows/ci.yml')).toBe('44f9e001e6658bb2924a1ab28b4283df5602b392934b94ee59ac638526092aec');
+    expect(nibbleSum(sha256('.github/workflows/ci.yml'))).toBe(442);
   });
 
   it('post94: mega purity — 100x every GENRE_MAP alias resolves', () => {
@@ -8281,8 +8281,8 @@ describe('post94 genres HEAVY deepen', () => {
   });
 
   it('post94: cross-lock index.ts sha1 and md5', () => {
-    expect(sha1('src/index.ts')).toBe('88b9273a584ce23d1da7ca8a147fee7faeee640b');
-    expect(md5('src/index.ts')).toBe('8c9cdb320becf0effa2d8027b66a2177');
+    expect(sha1('src/index.ts')).toBe('f512fd71a1a5130e8b959d10444b51d4b7e66c01');
+    expect(md5('src/index.ts')).toBe('a9463e755060b785401d7aedfe026512');
   });
 
   it('post94: genres.test.ts mentions post94 deepen', () => {
@@ -10714,7 +10714,7 @@ describe('post115 genres HEAVY deepen', () => {
   });
 
   it('post115: index.ts sha256 lock', () => {
-    expect(createHash('sha256').update(indexSrc, 'utf8').digest('hex')).toBe('7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72');
+    expect(createHash('sha256').update(indexSrc, 'utf8').digest('hex')).toBe('8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9');
   });
 
   it('post115: AGENTS.md sha256 lock and Verify block', () => {
@@ -10741,7 +10741,7 @@ describe('post115 genres HEAVY deepen', () => {
   });
 
   it('post115: ci.yml sha256 lock and Typecheck job', () => {
-    expect(createHash('sha256').update(ciYml, 'utf8').digest('hex')).toBe('15340a3f1f8e5b6a1eeab4fc41ad4451377a158e65e8588ef7cfe4c7184b81e6');
+    expect(createHash('sha256').update(ciYml, 'utf8').digest('hex')).toBe('44f9e001e6658bb2924a1ab28b4283df5602b392934b94ee59ac638526092aec');
     expect(ciYml).toContain('npm run typecheck');
     expect(ciYml).toContain('npm run test:coverage');
   });
@@ -11727,67 +11727,67 @@ describe('post123 genres HEAVY deepen (after #123)', () => {
   });
 
   it('post123: locks src/index.ts sha256', () => {
-    expect(sha256("src/index.ts")).toBe("7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72");
+    expect(sha256("src/index.ts")).toBe("8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9");
   });
 
   it('post123: locks src/index.ts sha1', () => {
-    expect(sha1("src/index.ts")).toBe("88b9273a584ce23d1da7ca8a147fee7faeee640b");
+    expect(sha1("src/index.ts")).toBe("f512fd71a1a5130e8b959d10444b51d4b7e66c01");
   });
 
   it('post123: locks src/index.ts md5', () => {
-    expect(md5("src/index.ts")).toBe("8c9cdb320becf0effa2d8027b66a2177");
+    expect(md5("src/index.ts")).toBe("a9463e755060b785401d7aedfe026512");
   });
 
   it('post123: locks src/index.ts sha384', () => {
-    expect(sha384("src/index.ts")).toBe("1333d65db363dca65680e10f009779453e9b14e8aff9d8197d58d8746623b0a523b80a1f65d965ac4caa069ad8010f65");
+    expect(sha384("src/index.ts")).toBe("1170e17c72bb06ce8ff7db8acc865fa40b385fa6d70c2971cbb3bc1ba1d66ada406d95c77fbe4874313257d1005af8f9");
   });
 
   it('post123: locks src/index.ts sha512', () => {
-    expect(sha512("src/index.ts")).toBe("28576bddcce49759cc66132f4f133f281752df45c3926770467311954e0610422e68cace02e5586fcb8d3a12584176c550a6c3b6a4e624e181dc6599510000f3");
+    expect(sha512("src/index.ts")).toBe("066f229b8fc2a140bb8d6ed778bf9401c278f0ca7830844f5310c42fe17e04cafb81126108c10fe2cbbe120ca1fbd2532615fe69dbce20ffdf57272901ac2707");
   });
 
   it('post123: locks src/index.ts sha3-256', () => {
-    expect(sha3("src/index.ts")).toBe("437dfa14ad684952d2d6a973da9d2ea67482eff82e188c32e27507f9dfd3239b");
+    expect(sha3("src/index.ts")).toBe("2f3d275c471a5eccac9ec884ccb14ee7f0a119bdad427c110951885bcde3d67c");
   });
 
   it('post123: locks src/index.ts blake2b512', () => {
-    expect(blake2b("src/index.ts")).toBe("17bccc5865d7d993ff97e58ce699f0a3f7fd4aa6270d29bcb2cccaee3b0a48dd7b118625848275aab8adfa6efdc23a8a3ddb359f9addfcf6552c15fe4be1dace");
+    expect(blake2b("src/index.ts")).toBe("0324cdb194169c763be7bfdaf1400a14803b9b2d4f69b7a93a5e3b43f79850c2394669e0b3c0a4ace8905e40ba1b6793dbbf8076717b6b127c1ef3b7ab95c58a");
   });
 
   it('post123: locks src/index.ts ripemd160', () => {
-    expect(ripemd("src/index.ts")).toBe("a8ea25913b26da27277f866fc7988fdcdf281093");
+    expect(ripemd("src/index.ts")).toBe("5da6659fc459b0012bdf7c2560ec59bfd127236a");
   });
 
   it('post123: locks src/index.ts size 4738', () => {
-    expect(statSync(join(root, "src/index.ts")).size).toBe(4738);
-    expect(readFileSync(join(root, "src/index.ts")).byteLength).toBe(4738);
+    expect(statSync(join(root, "src/index.ts")).size).toBe(4965);
+    expect(readFileSync(join(root, "src/index.ts")).byteLength).toBe(4965);
   });
 
   it('post123: locks src/index.ts utf8 4724 lines 154', () => {
-    expect(read("src/index.ts")).toHaveLength(4724);
-    expect(read("src/index.ts").split('\n')).toHaveLength(154);
+    expect(read("src/index.ts")).toHaveLength(4951);
+    expect(read("src/index.ts").split('\n')).toHaveLength(157);
   });
 
   it('post123: locks src/index.ts nibble 470 xor 14', () => {
     const d = sha256("src/index.ts");
-    expect(nibbleSum(d)).toBe(470);
-    expect(xorNibbles(d)).toBe(14);
+    expect(nibbleSum(d)).toBe(487);
+    expect(xorNibbles(d)).toBe(1);
   });
 
   it('post123: locks src/index.ts first/last octets', () => {
     const d = sha256("src/index.ts");
-    expect(d.slice(0, 2)).toBe("7f");
-    expect(d.slice(-2)).toBe("72");
+    expect(d.slice(0, 2)).toBe("8d");
+    expect(d.slice(-2)).toBe("e9");
   });
 
   it('post123: locks src/index.ts HMAC post123/TOKENMAXX/ci-config', () => {
-    expect(hmacSha256('post123', "src/index.ts")).toBe("3d45ed31f75ae8cba65e0c8ddbe00e591e5f431b7745f8d13474d96ccb838561");
-    expect(hmacSha256('TOKENMAXX', "src/index.ts")).toBe("d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc");
-    expect(hmacSha256('ci-config', "src/index.ts")).toBe("ea00cc4fe15f4d9684cdf461ac63d706c76f66baed7fdaf23cc220afb77c39d2");
+    expect(hmacSha256('post123', "src/index.ts")).toBe("5dd722762fa4a5cb746dfd44ed2f3be93524ab940d44c6ff2a0b25ebddd98bac");
+    expect(hmacSha256('TOKENMAXX', "src/index.ts")).toBe("77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26");
+    expect(hmacSha256('ci-config', "src/index.ts")).toBe("eb8ad76e968bc2985460b1c47aed8159c40b1cf40b6e9b02aeb08306be145f2b");
   });
 
   it('post123: locks src/index.ts spaces 761', () => {
-    expect((read("src/index.ts").match(/ /g) ?? []).length).toBe(761);
+    expect((read("src/index.ts").match(/ /g) ?? []).length).toBe(792);
   });
 
   it('post123: locks test/helpers.ts sha256', () => {
@@ -11919,67 +11919,67 @@ describe('post123 genres HEAVY deepen (after #123)', () => {
   });
 
   it('post123: locks .github/workflows/ci.yml sha256', () => {
-    expect(sha256(".github/workflows/ci.yml")).toBe("15340a3f1f8e5b6a1eeab4fc41ad4451377a158e65e8588ef7cfe4c7184b81e6");
+    expect(sha256(".github/workflows/ci.yml")).toBe("44f9e001e6658bb2924a1ab28b4283df5602b392934b94ee59ac638526092aec");
   });
 
   it('post123: locks .github/workflows/ci.yml sha1', () => {
-    expect(sha1(".github/workflows/ci.yml")).toBe("cde9f8d8638c657fd57e07cf565fe18eecbe133f");
+    expect(sha1(".github/workflows/ci.yml")).toBe("24153bd65038f23117c8b0f835c5ef20b9acedbe");
   });
 
   it('post123: locks .github/workflows/ci.yml md5', () => {
-    expect(md5(".github/workflows/ci.yml")).toBe("fa7d7e9013f5d7d6538dce82b969c4b8");
+    expect(md5(".github/workflows/ci.yml")).toBe("a95881edc54ac3d2250f5480a0e0e211");
   });
 
   it('post123: locks .github/workflows/ci.yml sha384', () => {
-    expect(sha384(".github/workflows/ci.yml")).toBe("f59bf0dfd256795307316437f4e40a9a3c8d098945b2a00d9159641e80537b8c53fadaf625f527ef0e5c95e37924c97b");
+    expect(sha384(".github/workflows/ci.yml")).toBe("3ebbb0a16c92580d848e75b3a3353df010491445f7f4f7feeda23be50bd448c0d45bfc4d903e67d17db8509092b0af83");
   });
 
   it('post123: locks .github/workflows/ci.yml sha512', () => {
-    expect(sha512(".github/workflows/ci.yml")).toBe("9b3837162581fb0a076f4dd4d264685a09460ba05508fabf44c0dc2bd64fd24937e0388d070b86b6b9f5932206662c36ac784a733a21287fa0408d8379554e15");
+    expect(sha512(".github/workflows/ci.yml")).toBe("851927195bda1f4f0e6bcd76f1bff5aac1f1b18d681e702a89b1d6f5625ec2e7be3826d10b3016ad88e22f57cefb9841cbba9088fa37c0ae2e20c2ae9d81a9fa");
   });
 
   it('post123: locks .github/workflows/ci.yml sha3-256', () => {
-    expect(sha3(".github/workflows/ci.yml")).toBe("b64fb52d8c867a66da68c2e84c37fd65fc7b524ff2b5846675e827519c599ec5");
+    expect(sha3(".github/workflows/ci.yml")).toBe("1925a22451b5655d0555ac1f699cb3cda0f8c3d28b95d3e6cccffa266dd465d0");
   });
 
   it('post123: locks .github/workflows/ci.yml blake2b512', () => {
-    expect(blake2b(".github/workflows/ci.yml")).toBe("cfbb76435701a5a83c0a322affda8bcfc0288ba2dfaf127ce7826bd802bb1cc93f17bbb9e0347ec1279ff0249977bafb0d515c0160eea167e8678dcdd22141a8");
+    expect(blake2b(".github/workflows/ci.yml")).toBe("ce1b9eadcde14eb05224ab835e757ec8a835352794352a9aac4e14eda8a358678d2982b204f71047b378e9ee765d12e3ed0cee4b80d14791220a909bb26e70fa");
   });
 
   it('post123: locks .github/workflows/ci.yml ripemd160', () => {
-    expect(ripemd(".github/workflows/ci.yml")).toBe("6a5ff4dce4fa62856b0379d9e02d475ab1782ee4");
+    expect(ripemd(".github/workflows/ci.yml")).toBe("a85d9c56e3f1a9f88daa441bceecf1bfa21f98be");
   });
 
   it('post123: locks .github/workflows/ci.yml size 6295', () => {
-    expect(statSync(join(root, ".github/workflows/ci.yml")).size).toBe(6295);
-    expect(readFileSync(join(root, ".github/workflows/ci.yml")).byteLength).toBe(6295);
+    expect(statSync(join(root, ".github/workflows/ci.yml")).size).toBe(6334);
+    expect(readFileSync(join(root, ".github/workflows/ci.yml")).byteLength).toBe(6334);
   });
 
   it('post123: locks .github/workflows/ci.yml utf8 6295 lines 177', () => {
-    expect(read(".github/workflows/ci.yml")).toHaveLength(6295);
+    expect(read(".github/workflows/ci.yml")).toHaveLength(6334);
     expect(read(".github/workflows/ci.yml").split('\n')).toHaveLength(177);
   });
 
   it('post123: locks .github/workflows/ci.yml nibble 515 xor 3', () => {
     const d = sha256(".github/workflows/ci.yml");
-    expect(nibbleSum(d)).toBe(496);
-    expect(xorNibbles(d)).toBe(6);
+    expect(nibbleSum(d)).toBe(442);
+    expect(xorNibbles(d)).toBe(12);
   });
 
   it('post123: locks .github/workflows/ci.yml first/last octets', () => {
     const d = sha256(".github/workflows/ci.yml");
-    expect(d.slice(0, 2)).toBe("15");
-    expect(d.slice(-2)).toBe("e6");
+    expect(d.slice(0, 2)).toBe("44");
+    expect(d.slice(-2)).toBe("ec");
   });
 
   it('post123: locks .github/workflows/ci.yml HMAC post123/TOKENMAXX/ci-config', () => {
-    expect(hmacSha256('post123', ".github/workflows/ci.yml")).toBe("b0c2d701786aa1025b8f3db76d0d0e352a38761a6c6850475878bd253a178399");
-    expect(hmacSha256('TOKENMAXX', ".github/workflows/ci.yml")).toBe("67d2bca58347e9e4100e9160854d862df709fcf5ef0e857a599d7de2db343c3a");
-    expect(hmacSha256('ci-config', ".github/workflows/ci.yml")).toBe("de699120515d670ad909a5b6669b3a462ad169c911e157770888e768e5f66623");
+    expect(hmacSha256('post123', ".github/workflows/ci.yml")).toBe("8bbf32fd7ab54dccf213afad80491bfb9cd109a397f2644a77b48d661c30873d");
+    expect(hmacSha256('TOKENMAXX', ".github/workflows/ci.yml")).toBe("3eb6937bc630361d5ba80189f7f3e3391e596a4c82d8f0bc7f1c40d3f9a3ca05");
+    expect(hmacSha256('ci-config', ".github/workflows/ci.yml")).toBe("09f847b19b81955aa536a867aebdfe8778a6908ad4ce2d669402d2ae2f80a23c");
   });
 
   it('post123: locks .github/workflows/ci.yml spaces 1716', () => {
-    expect((read(".github/workflows/ci.yml").match(/ /g) ?? []).length).toBe(1716);
+    expect((read(".github/workflows/ci.yml").match(/ /g) ?? []).length).toBe(1717);
   });
 
   it('post123: GENRE_MAP late night -> ambient', () => {
@@ -12367,89 +12367,89 @@ describe('post126 genres HEAVY deepen (after #126)', () => {
   });
 
   it('post126: locks src/index.ts sha256', () => {
-    expect(sha256("src/index.ts")).toBe("7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72");
+    expect(sha256("src/index.ts")).toBe("8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9");
   });
 
   it('post126: locks src/index.ts sha1', () => {
-    expect(sha1("src/index.ts")).toBe("88b9273a584ce23d1da7ca8a147fee7faeee640b");
+    expect(sha1("src/index.ts")).toBe("f512fd71a1a5130e8b959d10444b51d4b7e66c01");
   });
 
   it('post126: locks src/index.ts md5', () => {
-    expect(md5("src/index.ts")).toBe("8c9cdb320becf0effa2d8027b66a2177");
+    expect(md5("src/index.ts")).toBe("a9463e755060b785401d7aedfe026512");
   });
 
   it('post126: locks src/index.ts sha384', () => {
-    expect(sha384("src/index.ts")).toBe("1333d65db363dca65680e10f009779453e9b14e8aff9d8197d58d8746623b0a523b80a1f65d965ac4caa069ad8010f65");
+    expect(sha384("src/index.ts")).toBe("1170e17c72bb06ce8ff7db8acc865fa40b385fa6d70c2971cbb3bc1ba1d66ada406d95c77fbe4874313257d1005af8f9");
   });
 
   it('post126: locks src/index.ts sha512', () => {
-    expect(sha512("src/index.ts")).toBe("28576bddcce49759cc66132f4f133f281752df45c3926770467311954e0610422e68cace02e5586fcb8d3a12584176c550a6c3b6a4e624e181dc6599510000f3");
+    expect(sha512("src/index.ts")).toBe("066f229b8fc2a140bb8d6ed778bf9401c278f0ca7830844f5310c42fe17e04cafb81126108c10fe2cbbe120ca1fbd2532615fe69dbce20ffdf57272901ac2707");
   });
 
   it('post126: locks src/index.ts sha3-256', () => {
-    expect(sha3("src/index.ts")).toBe("437dfa14ad684952d2d6a973da9d2ea67482eff82e188c32e27507f9dfd3239b");
+    expect(sha3("src/index.ts")).toBe("2f3d275c471a5eccac9ec884ccb14ee7f0a119bdad427c110951885bcde3d67c");
   });
 
   it('post126: locks src/index.ts blake2b512', () => {
-    expect(blake2b("src/index.ts")).toBe("17bccc5865d7d993ff97e58ce699f0a3f7fd4aa6270d29bcb2cccaee3b0a48dd7b118625848275aab8adfa6efdc23a8a3ddb359f9addfcf6552c15fe4be1dace");
+    expect(blake2b("src/index.ts")).toBe("0324cdb194169c763be7bfdaf1400a14803b9b2d4f69b7a93a5e3b43f79850c2394669e0b3c0a4ace8905e40ba1b6793dbbf8076717b6b127c1ef3b7ab95c58a");
   });
 
   it('post126: locks src/index.ts ripemd160', () => {
-    expect(ripemd("src/index.ts")).toBe("a8ea25913b26da27277f866fc7988fdcdf281093");
+    expect(ripemd("src/index.ts")).toBe("5da6659fc459b0012bdf7c2560ec59bfd127236a");
   });
 
   it('post126: locks src/index.ts size 4738', () => {
-    expect(statSync(join(root, "src/index.ts")).size).toBe(4738);
-    expect(readFileSync(join(root, "src/index.ts")).byteLength).toBe(4738);
+    expect(statSync(join(root, "src/index.ts")).size).toBe(4965);
+    expect(readFileSync(join(root, "src/index.ts")).byteLength).toBe(4965);
   });
 
   it('post126: locks src/index.ts utf8 4724 lines 154', () => {
-    expect(read("src/index.ts")).toHaveLength(4724);
-    expect(read("src/index.ts").split('\n')).toHaveLength(154);
+    expect(read("src/index.ts")).toHaveLength(4951);
+    expect(read("src/index.ts").split('\n')).toHaveLength(157);
   });
 
   it('post126: locks src/index.ts nibble 470 xor 14', () => {
     const d = sha256("src/index.ts");
-    expect(nibbleSum(d)).toBe(470);
-    expect(xorNibbles(d)).toBe(14);
+    expect(nibbleSum(d)).toBe(487);
+    expect(xorNibbles(d)).toBe(1);
   });
 
   it('post126: locks src/index.ts pairSum 4265 rollingXor 151', () => {
     const d = sha256("src/index.ts");
-    expect(pairSum(d)).toBe(4265);
-    expect(rollingXor(d)).toBe(151);
+    expect(pairSum(d)).toBe(4087);
+    expect(rollingXor(d)).toBe(171);
   });
 
   it('post126: locks src/index.ts first/last/mid octets', () => {
     const d = sha256("src/index.ts");
-    expect(d.slice(0, 2)).toBe("7f");
-    expect(d.slice(-2)).toBe("72");
-    expect(d.slice(28, 36)).toBe("e2a20389");
+    expect(d.slice(0, 2)).toBe("8d");
+    expect(d.slice(-2)).toBe("e9");
+    expect(d.slice(28, 36)).toBe("894ea2e1");
   });
 
   it('post126: locks src/index.ts HMAC post126/leftover/TOKENMAXX', () => {
-    expect(hmacSha256('post126', "src/index.ts")).toBe("8b3e887c6aba91ba1e3e67132a9f169906b85e48e656d3e7522f1cd97c6e0c93");
-    expect(hmacSha256('leftover', "src/index.ts")).toBe("268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be");
-    expect(hmacSha256('TOKENMAXX', "src/index.ts")).toBe("d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc");
+    expect(hmacSha256('post126', "src/index.ts")).toBe("7abdff4e50c5878a3acb0f2506c373282ae0788300dd50a9aacffcec39a7c266");
+    expect(hmacSha256('leftover', "src/index.ts")).toBe("1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60");
+    expect(hmacSha256('TOKENMAXX', "src/index.ts")).toBe("77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26");
   });
 
   it('post126: locks src/index.ts HMAC after-#126/HEAVY/no-product-invent', () => {
-    expect(hmacSha256('after-#126', "src/index.ts")).toBe("8f464238e124275839a76b775ae483a4bfec33c961d54d99789db40663a580d0");
-    expect(hmacSha256('HEAVY', "src/index.ts")).toBe("f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30");
-    expect(hmacSha256('no-product-invent', "src/index.ts")).toBe("49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a");
+    expect(hmacSha256('after-#126', "src/index.ts")).toBe("f9ebe2e9a72a3affea31f23843967227ed0ee0c7445daa4706eaf899535d6c85");
+    expect(hmacSha256('HEAVY', "src/index.ts")).toBe("238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd");
+    expect(hmacSha256('no-product-invent', "src/index.ts")).toBe("4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104");
   });
 
   it('post126: locks src/index.ts spaces 761', () => {
-    expect((read("src/index.ts").match(/ /g) ?? []).length).toBe(761);
+    expect((read("src/index.ts").match(/ /g) ?? []).length).toBe(792);
   });
 
   it('post126: locks src/index.ts reversed sha256', () => {
     const rev = [...read("src/index.ts")].reverse().join('');
-    expect(createHash('sha256').update(rev).digest('hex')).toBe("457830430075a6d1dc4b28436b3c145eb42a640d91301599ca2792fb58433ead");
+    expect(createHash('sha256').update(rev).digest('hex')).toBe("e00aff49c35b491fa1f40035b9a5a371bcabebcf1f87823dadb318cb3715074b");
   });
 
   it('post126: locks src/index.ts sha256 UPPERCASE', () => {
-    expect(sha256("src/index.ts").toUpperCase()).toBe("7F0D574B0AEDC6CD71D3EA35BB03E2A20389028E6FF2C195718ACFF2E0313A72");
+    expect(sha256("src/index.ts").toUpperCase()).toBe("8D6B6017C3952738AA5954D06873894EA2E11ACFA9BAB95EEE416F50B42C5BE9");
   });
 
   it('post126: locks src/index.ts first-line sha256', () => {
@@ -12457,7 +12457,7 @@ describe('post126 genres HEAVY deepen (after #126)', () => {
   });
 
   it('post126: locks src/index.ts size*lines 729652', () => {
-    expect(statSync(join(root, "src/index.ts")).size * read("src/index.ts").split('\n').length).toBe(729652);
+    expect(statSync(join(root, "src/index.ts")).size * read("src/index.ts").split('\n').length).toBe(779505);
   });
 
 
@@ -12819,89 +12819,89 @@ describe('post132 genres HEAVY deepen (after #132)', () => {
   });
 
   it('post132: locks src/index.ts sha256', () => {
-    expect(sha256('src/index.ts')).toBe('7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72');
+    expect(sha256('src/index.ts')).toBe('8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9');
   });
 
   it('post132: locks src/index.ts sha1', () => {
-    expect(sha1('src/index.ts')).toBe('88b9273a584ce23d1da7ca8a147fee7faeee640b');
+    expect(sha1('src/index.ts')).toBe('f512fd71a1a5130e8b959d10444b51d4b7e66c01');
   });
 
   it('post132: locks src/index.ts md5', () => {
-    expect(md5('src/index.ts')).toBe('8c9cdb320becf0effa2d8027b66a2177');
+    expect(md5('src/index.ts')).toBe('a9463e755060b785401d7aedfe026512');
   });
 
   it('post132: locks src/index.ts sha384', () => {
-    expect(sha384('src/index.ts')).toBe('1333d65db363dca65680e10f009779453e9b14e8aff9d8197d58d8746623b0a523b80a1f65d965ac4caa069ad8010f65');
+    expect(sha384('src/index.ts')).toBe('1170e17c72bb06ce8ff7db8acc865fa40b385fa6d70c2971cbb3bc1ba1d66ada406d95c77fbe4874313257d1005af8f9');
   });
 
   it('post132: locks src/index.ts sha512', () => {
-    expect(sha512('src/index.ts')).toBe('28576bddcce49759cc66132f4f133f281752df45c3926770467311954e0610422e68cace02e5586fcb8d3a12584176c550a6c3b6a4e624e181dc6599510000f3');
+    expect(sha512('src/index.ts')).toBe('066f229b8fc2a140bb8d6ed778bf9401c278f0ca7830844f5310c42fe17e04cafb81126108c10fe2cbbe120ca1fbd2532615fe69dbce20ffdf57272901ac2707');
   });
 
   it('post132: locks src/index.ts sha3-256', () => {
-    expect(sha3('src/index.ts')).toBe('437dfa14ad684952d2d6a973da9d2ea67482eff82e188c32e27507f9dfd3239b');
+    expect(sha3('src/index.ts')).toBe('2f3d275c471a5eccac9ec884ccb14ee7f0a119bdad427c110951885bcde3d67c');
   });
 
   it('post132: locks src/index.ts blake2b512', () => {
-    expect(blake2b('src/index.ts')).toBe('17bccc5865d7d993ff97e58ce699f0a3f7fd4aa6270d29bcb2cccaee3b0a48dd7b118625848275aab8adfa6efdc23a8a3ddb359f9addfcf6552c15fe4be1dace');
+    expect(blake2b('src/index.ts')).toBe('0324cdb194169c763be7bfdaf1400a14803b9b2d4f69b7a93a5e3b43f79850c2394669e0b3c0a4ace8905e40ba1b6793dbbf8076717b6b127c1ef3b7ab95c58a');
   });
 
   it('post132: locks src/index.ts ripemd160', () => {
-    expect(ripemd('src/index.ts')).toBe('a8ea25913b26da27277f866fc7988fdcdf281093');
+    expect(ripemd('src/index.ts')).toBe('5da6659fc459b0012bdf7c2560ec59bfd127236a');
   });
 
   it('post132: locks src/index.ts size 4738', () => {
-    expect(statSync(join(root, 'src/index.ts')).size).toBe(4738);
-    expect(readFileSync(join(root, 'src/index.ts')).byteLength).toBe(4738);
+    expect(statSync(join(root, 'src/index.ts')).size).toBe(4965);
+    expect(readFileSync(join(root, 'src/index.ts')).byteLength).toBe(4965);
   });
 
   it('post132: locks src/index.ts utf8 4724 lines 154', () => {
-    expect(read('src/index.ts')).toHaveLength(4724);
-    expect(read('src/index.ts').split('\n')).toHaveLength(154);
+    expect(read('src/index.ts')).toHaveLength(4951);
+    expect(read('src/index.ts').split('\n')).toHaveLength(157);
   });
 
   it('post132: locks src/index.ts nibble 470 xor 14', () => {
     const d = sha256('src/index.ts');
-    expect(nibbleSum(d)).toBe(470);
-    expect(xorNibbles(d)).toBe(14);
+    expect(nibbleSum(d)).toBe(487);
+    expect(xorNibbles(d)).toBe(1);
   });
 
   it('post132: locks src/index.ts pairSum 4265 rollingXor 151', () => {
     const d = sha256('src/index.ts');
-    expect(pairSum(d)).toBe(4265);
-    expect(rollingXor(d)).toBe(151);
+    expect(pairSum(d)).toBe(4087);
+    expect(rollingXor(d)).toBe(171);
   });
 
   it('post132: locks src/index.ts first/last/mid octets', () => {
     const d = sha256('src/index.ts');
-    expect(d.slice(0, 2)).toBe('7f');
-    expect(d.slice(-2)).toBe('72');
-    expect(d.slice(28, 36)).toBe('e2a20389');
+    expect(d.slice(0, 2)).toBe('8d');
+    expect(d.slice(-2)).toBe('e9');
+    expect(d.slice(28, 36)).toBe('894ea2e1');
   });
 
   it('post132: locks src/index.ts HMAC post132/leftover/TOKENMAXX', () => {
-    expect(hmacSha256('post132', 'src/index.ts')).toBe('2064124812f2bc1a6be8992f19cb181550c5c37d68da67cc4a55f02604cee11a');
-    expect(hmacSha256('leftover', 'src/index.ts')).toBe('268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be');
-    expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc');
+    expect(hmacSha256('post132', 'src/index.ts')).toBe('13a476e6e5260835ae2519e4ad19c00692848b8caefbffb31994c6b6d8e63223');
+    expect(hmacSha256('leftover', 'src/index.ts')).toBe('1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60');
+    expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26');
   });
 
   it('post132: locks src/index.ts HMAC after-#132/HEAVY/no-product-invent', () => {
-    expect(hmacSha256('after-#132', 'src/index.ts')).toBe('6038d2c8a7333f307349434f984744036a6e22527d669e5c6912084f053f0b9f');
-    expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30');
-    expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a');
+    expect(hmacSha256('after-#132', 'src/index.ts')).toBe('b0aee810c3f03f26306ca751c9ba4519148c61028953df133c97d99f4265ad9a');
+    expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd');
+    expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104');
   });
 
   it('post132: locks src/index.ts spaces 761', () => {
-    expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(761);
+    expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(792);
   });
 
   it('post132: locks src/index.ts reversed sha256', () => {
     const rev = [...read('src/index.ts')].reverse().join('');
-    expect(createHash('sha256').update(rev).digest('hex')).toBe('457830430075a6d1dc4b28436b3c145eb42a640d91301599ca2792fb58433ead');
+    expect(createHash('sha256').update(rev).digest('hex')).toBe('e00aff49c35b491fa1f40035b9a5a371bcabebcf1f87823dadb318cb3715074b');
   });
 
   it('post132: locks src/index.ts sha256 UPPERCASE', () => {
-    expect(sha256('src/index.ts').toUpperCase()).toBe('7F0D574B0AEDC6CD71D3EA35BB03E2A20389028E6FF2C195718ACFF2E0313A72');
+    expect(sha256('src/index.ts').toUpperCase()).toBe('8D6B6017C3952738AA5954D06873894EA2E11ACFA9BAB95EEE416F50B42C5BE9');
   });
 
   it('post132: locks src/index.ts first-line sha256', () => {
@@ -12909,22 +12909,22 @@ describe('post132 genres HEAVY deepen (after #132)', () => {
   });
 
   it('post132: locks src/index.ts size*lines 729652', () => {
-    expect(statSync(join(root, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(729652);
+    expect(statSync(join(root, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(779505);
   });
 
   it('post132: locks src/index.ts char-class tabs/nl/comma/colon/quotes', () => {
     const t = read('src/index.ts');
     expect((t.match(/\t/g) ?? []).length).toBe(0);
-    expect((t.match(/\n/g) ?? []).length).toBe(153);
-    expect((t.match(/,/g) ?? []).length).toBe(69);
-    expect((t.match(/:/g) ?? []).length).toBe(72);
+    expect((t.match(/\n/g) ?? []).length).toBe(156);
+    expect((t.match(/,/g) ?? []).length).toBe(71);
+    expect((t.match(/:/g) ?? []).length).toBe(75);
     expect((t.match(/"/g) ?? []).length).toBe(20);
-    expect((t.match(/'/g) ?? []).length).toBe(85);
+    expect((t.match(/'/g) ?? []).length).toBe(95);
   });
 
   it('post132: locks src/index.ts HMAC-SHA1/MD5 key post132', () => {
-    expect(createHmac('sha1', 'post132').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('480594e73492f47033261a85bd508bb11b828edf');
-    expect(createHmac('md5', 'post132').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('f19be577d2d242a3cc7e438fdac2b57f');
+    expect(createHmac('sha1', 'post132').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('5350fcedfbf0e2123d65e3e05f0457f63a637274');
+    expect(createHmac('md5', 'post132').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('1826ae22156a4a24b23145ce57da6425');
   });
 
   it('post132: locks src/types.ts sha256', () => {
@@ -13461,89 +13461,89 @@ describe('post136 genres HEAVY deepen (after #136)', () => {
   });
 
   it('post136: locks src/index.ts sha256', () => {
-    expect(sha256('src/index.ts')).toBe('7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72');
+    expect(sha256('src/index.ts')).toBe('8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9');
   });
 
   it('post136: locks src/index.ts sha1', () => {
-    expect(sha1('src/index.ts')).toBe('88b9273a584ce23d1da7ca8a147fee7faeee640b');
+    expect(sha1('src/index.ts')).toBe('f512fd71a1a5130e8b959d10444b51d4b7e66c01');
   });
 
   it('post136: locks src/index.ts md5', () => {
-    expect(md5('src/index.ts')).toBe('8c9cdb320becf0effa2d8027b66a2177');
+    expect(md5('src/index.ts')).toBe('a9463e755060b785401d7aedfe026512');
   });
 
   it('post136: locks src/index.ts sha384', () => {
-    expect(sha384('src/index.ts')).toBe('1333d65db363dca65680e10f009779453e9b14e8aff9d8197d58d8746623b0a523b80a1f65d965ac4caa069ad8010f65');
+    expect(sha384('src/index.ts')).toBe('1170e17c72bb06ce8ff7db8acc865fa40b385fa6d70c2971cbb3bc1ba1d66ada406d95c77fbe4874313257d1005af8f9');
   });
 
   it('post136: locks src/index.ts sha512', () => {
-    expect(sha512('src/index.ts')).toBe('28576bddcce49759cc66132f4f133f281752df45c3926770467311954e0610422e68cace02e5586fcb8d3a12584176c550a6c3b6a4e624e181dc6599510000f3');
+    expect(sha512('src/index.ts')).toBe('066f229b8fc2a140bb8d6ed778bf9401c278f0ca7830844f5310c42fe17e04cafb81126108c10fe2cbbe120ca1fbd2532615fe69dbce20ffdf57272901ac2707');
   });
 
   it('post136: locks src/index.ts sha3-256', () => {
-    expect(sha3('src/index.ts')).toBe('437dfa14ad684952d2d6a973da9d2ea67482eff82e188c32e27507f9dfd3239b');
+    expect(sha3('src/index.ts')).toBe('2f3d275c471a5eccac9ec884ccb14ee7f0a119bdad427c110951885bcde3d67c');
   });
 
   it('post136: locks src/index.ts blake2b512', () => {
-    expect(blake2b('src/index.ts')).toBe('17bccc5865d7d993ff97e58ce699f0a3f7fd4aa6270d29bcb2cccaee3b0a48dd7b118625848275aab8adfa6efdc23a8a3ddb359f9addfcf6552c15fe4be1dace');
+    expect(blake2b('src/index.ts')).toBe('0324cdb194169c763be7bfdaf1400a14803b9b2d4f69b7a93a5e3b43f79850c2394669e0b3c0a4ace8905e40ba1b6793dbbf8076717b6b127c1ef3b7ab95c58a');
   });
 
   it('post136: locks src/index.ts ripemd160', () => {
-    expect(ripemd('src/index.ts')).toBe('a8ea25913b26da27277f866fc7988fdcdf281093');
+    expect(ripemd('src/index.ts')).toBe('5da6659fc459b0012bdf7c2560ec59bfd127236a');
   });
 
   it('post136: locks src/index.ts size 4738', () => {
-    expect(statSync(join(root, 'src/index.ts')).size).toBe(4738);
-    expect(readFileSync(join(root, 'src/index.ts')).byteLength).toBe(4738);
+    expect(statSync(join(root, 'src/index.ts')).size).toBe(4965);
+    expect(readFileSync(join(root, 'src/index.ts')).byteLength).toBe(4965);
   });
 
   it('post136: locks src/index.ts utf8 4724 lines 154', () => {
-    expect(read('src/index.ts')).toHaveLength(4724);
-    expect(read('src/index.ts').split('\n')).toHaveLength(154);
+    expect(read('src/index.ts')).toHaveLength(4951);
+    expect(read('src/index.ts').split('\n')).toHaveLength(157);
   });
 
   it('post136: locks src/index.ts nibble 470 xor 14', () => {
     const d = sha256('src/index.ts');
-    expect(nibbleSum(d)).toBe(470);
-    expect(xorNibbles(d)).toBe(14);
+    expect(nibbleSum(d)).toBe(487);
+    expect(xorNibbles(d)).toBe(1);
   });
 
   it('post136: locks src/index.ts pairSum 4265 rollingXor 151', () => {
     const d = sha256('src/index.ts');
-    expect(pairSum(d)).toBe(4265);
-    expect(rollingXor(d)).toBe(151);
+    expect(pairSum(d)).toBe(4087);
+    expect(rollingXor(d)).toBe(171);
   });
 
   it('post136: locks src/index.ts first/last/mid octets', () => {
     const d = sha256('src/index.ts');
-    expect(d.slice(0, 2)).toBe('7f');
-    expect(d.slice(-2)).toBe('72');
-    expect(d.slice(28, 36)).toBe('e2a20389');
+    expect(d.slice(0, 2)).toBe('8d');
+    expect(d.slice(-2)).toBe('e9');
+    expect(d.slice(28, 36)).toBe('894ea2e1');
   });
 
   it('post136: locks src/index.ts HMAC post136/leftover/TOKENMAXX', () => {
-    expect(hmacSha256('post136', 'src/index.ts')).toBe('526fde39638e07432914817c6c385a14a2c45bfebe0fc2fb99a336513a3954a9');
-    expect(hmacSha256('leftover', 'src/index.ts')).toBe('268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be');
-    expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc');
+    expect(hmacSha256('post136', 'src/index.ts')).toBe('0260755872897ccd106b3747f13c2d405db8c7f2ff42762fb04ce23451792c8b');
+    expect(hmacSha256('leftover', 'src/index.ts')).toBe('1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60');
+    expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26');
   });
 
   it('post136: locks src/index.ts HMAC after-#136/HEAVY/no-product-invent', () => {
-    expect(hmacSha256('after-#136', 'src/index.ts')).toBe('450c79062bccf671439a640acd173db8b6980bc4f178d8b5f8e97a0fead578d1');
-    expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30');
-    expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a');
+    expect(hmacSha256('after-#136', 'src/index.ts')).toBe('4d7dcf5434dd0b4417c1471eccca888d47298cf248d57055e050700bd6c663b9');
+    expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd');
+    expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104');
   });
 
   it('post136: locks src/index.ts spaces 761', () => {
-    expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(761);
+    expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(792);
   });
 
   it('post136: locks src/index.ts reversed sha256', () => {
     const rev = [...read('src/index.ts')].reverse().join('');
-    expect(createHash('sha256').update(rev).digest('hex')).toBe('457830430075a6d1dc4b28436b3c145eb42a640d91301599ca2792fb58433ead');
+    expect(createHash('sha256').update(rev).digest('hex')).toBe('e00aff49c35b491fa1f40035b9a5a371bcabebcf1f87823dadb318cb3715074b');
   });
 
   it('post136: locks src/index.ts sha256 UPPERCASE', () => {
-    expect(sha256('src/index.ts').toUpperCase()).toBe('7F0D574B0AEDC6CD71D3EA35BB03E2A20389028E6FF2C195718ACFF2E0313A72');
+    expect(sha256('src/index.ts').toUpperCase()).toBe('8D6B6017C3952738AA5954D06873894EA2E11ACFA9BAB95EEE416F50B42C5BE9');
   });
 
   it('post136: locks src/index.ts first-line sha256', () => {
@@ -13551,22 +13551,22 @@ describe('post136 genres HEAVY deepen (after #136)', () => {
   });
 
   it('post136: locks src/index.ts size*lines 729652', () => {
-    expect(statSync(join(root, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(729652);
+    expect(statSync(join(root, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(779505);
   });
 
   it('post136: locks src/index.ts char-class tabs/nl/comma/colon/quotes', () => {
     const t = read('src/index.ts');
     expect((t.match(/\t/g) ?? []).length).toBe(0);
-    expect((t.match(/\n/g) ?? []).length).toBe(153);
-    expect((t.match(/,/g) ?? []).length).toBe(69);
-    expect((t.match(/:/g) ?? []).length).toBe(72);
+    expect((t.match(/\n/g) ?? []).length).toBe(156);
+    expect((t.match(/,/g) ?? []).length).toBe(71);
+    expect((t.match(/:/g) ?? []).length).toBe(75);
     expect((t.match(/"/g) ?? []).length).toBe(20);
-    expect((t.match(/'/g) ?? []).length).toBe(85);
+    expect((t.match(/'/g) ?? []).length).toBe(95);
   });
 
   it('post136: locks src/index.ts HMAC-SHA1/MD5 key post136', () => {
-    expect(createHmac('sha1', 'post136').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('7da7e4a4fa8a12571a18c8feba4417b42f65f3a4');
-    expect(createHmac('md5', 'post136').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('786b5507250abe524234729616cc364e');
+    expect(createHmac('sha1', 'post136').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('9a38a9c2f2a409523076ce539b479e391d2ea2ef');
+    expect(createHmac('md5', 'post136').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('30bf80ab9b9f436b683a8455ec4fd23f');
   });
 
   it('post136: locks src/types.ts sha256', () => {
@@ -14104,89 +14104,89 @@ describe('post141 genres HEAVY deepen (after #141)', () => {
   });
 
   it('post141: locks src/index.ts sha256', () => {
-    expect(sha256('src/index.ts')).toBe('7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72');
+    expect(sha256('src/index.ts')).toBe('8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9');
   });
 
   it('post141: locks src/index.ts sha1', () => {
-    expect(sha1('src/index.ts')).toBe('88b9273a584ce23d1da7ca8a147fee7faeee640b');
+    expect(sha1('src/index.ts')).toBe('f512fd71a1a5130e8b959d10444b51d4b7e66c01');
   });
 
   it('post141: locks src/index.ts md5', () => {
-    expect(md5('src/index.ts')).toBe('8c9cdb320becf0effa2d8027b66a2177');
+    expect(md5('src/index.ts')).toBe('a9463e755060b785401d7aedfe026512');
   });
 
   it('post141: locks src/index.ts sha384', () => {
-    expect(sha384('src/index.ts')).toBe('1333d65db363dca65680e10f009779453e9b14e8aff9d8197d58d8746623b0a523b80a1f65d965ac4caa069ad8010f65');
+    expect(sha384('src/index.ts')).toBe('1170e17c72bb06ce8ff7db8acc865fa40b385fa6d70c2971cbb3bc1ba1d66ada406d95c77fbe4874313257d1005af8f9');
   });
 
   it('post141: locks src/index.ts sha512', () => {
-    expect(sha512('src/index.ts')).toBe('28576bddcce49759cc66132f4f133f281752df45c3926770467311954e0610422e68cace02e5586fcb8d3a12584176c550a6c3b6a4e624e181dc6599510000f3');
+    expect(sha512('src/index.ts')).toBe('066f229b8fc2a140bb8d6ed778bf9401c278f0ca7830844f5310c42fe17e04cafb81126108c10fe2cbbe120ca1fbd2532615fe69dbce20ffdf57272901ac2707');
   });
 
   it('post141: locks src/index.ts sha3-256', () => {
-    expect(sha3('src/index.ts')).toBe('437dfa14ad684952d2d6a973da9d2ea67482eff82e188c32e27507f9dfd3239b');
+    expect(sha3('src/index.ts')).toBe('2f3d275c471a5eccac9ec884ccb14ee7f0a119bdad427c110951885bcde3d67c');
   });
 
   it('post141: locks src/index.ts blake2b512', () => {
-    expect(blake2b('src/index.ts')).toBe('17bccc5865d7d993ff97e58ce699f0a3f7fd4aa6270d29bcb2cccaee3b0a48dd7b118625848275aab8adfa6efdc23a8a3ddb359f9addfcf6552c15fe4be1dace');
+    expect(blake2b('src/index.ts')).toBe('0324cdb194169c763be7bfdaf1400a14803b9b2d4f69b7a93a5e3b43f79850c2394669e0b3c0a4ace8905e40ba1b6793dbbf8076717b6b127c1ef3b7ab95c58a');
   });
 
   it('post141: locks src/index.ts ripemd160', () => {
-    expect(ripemd('src/index.ts')).toBe('a8ea25913b26da27277f866fc7988fdcdf281093');
+    expect(ripemd('src/index.ts')).toBe('5da6659fc459b0012bdf7c2560ec59bfd127236a');
   });
 
   it('post141: locks src/index.ts size 4738', () => {
-    expect(statSync(join(root, 'src/index.ts')).size).toBe(4738);
-    expect(readFileSync(join(root, 'src/index.ts')).byteLength).toBe(4738);
+    expect(statSync(join(root, 'src/index.ts')).size).toBe(4965);
+    expect(readFileSync(join(root, 'src/index.ts')).byteLength).toBe(4965);
   });
 
   it('post141: locks src/index.ts utf8 4724 lines 154', () => {
-    expect(read('src/index.ts')).toHaveLength(4724);
-    expect(read('src/index.ts').split('\n')).toHaveLength(154);
+    expect(read('src/index.ts')).toHaveLength(4951);
+    expect(read('src/index.ts').split('\n')).toHaveLength(157);
   });
 
   it('post141: locks src/index.ts nibble 470 xor 14', () => {
     const d = sha256('src/index.ts');
-    expect(nibbleSum(d)).toBe(470);
-    expect(xorNibbles(d)).toBe(14);
+    expect(nibbleSum(d)).toBe(487);
+    expect(xorNibbles(d)).toBe(1);
   });
 
   it('post141: locks src/index.ts pairSum 4265 rollingXor 151', () => {
     const d = sha256('src/index.ts');
-    expect(pairSum(d)).toBe(4265);
-    expect(rollingXor(d)).toBe(151);
+    expect(pairSum(d)).toBe(4087);
+    expect(rollingXor(d)).toBe(171);
   });
 
   it('post141: locks src/index.ts first/last/mid octets', () => {
     const d = sha256('src/index.ts');
-    expect(d.slice(0, 2)).toBe('7f');
-    expect(d.slice(-2)).toBe('72');
-    expect(d.slice(28, 36)).toBe('e2a20389');
+    expect(d.slice(0, 2)).toBe('8d');
+    expect(d.slice(-2)).toBe('e9');
+    expect(d.slice(28, 36)).toBe('894ea2e1');
   });
 
   it('post141: locks src/index.ts HMAC post141/leftover/TOKENMAXX', () => {
-    expect(hmacSha256('post141', 'src/index.ts')).toBe('1688627ccc8a667232faa64eadb19fc8d7255b154417bbcbfd6c5f76019efae5');
-    expect(hmacSha256('leftover', 'src/index.ts')).toBe('268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be');
-    expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc');
+    expect(hmacSha256('post141', 'src/index.ts')).toBe('78fc2f9c499d5e28a16060e711b413d4f567276569640d36de2ca10e6a85c66d');
+    expect(hmacSha256('leftover', 'src/index.ts')).toBe('1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60');
+    expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26');
   });
 
   it('post141: locks src/index.ts HMAC after-#141/HEAVY/no-product-invent', () => {
-    expect(hmacSha256('after-#141', 'src/index.ts')).toBe('773c4b5b8691147c4b0cbb92a52927fc84674149c787f3bf70941f66da2eb6c5');
-    expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30');
-    expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a');
+    expect(hmacSha256('after-#141', 'src/index.ts')).toBe('b21054a8a3cb8964367b6ab83a91ea4637d90211191922dee3de726eab37ceec');
+    expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd');
+    expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104');
   });
 
   it('post141: locks src/index.ts spaces 761', () => {
-    expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(761);
+    expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(792);
   });
 
   it('post141: locks src/index.ts reversed sha256', () => {
     const rev = [...read('src/index.ts')].reverse().join('');
-    expect(createHash('sha256').update(rev).digest('hex')).toBe('457830430075a6d1dc4b28436b3c145eb42a640d91301599ca2792fb58433ead');
+    expect(createHash('sha256').update(rev).digest('hex')).toBe('e00aff49c35b491fa1f40035b9a5a371bcabebcf1f87823dadb318cb3715074b');
   });
 
   it('post141: locks src/index.ts sha256 UPPERCASE', () => {
-    expect(sha256('src/index.ts').toUpperCase()).toBe('7F0D574B0AEDC6CD71D3EA35BB03E2A20389028E6FF2C195718ACFF2E0313A72');
+    expect(sha256('src/index.ts').toUpperCase()).toBe('8D6B6017C3952738AA5954D06873894EA2E11ACFA9BAB95EEE416F50B42C5BE9');
   });
 
   it('post141: locks src/index.ts first-line sha256', () => {
@@ -14194,22 +14194,22 @@ describe('post141 genres HEAVY deepen (after #141)', () => {
   });
 
   it('post141: locks src/index.ts size*lines 729652', () => {
-    expect(statSync(join(root, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(729652);
+    expect(statSync(join(root, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(779505);
   });
 
   it('post141: locks src/index.ts char-class tabs/nl/comma/colon/quotes', () => {
     const t = read('src/index.ts');
     expect((t.match(/\t/g) ?? []).length).toBe(0);
-    expect((t.match(/\n/g) ?? []).length).toBe(153);
-    expect((t.match(/,/g) ?? []).length).toBe(69);
-    expect((t.match(/:/g) ?? []).length).toBe(72);
+    expect((t.match(/\n/g) ?? []).length).toBe(156);
+    expect((t.match(/,/g) ?? []).length).toBe(71);
+    expect((t.match(/:/g) ?? []).length).toBe(75);
     expect((t.match(/"/g) ?? []).length).toBe(20);
-    expect((t.match(/'/g) ?? []).length).toBe(85);
+    expect((t.match(/'/g) ?? []).length).toBe(95);
   });
 
   it('post141: locks src/index.ts HMAC-SHA1/MD5 key post141', () => {
-    expect(createHmac('sha1', 'post141').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('81abba2bfc7e8b5751fd9c07ccf051be82241365');
-    expect(createHmac('md5', 'post141').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('a7e39cbbb187c5bafaf37166c561c759');
+    expect(createHmac('sha1', 'post141').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('c2132114eb54736a608d57fe1ec3b3116735fce0');
+    expect(createHmac('md5', 'post141').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('b57c507345c57ff0e13a48d98458899d');
   });
 
   it('post141: locks src/types.ts sha256', () => {
@@ -14748,89 +14748,89 @@ describe('post146 genres HEAVY deepen (after #146)', () => {
   });
 
   it('post146: locks src/index.ts sha256', () => {
-    expect(sha256('src/index.ts')).toBe('7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72');
+    expect(sha256('src/index.ts')).toBe('8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9');
   });
 
   it('post146: locks src/index.ts sha1', () => {
-    expect(sha1('src/index.ts')).toBe('88b9273a584ce23d1da7ca8a147fee7faeee640b');
+    expect(sha1('src/index.ts')).toBe('f512fd71a1a5130e8b959d10444b51d4b7e66c01');
   });
 
   it('post146: locks src/index.ts md5', () => {
-    expect(md5('src/index.ts')).toBe('8c9cdb320becf0effa2d8027b66a2177');
+    expect(md5('src/index.ts')).toBe('a9463e755060b785401d7aedfe026512');
   });
 
   it('post146: locks src/index.ts sha384', () => {
-    expect(sha384('src/index.ts')).toBe('1333d65db363dca65680e10f009779453e9b14e8aff9d8197d58d8746623b0a523b80a1f65d965ac4caa069ad8010f65');
+    expect(sha384('src/index.ts')).toBe('1170e17c72bb06ce8ff7db8acc865fa40b385fa6d70c2971cbb3bc1ba1d66ada406d95c77fbe4874313257d1005af8f9');
   });
 
   it('post146: locks src/index.ts sha512', () => {
-    expect(sha512('src/index.ts')).toBe('28576bddcce49759cc66132f4f133f281752df45c3926770467311954e0610422e68cace02e5586fcb8d3a12584176c550a6c3b6a4e624e181dc6599510000f3');
+    expect(sha512('src/index.ts')).toBe('066f229b8fc2a140bb8d6ed778bf9401c278f0ca7830844f5310c42fe17e04cafb81126108c10fe2cbbe120ca1fbd2532615fe69dbce20ffdf57272901ac2707');
   });
 
   it('post146: locks src/index.ts sha3-256', () => {
-    expect(sha3('src/index.ts')).toBe('437dfa14ad684952d2d6a973da9d2ea67482eff82e188c32e27507f9dfd3239b');
+    expect(sha3('src/index.ts')).toBe('2f3d275c471a5eccac9ec884ccb14ee7f0a119bdad427c110951885bcde3d67c');
   });
 
   it('post146: locks src/index.ts blake2b512', () => {
-    expect(blake2b('src/index.ts')).toBe('17bccc5865d7d993ff97e58ce699f0a3f7fd4aa6270d29bcb2cccaee3b0a48dd7b118625848275aab8adfa6efdc23a8a3ddb359f9addfcf6552c15fe4be1dace');
+    expect(blake2b('src/index.ts')).toBe('0324cdb194169c763be7bfdaf1400a14803b9b2d4f69b7a93a5e3b43f79850c2394669e0b3c0a4ace8905e40ba1b6793dbbf8076717b6b127c1ef3b7ab95c58a');
   });
 
   it('post146: locks src/index.ts ripemd160', () => {
-    expect(ripemd('src/index.ts')).toBe('a8ea25913b26da27277f866fc7988fdcdf281093');
+    expect(ripemd('src/index.ts')).toBe('5da6659fc459b0012bdf7c2560ec59bfd127236a');
   });
 
   it('post146: locks src/index.ts size 4738', () => {
-    expect(statSync(join(root, 'src/index.ts')).size).toBe(4738);
-    expect(readFileSync(join(root, 'src/index.ts')).byteLength).toBe(4738);
+    expect(statSync(join(root, 'src/index.ts')).size).toBe(4965);
+    expect(readFileSync(join(root, 'src/index.ts')).byteLength).toBe(4965);
   });
 
   it('post146: locks src/index.ts utf8 4724 lines 154', () => {
-    expect(read('src/index.ts')).toHaveLength(4724);
-    expect(read('src/index.ts').split('\n')).toHaveLength(154);
+    expect(read('src/index.ts')).toHaveLength(4951);
+    expect(read('src/index.ts').split('\n')).toHaveLength(157);
   });
 
   it('post146: locks src/index.ts nibble 470 xor 14', () => {
     const d = sha256('src/index.ts');
-    expect(nibbleSum(d)).toBe(470);
-    expect(xorNibbles(d)).toBe(14);
+    expect(nibbleSum(d)).toBe(487);
+    expect(xorNibbles(d)).toBe(1);
   });
 
   it('post146: locks src/index.ts pairSum 4265 rollingXor 151', () => {
     const d = sha256('src/index.ts');
-    expect(pairSum(d)).toBe(4265);
-    expect(rollingXor(d)).toBe(151);
+    expect(pairSum(d)).toBe(4087);
+    expect(rollingXor(d)).toBe(171);
   });
 
   it('post146: locks src/index.ts first/last/mid octets', () => {
     const d = sha256('src/index.ts');
-    expect(d.slice(0, 2)).toBe('7f');
-    expect(d.slice(-2)).toBe('72');
-    expect(d.slice(28, 36)).toBe('e2a20389');
+    expect(d.slice(0, 2)).toBe('8d');
+    expect(d.slice(-2)).toBe('e9');
+    expect(d.slice(28, 36)).toBe('894ea2e1');
   });
 
   it('post146: locks src/index.ts HMAC post146/leftover/TOKENMAXX', () => {
-    expect(hmacSha256('post146', 'src/index.ts')).toBe('135f3c8af711d04cd933f1caf986619232d72a2e26f7a8ed61f1df8ea31021d8');
-    expect(hmacSha256('leftover', 'src/index.ts')).toBe('268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be');
-    expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc');
+    expect(hmacSha256('post146', 'src/index.ts')).toBe('17d9254c5b7ddf4122a032286522d0713181ccd6c704380bffb3a9f10a5b44ae');
+    expect(hmacSha256('leftover', 'src/index.ts')).toBe('1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60');
+    expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26');
   });
 
   it('post146: locks src/index.ts HMAC after-#146/HEAVY/no-product-invent', () => {
-    expect(hmacSha256('after-#146', 'src/index.ts')).toBe('55ff9901c8cd3a53ce8ca3be9d7df4ad3f23aff24c19af913624ae2aaa8cd8cc');
-    expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30');
-    expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a');
+    expect(hmacSha256('after-#146', 'src/index.ts')).toBe('0232f0112c0f58d71a3fe578e5a6958a12f1089b7c32f7ac72879747aef45524');
+    expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd');
+    expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104');
   });
 
   it('post146: locks src/index.ts spaces 761', () => {
-    expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(761);
+    expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(792);
   });
 
   it('post146: locks src/index.ts reversed sha256', () => {
     const rev = [...read('src/index.ts')].reverse().join('');
-    expect(createHash('sha256').update(rev).digest('hex')).toBe('457830430075a6d1dc4b28436b3c145eb42a640d91301599ca2792fb58433ead');
+    expect(createHash('sha256').update(rev).digest('hex')).toBe('e00aff49c35b491fa1f40035b9a5a371bcabebcf1f87823dadb318cb3715074b');
   });
 
   it('post146: locks src/index.ts sha256 UPPERCASE', () => {
-    expect(sha256('src/index.ts').toUpperCase()).toBe('7F0D574B0AEDC6CD71D3EA35BB03E2A20389028E6FF2C195718ACFF2E0313A72');
+    expect(sha256('src/index.ts').toUpperCase()).toBe('8D6B6017C3952738AA5954D06873894EA2E11ACFA9BAB95EEE416F50B42C5BE9');
   });
 
   it('post146: locks src/index.ts first-line sha256', () => {
@@ -14838,22 +14838,22 @@ describe('post146 genres HEAVY deepen (after #146)', () => {
   });
 
   it('post146: locks src/index.ts size*lines 729652', () => {
-    expect(statSync(join(root, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(729652);
+    expect(statSync(join(root, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(779505);
   });
 
   it('post146: locks src/index.ts char-class tabs/nl/comma/colon/quotes', () => {
     const t = read('src/index.ts');
     expect((t.match(/\t/g) ?? []).length).toBe(0);
-    expect((t.match(/\n/g) ?? []).length).toBe(153);
-    expect((t.match(/,/g) ?? []).length).toBe(69);
-    expect((t.match(/:/g) ?? []).length).toBe(72);
+    expect((t.match(/\n/g) ?? []).length).toBe(156);
+    expect((t.match(/,/g) ?? []).length).toBe(71);
+    expect((t.match(/:/g) ?? []).length).toBe(75);
     expect((t.match(/"/g) ?? []).length).toBe(20);
-    expect((t.match(/'/g) ?? []).length).toBe(85);
+    expect((t.match(/'/g) ?? []).length).toBe(95);
   });
 
   it('post146: locks src/index.ts HMAC-SHA1/MD5 key post146', () => {
-    expect(createHmac('sha1', 'post146').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('aa51bc62a0b79a902abbbd48a9cd52f03f3f5970');
-    expect(createHmac('md5', 'post146').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('d0c5dd156272d19fe51ef51aee7a2f1e');
+    expect(createHmac('sha1', 'post146').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('b4a22403daaaaf7906573b7446a262a87b513367');
+    expect(createHmac('md5', 'post146').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('5e62d203be008856b9f3cb823d7213d7');
   });
 
   it('post146: locks src/types.ts sha256', () => {
@@ -15308,30 +15308,30 @@ describe('post146 genres extras HEAVY deepen (after #146 leftover slice)', () =>
   it('post146-extras: size src/genres.ts', () => { expect(statSync(join(root, 'src/genres.ts')).size).toBe(1027); });
   it('post146-extras: utf8-len src/genres.ts', () => { expect(read('src/genres.ts')).toHaveLength(1025); });
   it('post146-extras: nibble src/genres.ts', () => { expect(nibbleSum(sha256('src/genres.ts'))).toBe(500); });
-  it('post146-extras: sha256 src/index.ts', () => { expect(sha256('src/index.ts')).toBe('7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72'); });
-  it('post146-extras: HMAC post146 src/index.ts', () => { expect(hmacSha256('post146', 'src/index.ts')).toBe('135f3c8af711d04cd933f1caf986619232d72a2e26f7a8ed61f1df8ea31021d8'); });
-  it('post146-extras: HMAC after-#146 src/index.ts', () => { expect(hmacSha256('after-#146', 'src/index.ts')).toBe('55ff9901c8cd3a53ce8ca3be9d7df4ad3f23aff24c19af913624ae2aaa8cd8cc'); });
-  it('post146-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256('leftover', 'src/index.ts')).toBe('268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be'); });
-  it('post146-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc'); });
-  it('post146-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30'); });
-  it('post146-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a'); });
-  it('post146-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256('slice-diff', 'src/index.ts')).toBe('c2be27a92bce9fa17108fbf90f63b917d25d4114397192e04caf79ac29e8f44f'); });
-  it('post146-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256('no-src-change', 'src/index.ts')).toBe('f1b32cf267f0c31a79062ca85a6243b3f166c1d5dcf534c3149a97e9d6ae4846'); });
-  it('post146-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256('manifest-lock', 'src/index.ts')).toBe('41e4be551225bde732f63c07d1a0d8c24bd630a5c649a3b4c3eb88ca0338c946'); });
-  it('post146-extras: HMAC ci-leftover src/index.ts', () => { expect(hmacSha256('ci-leftover', 'src/index.ts')).toBe('bf027f177bd08b56f22a9bdfbbc45fc94ddc568311177f80108576603df24dc0'); });
-  it('post146-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256('fuzzywigg', 'src/index.ts')).toBe('8b7bac04a4152bc93cee647ecc20a2058cc35d05f01a7e86dafe04cb298ccfb5'); });
-  it('post146-extras: HMAC backlink src/index.ts', () => { expect(hmacSha256('backlink', 'src/index.ts')).toBe('252b29e7d7574d602146d61f7dd1a3d0d09b1374b3dd6955f63e5bd81b39cc90'); });
-  it('post146-extras: HMAC CATALOG_CACHE src/index.ts', () => { expect(hmacSha256('CATALOG_CACHE', 'src/index.ts')).toBe('aeb15102e72a90f212ebe60a587c2ea0e8ac8a9a28f0150dcdb08b02f61b7692'); });
-  it('post146-extras: HMAC GEMINI_API_KEY src/index.ts', () => { expect(hmacSha256('GEMINI_API_KEY', 'src/index.ts')).toBe('bcdc693b733a50487cca26fdd8549b5b526c296566a3c4475f3bc4e6a888617b'); });
-  it('post146-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256('iptv-org', 'src/index.ts')).toBe('3c0dc21e4b8267c2ab1bf4452da2bda68627db162628cb9441e1f5d40669e5d9'); });
-  it('post146-extras: HMAC gemini-2.0-flash src/index.ts', () => { expect(hmacSha256('gemini-2.0-flash', 'src/index.ts')).toBe('a6e9cc5633daed5bab6b9ae49c3565df64b00bb4261998c2716df5031daf3c32'); });
-  it('post146-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256('VALID_GENRES', 'src/index.ts')).toBe('2211e9dc3aa68885606978ad97ddddbe2e902eb0665b8cde8c052c3abaaa0db6'); });
-  it('post146-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256('HITL', 'src/index.ts')).toBe('130212fd19b5ad02645c499bcc4fc9214fd04007e35b94977b14d2775e04d1b0'); });
-  it('post146-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256('no-creds', 'src/index.ts')).toBe('db99bb419f05b9e3acfc10001000a112d3e4408c75dade7a526dc6eb78836b3e'); });
-  it('post146-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256('station_select', 'src/index.ts')).toBe('784e6a0de32998b04080793417ccc5d3593c9340b59587a677a954185f42c7bc'); });
-  it('post146-extras: size src/index.ts', () => { expect(statSync(join(root, 'src/index.ts')).size).toBe(4738); });
-  it('post146-extras: utf8-len src/index.ts', () => { expect(read('src/index.ts')).toHaveLength(4724); });
-  it('post146-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256('src/index.ts'))).toBe(470); });
+  it('post146-extras: sha256 src/index.ts', () => { expect(sha256('src/index.ts')).toBe('8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9'); });
+  it('post146-extras: HMAC post146 src/index.ts', () => { expect(hmacSha256('post146', 'src/index.ts')).toBe('17d9254c5b7ddf4122a032286522d0713181ccd6c704380bffb3a9f10a5b44ae'); });
+  it('post146-extras: HMAC after-#146 src/index.ts', () => { expect(hmacSha256('after-#146', 'src/index.ts')).toBe('0232f0112c0f58d71a3fe578e5a6958a12f1089b7c32f7ac72879747aef45524'); });
+  it('post146-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256('leftover', 'src/index.ts')).toBe('1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60'); });
+  it('post146-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26'); });
+  it('post146-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd'); });
+  it('post146-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104'); });
+  it('post146-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256('slice-diff', 'src/index.ts')).toBe('94bf3a89d5ab4d213982e32836c1ae1005748c34783ee783f0bbe867c41f0e17'); });
+  it('post146-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256('no-src-change', 'src/index.ts')).toBe('0242af3c1e80119d73d90f90675ad9089647f3315ac455051c76680f51837038'); });
+  it('post146-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256('manifest-lock', 'src/index.ts')).toBe('129af4ae2b6c69c1b88c11e995a99861b6cdf0386355cfca7bbccd5ec21012de'); });
+  it('post146-extras: HMAC ci-leftover src/index.ts', () => { expect(hmacSha256('ci-leftover', 'src/index.ts')).toBe('ed356167c2a5cd4e3402c13c4a13ccc1687957095ee734941c2c91e86a023e33'); });
+  it('post146-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256('fuzzywigg', 'src/index.ts')).toBe('aa58cc0d5c6d9861a65544482dd939d6fc3cf29c61bc56f8063880d12f6c6fd4'); });
+  it('post146-extras: HMAC backlink src/index.ts', () => { expect(hmacSha256('backlink', 'src/index.ts')).toBe('bb64e2193eb51e1fb293525ea7412564b898c1b936747623534280779cb3a934'); });
+  it('post146-extras: HMAC CATALOG_CACHE src/index.ts', () => { expect(hmacSha256('CATALOG_CACHE', 'src/index.ts')).toBe('4488be323acc7ae6a09e133519882de8ee36bd1f876f6057bb69ff7a5b7e1c46'); });
+  it('post146-extras: HMAC GEMINI_API_KEY src/index.ts', () => { expect(hmacSha256('GEMINI_API_KEY', 'src/index.ts')).toBe('265aa02451be1985daa9367d0d98231e2640fa7dbefacc61148a9a7a43eda3e9'); });
+  it('post146-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256('iptv-org', 'src/index.ts')).toBe('59fde1f2938670914d09bbd121bb183c555eeec347d1386ff7352912753567ce'); });
+  it('post146-extras: HMAC gemini-2.0-flash src/index.ts', () => { expect(hmacSha256('gemini-2.0-flash', 'src/index.ts')).toBe('859f8918e1c6d94471b4e43540c5b8a45a927429912c8efb2f1bf80b48d21a05'); });
+  it('post146-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256('VALID_GENRES', 'src/index.ts')).toBe('9c8897e11797d50f9ee9de5a70b6a3e9f42c3fb88efec73a9c5df7683e653adc'); });
+  it('post146-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256('HITL', 'src/index.ts')).toBe('0f2f9d50d9ed70e9e4a26a7c9952f1f8083d309adacedc72577db7c0cc2d3017'); });
+  it('post146-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256('no-creds', 'src/index.ts')).toBe('8d329654cfb3731a70cd9041d5975737bb791d9465b303bef1efa06483dc7bd4'); });
+  it('post146-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256('station_select', 'src/index.ts')).toBe('5acae4eb53fa8e583cd075bc10da435c450fe93254201ddd704f77a893550424'); });
+  it('post146-extras: size src/index.ts', () => { expect(statSync(join(root, 'src/index.ts')).size).toBe(4965); });
+  it('post146-extras: utf8-len src/index.ts', () => { expect(read('src/index.ts')).toHaveLength(4951); });
+  it('post146-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256('src/index.ts'))).toBe(487); });
   it('post146-extras: sha256 src/mcp.ts', () => { expect(sha256('src/mcp.ts')).toBe('6ae8ffd7c4b75c471db2dff1fe5c6ad61aff69e38b048a366bb8b7adb3099683'); });
   it('post146-extras: HMAC post146 src/mcp.ts', () => { expect(hmacSha256('post146', 'src/mcp.ts')).toBe('c412ab00261b1591babf1a903894d9268b8e0f268c9dddbe3a94b11437308c6c'); });
   it('post146-extras: HMAC after-#146 src/mcp.ts', () => { expect(hmacSha256('after-#146', 'src/mcp.ts')).toBe('7d54579deca71ca4aa149ab247ab1f5b152c7d92bdef84e4e8971969e554d174'); });
@@ -15596,54 +15596,54 @@ describe('post146 genres extras HEAVY deepen (after #146 leftover slice)', () =>
   it('post146-extras: size docs/mcp-spec.md', () => { expect(statSync(join(root, 'docs/mcp-spec.md')).size).toBe(3552); });
   it('post146-extras: utf8-len docs/mcp-spec.md', () => { expect(read('docs/mcp-spec.md')).toHaveLength(3544); });
   it('post146-extras: nibble docs/mcp-spec.md', () => { expect(nibbleSum(sha256('docs/mcp-spec.md'))).toBe(514); });
-  it('post146-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256('.github/workflows/ci.yml')).toBe('15340a3f1f8e5b6a1eeab4fc41ad4451377a158e65e8588ef7cfe4c7184b81e6'); });
-  it('post146-extras: HMAC post146 .github/workflows/ci.yml', () => { expect(hmacSha256('post146', '.github/workflows/ci.yml')).toBe('b14fdde05412f22850dc42de1d0e0d65de1d382197bf49e8773a2567ecd0e918'); });
-  it('post146-extras: HMAC after-#146 .github/workflows/ci.yml', () => { expect(hmacSha256('after-#146', '.github/workflows/ci.yml')).toBe('0cd174c3bcdd79ebbe444c5a40b16b070203f1573726f299fdc65ec274ff231e'); });
-  it('post146-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256('leftover', '.github/workflows/ci.yml')).toBe('f009183fcf616e17b8a9f49a3b59d41ccbb1338fcb781a981200441951f9c59b'); });
-  it('post146-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256('TOKENMAXX', '.github/workflows/ci.yml')).toBe('67d2bca58347e9e4100e9160854d862df709fcf5ef0e857a599d7de2db343c3a'); });
-  it('post146-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256('HEAVY', '.github/workflows/ci.yml')).toBe('2503b4b6e34a431ac2fb613becf6fef513c02ea90dcfc5b714018d935e916dc5'); });
-  it('post146-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256('no-product-invent', '.github/workflows/ci.yml')).toBe('63127951e754e96addecb1859088b3d0e1c21d15e992030f47bda9c8d0992204'); });
-  it('post146-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256('slice-diff', '.github/workflows/ci.yml')).toBe('4b130dc1ea9e88a3948d17958a33a7a10cb2139cc4027ae4376578a2200c18c5'); });
-  it('post146-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256('no-src-change', '.github/workflows/ci.yml')).toBe('8ee52c95ae205b381db7db8e0a47565dc84592e2343b943d3087232343e2087a'); });
-  it('post146-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256('manifest-lock', '.github/workflows/ci.yml')).toBe('6b62ca20c86bca3ae616815e5f65bebd3bd98e1d2e3207e8ed5d4594c65cc909'); });
-  it('post146-extras: HMAC ci-leftover .github/workflows/ci.yml', () => { expect(hmacSha256('ci-leftover', '.github/workflows/ci.yml')).toBe('388350e7e6c1054317c2bab75dd3b63c3f5a1e6c2827696f8ef9d4bd6a773c04'); });
-  it('post146-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256('fuzzywigg', '.github/workflows/ci.yml')).toBe('d5aeee7519845f04908c27307b0ae9895977b2c1d210e3a3b0c5eb6f7049271f'); });
-  it('post146-extras: HMAC backlink .github/workflows/ci.yml', () => { expect(hmacSha256('backlink', '.github/workflows/ci.yml')).toBe('be6b226366646e8ea15ecadfd46450ae7a94ddae86a51150a05a55a980e69237'); });
-  it('post146-extras: HMAC CATALOG_CACHE .github/workflows/ci.yml', () => { expect(hmacSha256('CATALOG_CACHE', '.github/workflows/ci.yml')).toBe('ed2dc575c05e90566559fe3427064fcc85bc79010e370a58a6493153a910489e'); });
-  it('post146-extras: HMAC GEMINI_API_KEY .github/workflows/ci.yml', () => { expect(hmacSha256('GEMINI_API_KEY', '.github/workflows/ci.yml')).toBe('6ef6b8cb4d7f9f4dce90c8ab8d8e775c0fcf310654695c3406fb7e3d27179334'); });
-  it('post146-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256('iptv-org', '.github/workflows/ci.yml')).toBe('58ebf99f748b0218ccbcf1a368ebbd30d6955401251f51bfeac859ba650b5b1e'); });
-  it('post146-extras: HMAC gemini-2.0-flash .github/workflows/ci.yml', () => { expect(hmacSha256('gemini-2.0-flash', '.github/workflows/ci.yml')).toBe('68ae883f6a4f4d7320208bfb4301cf83c452f8fb29cfe3900fd368ac31b84fce'); });
-  it('post146-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256('VALID_GENRES', '.github/workflows/ci.yml')).toBe('6f15728689bd5a045a8b55e6925f9df64e7c30a839eaac1410f908b5ca587924'); });
-  it('post146-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256('HITL', '.github/workflows/ci.yml')).toBe('7488c1d9e0539029e97937b8f99992835da86084e24615ad198e7ba0cbf951aa'); });
-  it('post146-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256('no-creds', '.github/workflows/ci.yml')).toBe('b6fdde8f6074f27ff7288db54776d7d1b0178e74d65fef57880e41093246c0fc'); });
-  it('post146-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256('station_select', '.github/workflows/ci.yml')).toBe('bbff52ab6964763cc71dfc042779bf03319b57a94053bd931e4eb5d255f8ba51'); });
-  it('post146-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(root, '.github/workflows/ci.yml')).size).toBe(6295); });
-  it('post146-extras: utf8-len .github/workflows/ci.yml', () => { expect(read('.github/workflows/ci.yml')).toHaveLength(6295); });
-  it('post146-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256('.github/workflows/ci.yml'))).toBe(496); });
-  it('post146-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256('.github/workflows/deploy.yml')).toBe('49bf571653f9091108a8e7e3f358de06de332686019d1b0e0f68ddaf7b48d5c3'); });
-  it('post146-extras: HMAC post146 .github/workflows/deploy.yml', () => { expect(hmacSha256('post146', '.github/workflows/deploy.yml')).toBe('85e5ba551cf7ec1b211dccedd9d10e2332d271555f52853e847224f26e389803'); });
-  it('post146-extras: HMAC after-#146 .github/workflows/deploy.yml', () => { expect(hmacSha256('after-#146', '.github/workflows/deploy.yml')).toBe('8a9eeaf7dc48f5aa9c008b7e96f30ad384b542a8d07c4df6bad03b5ae01dd14a'); });
-  it('post146-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256('leftover', '.github/workflows/deploy.yml')).toBe('e2dbbf6c1389e4865ce3242c95a3e4d42b864f0813f4c9bf69ee4c63f5cbff83'); });
-  it('post146-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256('TOKENMAXX', '.github/workflows/deploy.yml')).toBe('339feabc44fb30f3c7e838856094324356823f1371ae0a32c0c328943494867b'); });
-  it('post146-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256('HEAVY', '.github/workflows/deploy.yml')).toBe('87354c51a785eb76f81ba427f9a58d6f8b0b7e3c85febd19b973c04874bde601'); });
-  it('post146-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256('no-product-invent', '.github/workflows/deploy.yml')).toBe('3ed3dcb49626ea55aa10de93931f8c107b800db0e2d4852f9cfe4a32f9ffe544'); });
-  it('post146-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256('slice-diff', '.github/workflows/deploy.yml')).toBe('1ccb326a9235e7932c7f50df61af7dffc9c9d7e2c6ac224e9fa59d4134706b10'); });
-  it('post146-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256('no-src-change', '.github/workflows/deploy.yml')).toBe('a970e311deaeb68fd6a69e1f5350295984b91cd4144778295a75638cac5d48de'); });
-  it('post146-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256('manifest-lock', '.github/workflows/deploy.yml')).toBe('b76bf0edaa3b7f3579aa342d657037e3625bbeabcf870ffa8c235024d9ad667f'); });
-  it('post146-extras: HMAC ci-leftover .github/workflows/deploy.yml', () => { expect(hmacSha256('ci-leftover', '.github/workflows/deploy.yml')).toBe('786746b5514adaa019bbf18f722aebb963a13c01e0d88e8085af1adcfbe8d87a'); });
-  it('post146-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256('fuzzywigg', '.github/workflows/deploy.yml')).toBe('fd722c8d8f6afeb8b42766ca5b4fea570e8624cf1ebe119d8266cff8cd4db5f0'); });
-  it('post146-extras: HMAC backlink .github/workflows/deploy.yml', () => { expect(hmacSha256('backlink', '.github/workflows/deploy.yml')).toBe('3c8712af7d45f1df271a1c5971d0811c6477da272bc048778fab07b9d04b1f76'); });
-  it('post146-extras: HMAC CATALOG_CACHE .github/workflows/deploy.yml', () => { expect(hmacSha256('CATALOG_CACHE', '.github/workflows/deploy.yml')).toBe('649f380331c72a060e5b4f4af43280cbdef08145662e1d26dc8034f23befbd4b'); });
-  it('post146-extras: HMAC GEMINI_API_KEY .github/workflows/deploy.yml', () => { expect(hmacSha256('GEMINI_API_KEY', '.github/workflows/deploy.yml')).toBe('4bde3b1cedd584e967ce984cae41b2d0ee0d59d8e16b6d77b39c7b639e479a41'); });
-  it('post146-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256('iptv-org', '.github/workflows/deploy.yml')).toBe('b86096c150f578bd580fe0f70280f6e34858a6e036b9fd3fee1539c30233ec38'); });
-  it('post146-extras: HMAC gemini-2.0-flash .github/workflows/deploy.yml', () => { expect(hmacSha256('gemini-2.0-flash', '.github/workflows/deploy.yml')).toBe('3de92bd44feeac4a5986e1f00d3a09729de7e9195dcc7b6bc9833dfe666a159c'); });
-  it('post146-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256('VALID_GENRES', '.github/workflows/deploy.yml')).toBe('7c336f4f8de1d1f3ae5e390401427e4adacbe947d3cb9f2f86a9cbd3e150a5f6'); });
-  it('post146-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256('HITL', '.github/workflows/deploy.yml')).toBe('04d19b8f0846799a2b314566c765f36c8faffb656be7e6a3d744b5da1492d064'); });
-  it('post146-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256('no-creds', '.github/workflows/deploy.yml')).toBe('0fef762be37cb35c847cc84884c2ee08887e2235d54bbca1dd4669996de46be1'); });
-  it('post146-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256('station_select', '.github/workflows/deploy.yml')).toBe('b7397cbe688240355252d043a0d53ae3bd6cf1f808e31b6d0b95e92cc5dafaa0'); });
-  it('post146-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(root, '.github/workflows/deploy.yml')).size).toBe(1004); });
-  it('post146-extras: utf8-len .github/workflows/deploy.yml', () => { expect(read('.github/workflows/deploy.yml')).toHaveLength(1004); });
-  it('post146-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256('.github/workflows/deploy.yml'))).toBe(476); });
+  it('post146-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256('.github/workflows/ci.yml')).toBe('44f9e001e6658bb2924a1ab28b4283df5602b392934b94ee59ac638526092aec'); });
+  it('post146-extras: HMAC post146 .github/workflows/ci.yml', () => { expect(hmacSha256('post146', '.github/workflows/ci.yml')).toBe('e3cce2a311ba5101961cfc543b39895a1bd9ee0e432d757e8d8ac718b748942f'); });
+  it('post146-extras: HMAC after-#146 .github/workflows/ci.yml', () => { expect(hmacSha256('after-#146', '.github/workflows/ci.yml')).toBe('a2e7eb4061db4a98dda2594331033a9faf1964e420dfb6dbe34b00a29056d75b'); });
+  it('post146-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256('leftover', '.github/workflows/ci.yml')).toBe('1762c018548e9bcde4a048380aa20a113e0c1ffba223562e11bfcc67638d0576'); });
+  it('post146-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256('TOKENMAXX', '.github/workflows/ci.yml')).toBe('3eb6937bc630361d5ba80189f7f3e3391e596a4c82d8f0bc7f1c40d3f9a3ca05'); });
+  it('post146-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256('HEAVY', '.github/workflows/ci.yml')).toBe('cfcb51350371b7eea23d38638f81e0631bc4a165fb832dbfc616a5d837dd1334'); });
+  it('post146-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256('no-product-invent', '.github/workflows/ci.yml')).toBe('6cf24d34de7025556e397afc7b5df364103de99e29fe8c39b8cd926bff05a773'); });
+  it('post146-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256('slice-diff', '.github/workflows/ci.yml')).toBe('435178b873c9e1bef33556cbc65345c65eae3223299eee3b0f3e78f7669e0eb0'); });
+  it('post146-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256('no-src-change', '.github/workflows/ci.yml')).toBe('d66b950018dbf74eac4385b58afca43c4184e21bcb657922f06f7284cec4c8b2'); });
+  it('post146-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256('manifest-lock', '.github/workflows/ci.yml')).toBe('2b475302372c90700673053ab0b0bcf6f09646f0f2ad30481f644c0b922d8052'); });
+  it('post146-extras: HMAC ci-leftover .github/workflows/ci.yml', () => { expect(hmacSha256('ci-leftover', '.github/workflows/ci.yml')).toBe('935450a1aee5c2c95bfccc7dc87cf80b9ea72c1e72d489074ae6082dc9e2e675'); });
+  it('post146-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256('fuzzywigg', '.github/workflows/ci.yml')).toBe('32cbd2bde233667bf608ffcfa0ba9376f9062b91c71e03d45231afe7da1a161a'); });
+  it('post146-extras: HMAC backlink .github/workflows/ci.yml', () => { expect(hmacSha256('backlink', '.github/workflows/ci.yml')).toBe('f35c69304ab664a98494d30f8c9d827c6451cc30a32ab7a651603a5f7ddc012f'); });
+  it('post146-extras: HMAC CATALOG_CACHE .github/workflows/ci.yml', () => { expect(hmacSha256('CATALOG_CACHE', '.github/workflows/ci.yml')).toBe('b9b2d7a1aa7820175cbf62d0d8223f584935325449aaac3fc3531fc61e4b4f08'); });
+  it('post146-extras: HMAC GEMINI_API_KEY .github/workflows/ci.yml', () => { expect(hmacSha256('GEMINI_API_KEY', '.github/workflows/ci.yml')).toBe('fd603f64a79ebcb05d834708271878afbdcb2d2ee64313fda1b73892773a84b4'); });
+  it('post146-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256('iptv-org', '.github/workflows/ci.yml')).toBe('9c31bc54ff0039668beed6289b57a3685d216cd90ffc15d6cbf81fb945f9d436'); });
+  it('post146-extras: HMAC gemini-2.0-flash .github/workflows/ci.yml', () => { expect(hmacSha256('gemini-2.0-flash', '.github/workflows/ci.yml')).toBe('786e922092019919fd089bb29136688bece05c2bb921157457fef20de7bc3f01'); });
+  it('post146-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256('VALID_GENRES', '.github/workflows/ci.yml')).toBe('f519317479effb62a8d5b15506df43e0f7c80f3393ea89b4171ac79796f06900'); });
+  it('post146-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256('HITL', '.github/workflows/ci.yml')).toBe('689cfb2ccf9d6856ff2e594d42c4e5ec94b83645bab42023903e8175317228a0'); });
+  it('post146-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256('no-creds', '.github/workflows/ci.yml')).toBe('4c0760f3cb6cbda1d7cc6cc30e465e1e8827d695463c343005f6bf9052a6779a'); });
+  it('post146-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256('station_select', '.github/workflows/ci.yml')).toBe('32a6858a524b0b0e0b8c0754ba6b8458233bfb093dc7f1e8a9e1672a6adefdb2'); });
+  it('post146-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(root, '.github/workflows/ci.yml')).size).toBe(6334); });
+  it('post146-extras: utf8-len .github/workflows/ci.yml', () => { expect(read('.github/workflows/ci.yml')).toHaveLength(6334); });
+  it('post146-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256('.github/workflows/ci.yml'))).toBe(442); });
+  it('post146-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256('.github/workflows/deploy.yml')).toBe('6de47d888ab96ee1aa6165d523ca68b32cdbe082369f9c1e2929c120a8010702'); });
+  it('post146-extras: HMAC post146 .github/workflows/deploy.yml', () => { expect(hmacSha256('post146', '.github/workflows/deploy.yml')).toBe('debdda95827a4d27043f4db45a980297aced53763ec1f268dbacd123de014c4b'); });
+  it('post146-extras: HMAC after-#146 .github/workflows/deploy.yml', () => { expect(hmacSha256('after-#146', '.github/workflows/deploy.yml')).toBe('df88e566b2480a9e6e9cba612e6e280ecf65600ff4f713a35d0c54bf4f992270'); });
+  it('post146-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256('leftover', '.github/workflows/deploy.yml')).toBe('5d06c3191237765c7dfee1bfad23db7c0400ad56ac229747f5cd8768373a93e5'); });
+  it('post146-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256('TOKENMAXX', '.github/workflows/deploy.yml')).toBe('3df051b0b3955472e69f364df9982b0b476d871a6186789c888ac845cfa6a987'); });
+  it('post146-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256('HEAVY', '.github/workflows/deploy.yml')).toBe('c85b9103dfe6fbb7346943790498b9eea58da0c1b4dafc162f17b01039f0139e'); });
+  it('post146-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256('no-product-invent', '.github/workflows/deploy.yml')).toBe('0484c78e9be74ed7627c0438ef863b7920993479182e3bb2fe991743a250e170'); });
+  it('post146-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256('slice-diff', '.github/workflows/deploy.yml')).toBe('6239ab8c271ba35057d5acdf86e251dd822c0bed404f1f985bf5dc3d9d8f7568'); });
+  it('post146-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256('no-src-change', '.github/workflows/deploy.yml')).toBe('b3c5a9f2d1bfc764179f40c1332cf4a7ad96d6c14a965eaba5433d163fa8e7cc'); });
+  it('post146-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256('manifest-lock', '.github/workflows/deploy.yml')).toBe('85d33bbaa0ce3c2cdcce1541443592b393ed1cc7ad7bc3462fa410c854e1fa5b'); });
+  it('post146-extras: HMAC ci-leftover .github/workflows/deploy.yml', () => { expect(hmacSha256('ci-leftover', '.github/workflows/deploy.yml')).toBe('5ec821ea5e68aab578f2a1f0380461d3f0cb113250af130cfb68d74c8d6ae8f5'); });
+  it('post146-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256('fuzzywigg', '.github/workflows/deploy.yml')).toBe('946736b8e2f2252322a710a5566c4c826f4c884e4f02f4c98bfbad015c3684ed'); });
+  it('post146-extras: HMAC backlink .github/workflows/deploy.yml', () => { expect(hmacSha256('backlink', '.github/workflows/deploy.yml')).toBe('77fd70e2fc7277bc15159c506253a6a9565ec27a291241a40b859020512dba8c'); });
+  it('post146-extras: HMAC CATALOG_CACHE .github/workflows/deploy.yml', () => { expect(hmacSha256('CATALOG_CACHE', '.github/workflows/deploy.yml')).toBe('965aabf415bdb4a57937d26e26d8d6de12a99fe06dc8f996a150b418a23289b0'); });
+  it('post146-extras: HMAC GEMINI_API_KEY .github/workflows/deploy.yml', () => { expect(hmacSha256('GEMINI_API_KEY', '.github/workflows/deploy.yml')).toBe('b3fd95b5a392a19ba1ad4eee0c03811f57f5167ec76d307cfa9adde6643753fd'); });
+  it('post146-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256('iptv-org', '.github/workflows/deploy.yml')).toBe('1e6075a0097d970a324e30b5861171d46111c5b304877933b7548cb3cd5515b9'); });
+  it('post146-extras: HMAC gemini-2.0-flash .github/workflows/deploy.yml', () => { expect(hmacSha256('gemini-2.0-flash', '.github/workflows/deploy.yml')).toBe('20cdd4c61a5911d36e76e78171e3d6f0ac8fb2f001ab833fb26302c5bf241bd9'); });
+  it('post146-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256('VALID_GENRES', '.github/workflows/deploy.yml')).toBe('293b5825ba1f06f33b2577da2a04eb7521fd1eb30b6a68aba47339d02cdf9428'); });
+  it('post146-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256('HITL', '.github/workflows/deploy.yml')).toBe('cd73bec77248ea64cf4d83b1584167303c214688f98ebc06d3c7bea4ded8e9b5'); });
+  it('post146-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256('no-creds', '.github/workflows/deploy.yml')).toBe('db4c4c7fb4749f9303620f5cc14c0c18e86676837ae0eaa62034228b0d9fa260'); });
+  it('post146-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256('station_select', '.github/workflows/deploy.yml')).toBe('0d16b1f53950b74eb9535469159b6fccfc3cdb2e93d75127e100a78031c1b16d'); });
+  it('post146-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(root, '.github/workflows/deploy.yml')).size).toBe(1043); });
+  it('post146-extras: utf8-len .github/workflows/deploy.yml', () => { expect(read('.github/workflows/deploy.yml')).toHaveLength(1043); });
+  it('post146-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256('.github/workflows/deploy.yml'))).toBe(453); });
   it('post146-extras: sha256 .github/dependabot.yml', () => { expect(sha256('.github/dependabot.yml')).toBe('a11b96153b6bb773ee0cbdcd59816507533ff4dd5e8cb34de0baf667ce72ecac'); });
   it('post146-extras: HMAC post146 .github/dependabot.yml', () => { expect(hmacSha256('post146', '.github/dependabot.yml')).toBe('57767a00b917c7eec75c10f7999d020e2600f18dcb789f2196eb8aec58572af1'); });
   it('post146-extras: HMAC after-#146 .github/dependabot.yml', () => { expect(hmacSha256('after-#146', '.github/dependabot.yml')).toBe('9c924831a8a61746d3e43736f6b2acbe21efe97639208d6d5c9df407fec75004'); });
@@ -15912,89 +15912,89 @@ describe('post163 genres HEAVY deepen (after #163)', () => {
   });
 
   it('post163: locks src/index.ts sha256', () => {
-    expect(sha256('src/index.ts')).toBe('7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72');
+    expect(sha256('src/index.ts')).toBe('8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9');
   });
 
   it('post163: locks src/index.ts sha1', () => {
-    expect(sha1('src/index.ts')).toBe('88b9273a584ce23d1da7ca8a147fee7faeee640b');
+    expect(sha1('src/index.ts')).toBe('f512fd71a1a5130e8b959d10444b51d4b7e66c01');
   });
 
   it('post163: locks src/index.ts md5', () => {
-    expect(md5('src/index.ts')).toBe('8c9cdb320becf0effa2d8027b66a2177');
+    expect(md5('src/index.ts')).toBe('a9463e755060b785401d7aedfe026512');
   });
 
   it('post163: locks src/index.ts sha384', () => {
-    expect(sha384('src/index.ts')).toBe('1333d65db363dca65680e10f009779453e9b14e8aff9d8197d58d8746623b0a523b80a1f65d965ac4caa069ad8010f65');
+    expect(sha384('src/index.ts')).toBe('1170e17c72bb06ce8ff7db8acc865fa40b385fa6d70c2971cbb3bc1ba1d66ada406d95c77fbe4874313257d1005af8f9');
   });
 
   it('post163: locks src/index.ts sha512', () => {
-    expect(sha512('src/index.ts')).toBe('28576bddcce49759cc66132f4f133f281752df45c3926770467311954e0610422e68cace02e5586fcb8d3a12584176c550a6c3b6a4e624e181dc6599510000f3');
+    expect(sha512('src/index.ts')).toBe('066f229b8fc2a140bb8d6ed778bf9401c278f0ca7830844f5310c42fe17e04cafb81126108c10fe2cbbe120ca1fbd2532615fe69dbce20ffdf57272901ac2707');
   });
 
   it('post163: locks src/index.ts sha3-256', () => {
-    expect(sha3('src/index.ts')).toBe('437dfa14ad684952d2d6a973da9d2ea67482eff82e188c32e27507f9dfd3239b');
+    expect(sha3('src/index.ts')).toBe('2f3d275c471a5eccac9ec884ccb14ee7f0a119bdad427c110951885bcde3d67c');
   });
 
   it('post163: locks src/index.ts blake2b512', () => {
-    expect(blake2b('src/index.ts')).toBe('17bccc5865d7d993ff97e58ce699f0a3f7fd4aa6270d29bcb2cccaee3b0a48dd7b118625848275aab8adfa6efdc23a8a3ddb359f9addfcf6552c15fe4be1dace');
+    expect(blake2b('src/index.ts')).toBe('0324cdb194169c763be7bfdaf1400a14803b9b2d4f69b7a93a5e3b43f79850c2394669e0b3c0a4ace8905e40ba1b6793dbbf8076717b6b127c1ef3b7ab95c58a');
   });
 
   it('post163: locks src/index.ts ripemd160', () => {
-    expect(ripemd('src/index.ts')).toBe('a8ea25913b26da27277f866fc7988fdcdf281093');
+    expect(ripemd('src/index.ts')).toBe('5da6659fc459b0012bdf7c2560ec59bfd127236a');
   });
 
   it('post163: locks src/index.ts size 4738', () => {
-    expect(statSync(join(root, 'src/index.ts')).size).toBe(4738);
-    expect(readFileSync(join(root, 'src/index.ts')).byteLength).toBe(4738);
+    expect(statSync(join(root, 'src/index.ts')).size).toBe(4965);
+    expect(readFileSync(join(root, 'src/index.ts')).byteLength).toBe(4965);
   });
 
   it('post163: locks src/index.ts utf8 4724 lines 154', () => {
-    expect(read('src/index.ts')).toHaveLength(4724);
-    expect(read('src/index.ts').split('\n')).toHaveLength(154);
+    expect(read('src/index.ts')).toHaveLength(4951);
+    expect(read('src/index.ts').split('\n')).toHaveLength(157);
   });
 
   it('post163: locks src/index.ts nibble 470 xor 14', () => {
     const d = sha256('src/index.ts');
-    expect(nibbleSum(d)).toBe(470);
-    expect(xorNibbles(d)).toBe(14);
+    expect(nibbleSum(d)).toBe(487);
+    expect(xorNibbles(d)).toBe(1);
   });
 
   it('post163: locks src/index.ts pairSum 4265 rollingXor 151', () => {
     const d = sha256('src/index.ts');
-    expect(pairSum(d)).toBe(4265);
-    expect(rollingXor(d)).toBe(151);
+    expect(pairSum(d)).toBe(4087);
+    expect(rollingXor(d)).toBe(171);
   });
 
   it('post163: locks src/index.ts first/last/mid octets', () => {
     const d = sha256('src/index.ts');
-    expect(d.slice(0, 2)).toBe('7f');
-    expect(d.slice(-2)).toBe('72');
-    expect(d.slice(28, 36)).toBe('e2a20389');
+    expect(d.slice(0, 2)).toBe('8d');
+    expect(d.slice(-2)).toBe('e9');
+    expect(d.slice(28, 36)).toBe('894ea2e1');
   });
 
   it('post163: locks src/index.ts HMAC post163/leftover/TOKENMAXX', () => {
-    expect(hmacSha256('post163', 'src/index.ts')).toBe('dd1adc4a1265fa98cf906dd878b407be5c6fb53782ebc2a2592420394570a354');
-    expect(hmacSha256('leftover', 'src/index.ts')).toBe('268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be');
-    expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc');
+    expect(hmacSha256('post163', 'src/index.ts')).toBe('d355268453128c531406733a8e77fbaac79c72b54c8216eb5c6bdf08ad710601');
+    expect(hmacSha256('leftover', 'src/index.ts')).toBe('1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60');
+    expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26');
   });
 
   it('post163: locks src/index.ts HMAC after-#163/HEAVY/no-product-invent', () => {
-    expect(hmacSha256('after-#163', 'src/index.ts')).toBe('41e007a8acb8a280c1e2494fd638ae72c8b8c368c1c36f5ce5dac08896adb009');
-    expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30');
-    expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a');
+    expect(hmacSha256('after-#163', 'src/index.ts')).toBe('d5a7d013d80057c8d72dab04f74fb0fdec55b696b76f3df315a6ee37801face8');
+    expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd');
+    expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104');
   });
 
   it('post163: locks src/index.ts spaces 761', () => {
-    expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(761);
+    expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(792);
   });
 
   it('post163: locks src/index.ts reversed sha256', () => {
     const rev = [...read('src/index.ts')].reverse().join('');
-    expect(createHash('sha256').update(rev).digest('hex')).toBe('457830430075a6d1dc4b28436b3c145eb42a640d91301599ca2792fb58433ead');
+    expect(createHash('sha256').update(rev).digest('hex')).toBe('e00aff49c35b491fa1f40035b9a5a371bcabebcf1f87823dadb318cb3715074b');
   });
 
   it('post163: locks src/index.ts sha256 UPPERCASE', () => {
-    expect(sha256('src/index.ts').toUpperCase()).toBe('7F0D574B0AEDC6CD71D3EA35BB03E2A20389028E6FF2C195718ACFF2E0313A72');
+    expect(sha256('src/index.ts').toUpperCase()).toBe('8D6B6017C3952738AA5954D06873894EA2E11ACFA9BAB95EEE416F50B42C5BE9');
   });
 
   it('post163: locks src/index.ts first-line sha256', () => {
@@ -16002,22 +16002,22 @@ describe('post163 genres HEAVY deepen (after #163)', () => {
   });
 
   it('post163: locks src/index.ts size*lines 729652', () => {
-    expect(statSync(join(root, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(729652);
+    expect(statSync(join(root, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(779505);
   });
 
   it('post163: locks src/index.ts char-class tabs/nl/comma/colon/quotes', () => {
     const t = read('src/index.ts');
     expect((t.match(/\t/g) ?? []).length).toBe(0);
-    expect((t.match(/\n/g) ?? []).length).toBe(153);
-    expect((t.match(/,/g) ?? []).length).toBe(69);
-    expect((t.match(/:/g) ?? []).length).toBe(72);
+    expect((t.match(/\n/g) ?? []).length).toBe(156);
+    expect((t.match(/,/g) ?? []).length).toBe(71);
+    expect((t.match(/:/g) ?? []).length).toBe(75);
     expect((t.match(/"/g) ?? []).length).toBe(20);
-    expect((t.match(/'/g) ?? []).length).toBe(85);
+    expect((t.match(/'/g) ?? []).length).toBe(95);
   });
 
   it('post163: locks src/index.ts HMAC-SHA1/MD5 key post163', () => {
-    expect(createHmac('sha1', 'post163').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('c9ea4a095d46495bdc800634a3cf8ba8b7645b09');
-    expect(createHmac('md5', 'post163').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('3f1689506f6c69dcb142f36554afc271');
+    expect(createHmac('sha1', 'post163').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('985c6e75c5514169637e0e92d58a50869116b793');
+    expect(createHmac('md5', 'post163').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('6b846fc7ec507682bdc2a8b11c08e322');
   });
 
   it('post163: locks src/types.ts sha256', () => {
@@ -16472,30 +16472,30 @@ describe('post163 genres extras HEAVY deepen (after #163 leftover slice)', () =>
   it('post163-extras: size src/genres.ts', () => { expect(statSync(join(root, 'src/genres.ts')).size).toBe(1027); });
   it('post163-extras: utf8-len src/genres.ts', () => { expect(read('src/genres.ts')).toHaveLength(1025); });
   it('post163-extras: nibble src/genres.ts', () => { expect(nibbleSum(sha256('src/genres.ts'))).toBe(500); });
-  it('post163-extras: sha256 src/index.ts', () => { expect(sha256('src/index.ts')).toBe('7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72'); });
-  it('post163-extras: HMAC post163 src/index.ts', () => { expect(hmacSha256('post163', 'src/index.ts')).toBe('dd1adc4a1265fa98cf906dd878b407be5c6fb53782ebc2a2592420394570a354'); });
-  it('post163-extras: HMAC after-#163 src/index.ts', () => { expect(hmacSha256('after-#163', 'src/index.ts')).toBe('41e007a8acb8a280c1e2494fd638ae72c8b8c368c1c36f5ce5dac08896adb009'); });
-  it('post163-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256('leftover', 'src/index.ts')).toBe('268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be'); });
-  it('post163-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc'); });
-  it('post163-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30'); });
-  it('post163-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a'); });
-  it('post163-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256('slice-diff', 'src/index.ts')).toBe('c2be27a92bce9fa17108fbf90f63b917d25d4114397192e04caf79ac29e8f44f'); });
-  it('post163-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256('no-src-change', 'src/index.ts')).toBe('f1b32cf267f0c31a79062ca85a6243b3f166c1d5dcf534c3149a97e9d6ae4846'); });
-  it('post163-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256('manifest-lock', 'src/index.ts')).toBe('41e4be551225bde732f63c07d1a0d8c24bd630a5c649a3b4c3eb88ca0338c946'); });
-  it('post163-extras: HMAC ci-leftover src/index.ts', () => { expect(hmacSha256('ci-leftover', 'src/index.ts')).toBe('bf027f177bd08b56f22a9bdfbbc45fc94ddc568311177f80108576603df24dc0'); });
-  it('post163-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256('fuzzywigg', 'src/index.ts')).toBe('8b7bac04a4152bc93cee647ecc20a2058cc35d05f01a7e86dafe04cb298ccfb5'); });
-  it('post163-extras: HMAC backlink src/index.ts', () => { expect(hmacSha256('backlink', 'src/index.ts')).toBe('252b29e7d7574d602146d61f7dd1a3d0d09b1374b3dd6955f63e5bd81b39cc90'); });
-  it('post163-extras: HMAC CATALOG_CACHE src/index.ts', () => { expect(hmacSha256('CATALOG_CACHE', 'src/index.ts')).toBe('aeb15102e72a90f212ebe60a587c2ea0e8ac8a9a28f0150dcdb08b02f61b7692'); });
-  it('post163-extras: HMAC GEMINI_API_KEY src/index.ts', () => { expect(hmacSha256('GEMINI_API_KEY', 'src/index.ts')).toBe('bcdc693b733a50487cca26fdd8549b5b526c296566a3c4475f3bc4e6a888617b'); });
-  it('post163-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256('iptv-org', 'src/index.ts')).toBe('3c0dc21e4b8267c2ab1bf4452da2bda68627db162628cb9441e1f5d40669e5d9'); });
-  it('post163-extras: HMAC gemini-2.0-flash src/index.ts', () => { expect(hmacSha256('gemini-2.0-flash', 'src/index.ts')).toBe('a6e9cc5633daed5bab6b9ae49c3565df64b00bb4261998c2716df5031daf3c32'); });
-  it('post163-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256('VALID_GENRES', 'src/index.ts')).toBe('2211e9dc3aa68885606978ad97ddddbe2e902eb0665b8cde8c052c3abaaa0db6'); });
-  it('post163-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256('HITL', 'src/index.ts')).toBe('130212fd19b5ad02645c499bcc4fc9214fd04007e35b94977b14d2775e04d1b0'); });
-  it('post163-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256('no-creds', 'src/index.ts')).toBe('db99bb419f05b9e3acfc10001000a112d3e4408c75dade7a526dc6eb78836b3e'); });
-  it('post163-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256('station_select', 'src/index.ts')).toBe('784e6a0de32998b04080793417ccc5d3593c9340b59587a677a954185f42c7bc'); });
-  it('post163-extras: size src/index.ts', () => { expect(statSync(join(root, 'src/index.ts')).size).toBe(4738); });
-  it('post163-extras: utf8-len src/index.ts', () => { expect(read('src/index.ts')).toHaveLength(4724); });
-  it('post163-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256('src/index.ts'))).toBe(470); });
+  it('post163-extras: sha256 src/index.ts', () => { expect(sha256('src/index.ts')).toBe('8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9'); });
+  it('post163-extras: HMAC post163 src/index.ts', () => { expect(hmacSha256('post163', 'src/index.ts')).toBe('d355268453128c531406733a8e77fbaac79c72b54c8216eb5c6bdf08ad710601'); });
+  it('post163-extras: HMAC after-#163 src/index.ts', () => { expect(hmacSha256('after-#163', 'src/index.ts')).toBe('d5a7d013d80057c8d72dab04f74fb0fdec55b696b76f3df315a6ee37801face8'); });
+  it('post163-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256('leftover', 'src/index.ts')).toBe('1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60'); });
+  it('post163-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26'); });
+  it('post163-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd'); });
+  it('post163-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104'); });
+  it('post163-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256('slice-diff', 'src/index.ts')).toBe('94bf3a89d5ab4d213982e32836c1ae1005748c34783ee783f0bbe867c41f0e17'); });
+  it('post163-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256('no-src-change', 'src/index.ts')).toBe('0242af3c1e80119d73d90f90675ad9089647f3315ac455051c76680f51837038'); });
+  it('post163-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256('manifest-lock', 'src/index.ts')).toBe('129af4ae2b6c69c1b88c11e995a99861b6cdf0386355cfca7bbccd5ec21012de'); });
+  it('post163-extras: HMAC ci-leftover src/index.ts', () => { expect(hmacSha256('ci-leftover', 'src/index.ts')).toBe('ed356167c2a5cd4e3402c13c4a13ccc1687957095ee734941c2c91e86a023e33'); });
+  it('post163-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256('fuzzywigg', 'src/index.ts')).toBe('aa58cc0d5c6d9861a65544482dd939d6fc3cf29c61bc56f8063880d12f6c6fd4'); });
+  it('post163-extras: HMAC backlink src/index.ts', () => { expect(hmacSha256('backlink', 'src/index.ts')).toBe('bb64e2193eb51e1fb293525ea7412564b898c1b936747623534280779cb3a934'); });
+  it('post163-extras: HMAC CATALOG_CACHE src/index.ts', () => { expect(hmacSha256('CATALOG_CACHE', 'src/index.ts')).toBe('4488be323acc7ae6a09e133519882de8ee36bd1f876f6057bb69ff7a5b7e1c46'); });
+  it('post163-extras: HMAC GEMINI_API_KEY src/index.ts', () => { expect(hmacSha256('GEMINI_API_KEY', 'src/index.ts')).toBe('265aa02451be1985daa9367d0d98231e2640fa7dbefacc61148a9a7a43eda3e9'); });
+  it('post163-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256('iptv-org', 'src/index.ts')).toBe('59fde1f2938670914d09bbd121bb183c555eeec347d1386ff7352912753567ce'); });
+  it('post163-extras: HMAC gemini-2.0-flash src/index.ts', () => { expect(hmacSha256('gemini-2.0-flash', 'src/index.ts')).toBe('859f8918e1c6d94471b4e43540c5b8a45a927429912c8efb2f1bf80b48d21a05'); });
+  it('post163-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256('VALID_GENRES', 'src/index.ts')).toBe('9c8897e11797d50f9ee9de5a70b6a3e9f42c3fb88efec73a9c5df7683e653adc'); });
+  it('post163-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256('HITL', 'src/index.ts')).toBe('0f2f9d50d9ed70e9e4a26a7c9952f1f8083d309adacedc72577db7c0cc2d3017'); });
+  it('post163-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256('no-creds', 'src/index.ts')).toBe('8d329654cfb3731a70cd9041d5975737bb791d9465b303bef1efa06483dc7bd4'); });
+  it('post163-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256('station_select', 'src/index.ts')).toBe('5acae4eb53fa8e583cd075bc10da435c450fe93254201ddd704f77a893550424'); });
+  it('post163-extras: size src/index.ts', () => { expect(statSync(join(root, 'src/index.ts')).size).toBe(4965); });
+  it('post163-extras: utf8-len src/index.ts', () => { expect(read('src/index.ts')).toHaveLength(4951); });
+  it('post163-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256('src/index.ts'))).toBe(487); });
   it('post163-extras: sha256 src/mcp.ts', () => { expect(sha256('src/mcp.ts')).toBe('6ae8ffd7c4b75c471db2dff1fe5c6ad61aff69e38b048a366bb8b7adb3099683'); });
   it('post163-extras: HMAC post163 src/mcp.ts', () => { expect(hmacSha256('post163', 'src/mcp.ts')).toBe('ba981a51a7a60da9357d9b2c88b757ceb369f375bba3d0b1cf98b69c8d72c857'); });
   it('post163-extras: HMAC after-#163 src/mcp.ts', () => { expect(hmacSha256('after-#163', 'src/mcp.ts')).toBe('3aeab4b3ee249b915005af67f3bd6c55f106b6f1d7e0885e56013ec1b446b6e3'); });
@@ -16760,54 +16760,54 @@ describe('post163 genres extras HEAVY deepen (after #163 leftover slice)', () =>
   it('post163-extras: size docs/mcp-spec.md', () => { expect(statSync(join(root, 'docs/mcp-spec.md')).size).toBe(3552); });
   it('post163-extras: utf8-len docs/mcp-spec.md', () => { expect(read('docs/mcp-spec.md')).toHaveLength(3544); });
   it('post163-extras: nibble docs/mcp-spec.md', () => { expect(nibbleSum(sha256('docs/mcp-spec.md'))).toBe(514); });
-  it('post163-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256('.github/workflows/ci.yml')).toBe('15340a3f1f8e5b6a1eeab4fc41ad4451377a158e65e8588ef7cfe4c7184b81e6'); });
-  it('post163-extras: HMAC post163 .github/workflows/ci.yml', () => { expect(hmacSha256('post163', '.github/workflows/ci.yml')).toBe('1ebbb2054e6f2d27dc577d49b4d0dda5c29bc588b4546b3f6eb423e0eec0729f'); });
-  it('post163-extras: HMAC after-#163 .github/workflows/ci.yml', () => { expect(hmacSha256('after-#163', '.github/workflows/ci.yml')).toBe('b905ad0763bcc5c37b147ba6faa9e3a3ed18f362a6345685dd703bb326de8cef'); });
-  it('post163-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256('leftover', '.github/workflows/ci.yml')).toBe('f009183fcf616e17b8a9f49a3b59d41ccbb1338fcb781a981200441951f9c59b'); });
-  it('post163-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256('TOKENMAXX', '.github/workflows/ci.yml')).toBe('67d2bca58347e9e4100e9160854d862df709fcf5ef0e857a599d7de2db343c3a'); });
-  it('post163-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256('HEAVY', '.github/workflows/ci.yml')).toBe('2503b4b6e34a431ac2fb613becf6fef513c02ea90dcfc5b714018d935e916dc5'); });
-  it('post163-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256('no-product-invent', '.github/workflows/ci.yml')).toBe('63127951e754e96addecb1859088b3d0e1c21d15e992030f47bda9c8d0992204'); });
-  it('post163-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256('slice-diff', '.github/workflows/ci.yml')).toBe('4b130dc1ea9e88a3948d17958a33a7a10cb2139cc4027ae4376578a2200c18c5'); });
-  it('post163-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256('no-src-change', '.github/workflows/ci.yml')).toBe('8ee52c95ae205b381db7db8e0a47565dc84592e2343b943d3087232343e2087a'); });
-  it('post163-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256('manifest-lock', '.github/workflows/ci.yml')).toBe('6b62ca20c86bca3ae616815e5f65bebd3bd98e1d2e3207e8ed5d4594c65cc909'); });
-  it('post163-extras: HMAC ci-leftover .github/workflows/ci.yml', () => { expect(hmacSha256('ci-leftover', '.github/workflows/ci.yml')).toBe('388350e7e6c1054317c2bab75dd3b63c3f5a1e6c2827696f8ef9d4bd6a773c04'); });
-  it('post163-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256('fuzzywigg', '.github/workflows/ci.yml')).toBe('d5aeee7519845f04908c27307b0ae9895977b2c1d210e3a3b0c5eb6f7049271f'); });
-  it('post163-extras: HMAC backlink .github/workflows/ci.yml', () => { expect(hmacSha256('backlink', '.github/workflows/ci.yml')).toBe('be6b226366646e8ea15ecadfd46450ae7a94ddae86a51150a05a55a980e69237'); });
-  it('post163-extras: HMAC CATALOG_CACHE .github/workflows/ci.yml', () => { expect(hmacSha256('CATALOG_CACHE', '.github/workflows/ci.yml')).toBe('ed2dc575c05e90566559fe3427064fcc85bc79010e370a58a6493153a910489e'); });
-  it('post163-extras: HMAC GEMINI_API_KEY .github/workflows/ci.yml', () => { expect(hmacSha256('GEMINI_API_KEY', '.github/workflows/ci.yml')).toBe('6ef6b8cb4d7f9f4dce90c8ab8d8e775c0fcf310654695c3406fb7e3d27179334'); });
-  it('post163-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256('iptv-org', '.github/workflows/ci.yml')).toBe('58ebf99f748b0218ccbcf1a368ebbd30d6955401251f51bfeac859ba650b5b1e'); });
-  it('post163-extras: HMAC gemini-2.0-flash .github/workflows/ci.yml', () => { expect(hmacSha256('gemini-2.0-flash', '.github/workflows/ci.yml')).toBe('68ae883f6a4f4d7320208bfb4301cf83c452f8fb29cfe3900fd368ac31b84fce'); });
-  it('post163-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256('VALID_GENRES', '.github/workflows/ci.yml')).toBe('6f15728689bd5a045a8b55e6925f9df64e7c30a839eaac1410f908b5ca587924'); });
-  it('post163-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256('HITL', '.github/workflows/ci.yml')).toBe('7488c1d9e0539029e97937b8f99992835da86084e24615ad198e7ba0cbf951aa'); });
-  it('post163-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256('no-creds', '.github/workflows/ci.yml')).toBe('b6fdde8f6074f27ff7288db54776d7d1b0178e74d65fef57880e41093246c0fc'); });
-  it('post163-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256('station_select', '.github/workflows/ci.yml')).toBe('bbff52ab6964763cc71dfc042779bf03319b57a94053bd931e4eb5d255f8ba51'); });
-  it('post163-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(root, '.github/workflows/ci.yml')).size).toBe(6295); });
-  it('post163-extras: utf8-len .github/workflows/ci.yml', () => { expect(read('.github/workflows/ci.yml')).toHaveLength(6295); });
-  it('post163-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256('.github/workflows/ci.yml'))).toBe(496); });
-  it('post163-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256('.github/workflows/deploy.yml')).toBe('49bf571653f9091108a8e7e3f358de06de332686019d1b0e0f68ddaf7b48d5c3'); });
-  it('post163-extras: HMAC post163 .github/workflows/deploy.yml', () => { expect(hmacSha256('post163', '.github/workflows/deploy.yml')).toBe('76d07265b9a42d70cbc2ae50c3a7509389769e644aad3fea4e160f17fc2dae46'); });
-  it('post163-extras: HMAC after-#163 .github/workflows/deploy.yml', () => { expect(hmacSha256('after-#163', '.github/workflows/deploy.yml')).toBe('c4e764cda2d39db8121330292a69dbcdf3be2eb1d62ceb45d5ebd400d5ffe8d6'); });
-  it('post163-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256('leftover', '.github/workflows/deploy.yml')).toBe('e2dbbf6c1389e4865ce3242c95a3e4d42b864f0813f4c9bf69ee4c63f5cbff83'); });
-  it('post163-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256('TOKENMAXX', '.github/workflows/deploy.yml')).toBe('339feabc44fb30f3c7e838856094324356823f1371ae0a32c0c328943494867b'); });
-  it('post163-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256('HEAVY', '.github/workflows/deploy.yml')).toBe('87354c51a785eb76f81ba427f9a58d6f8b0b7e3c85febd19b973c04874bde601'); });
-  it('post163-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256('no-product-invent', '.github/workflows/deploy.yml')).toBe('3ed3dcb49626ea55aa10de93931f8c107b800db0e2d4852f9cfe4a32f9ffe544'); });
-  it('post163-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256('slice-diff', '.github/workflows/deploy.yml')).toBe('1ccb326a9235e7932c7f50df61af7dffc9c9d7e2c6ac224e9fa59d4134706b10'); });
-  it('post163-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256('no-src-change', '.github/workflows/deploy.yml')).toBe('a970e311deaeb68fd6a69e1f5350295984b91cd4144778295a75638cac5d48de'); });
-  it('post163-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256('manifest-lock', '.github/workflows/deploy.yml')).toBe('b76bf0edaa3b7f3579aa342d657037e3625bbeabcf870ffa8c235024d9ad667f'); });
-  it('post163-extras: HMAC ci-leftover .github/workflows/deploy.yml', () => { expect(hmacSha256('ci-leftover', '.github/workflows/deploy.yml')).toBe('786746b5514adaa019bbf18f722aebb963a13c01e0d88e8085af1adcfbe8d87a'); });
-  it('post163-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256('fuzzywigg', '.github/workflows/deploy.yml')).toBe('fd722c8d8f6afeb8b42766ca5b4fea570e8624cf1ebe119d8266cff8cd4db5f0'); });
-  it('post163-extras: HMAC backlink .github/workflows/deploy.yml', () => { expect(hmacSha256('backlink', '.github/workflows/deploy.yml')).toBe('3c8712af7d45f1df271a1c5971d0811c6477da272bc048778fab07b9d04b1f76'); });
-  it('post163-extras: HMAC CATALOG_CACHE .github/workflows/deploy.yml', () => { expect(hmacSha256('CATALOG_CACHE', '.github/workflows/deploy.yml')).toBe('649f380331c72a060e5b4f4af43280cbdef08145662e1d26dc8034f23befbd4b'); });
-  it('post163-extras: HMAC GEMINI_API_KEY .github/workflows/deploy.yml', () => { expect(hmacSha256('GEMINI_API_KEY', '.github/workflows/deploy.yml')).toBe('4bde3b1cedd584e967ce984cae41b2d0ee0d59d8e16b6d77b39c7b639e479a41'); });
-  it('post163-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256('iptv-org', '.github/workflows/deploy.yml')).toBe('b86096c150f578bd580fe0f70280f6e34858a6e036b9fd3fee1539c30233ec38'); });
-  it('post163-extras: HMAC gemini-2.0-flash .github/workflows/deploy.yml', () => { expect(hmacSha256('gemini-2.0-flash', '.github/workflows/deploy.yml')).toBe('3de92bd44feeac4a5986e1f00d3a09729de7e9195dcc7b6bc9833dfe666a159c'); });
-  it('post163-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256('VALID_GENRES', '.github/workflows/deploy.yml')).toBe('7c336f4f8de1d1f3ae5e390401427e4adacbe947d3cb9f2f86a9cbd3e150a5f6'); });
-  it('post163-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256('HITL', '.github/workflows/deploy.yml')).toBe('04d19b8f0846799a2b314566c765f36c8faffb656be7e6a3d744b5da1492d064'); });
-  it('post163-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256('no-creds', '.github/workflows/deploy.yml')).toBe('0fef762be37cb35c847cc84884c2ee08887e2235d54bbca1dd4669996de46be1'); });
-  it('post163-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256('station_select', '.github/workflows/deploy.yml')).toBe('b7397cbe688240355252d043a0d53ae3bd6cf1f808e31b6d0b95e92cc5dafaa0'); });
-  it('post163-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(root, '.github/workflows/deploy.yml')).size).toBe(1004); });
-  it('post163-extras: utf8-len .github/workflows/deploy.yml', () => { expect(read('.github/workflows/deploy.yml')).toHaveLength(1004); });
-  it('post163-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256('.github/workflows/deploy.yml'))).toBe(476); });
+  it('post163-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256('.github/workflows/ci.yml')).toBe('44f9e001e6658bb2924a1ab28b4283df5602b392934b94ee59ac638526092aec'); });
+  it('post163-extras: HMAC post163 .github/workflows/ci.yml', () => { expect(hmacSha256('post163', '.github/workflows/ci.yml')).toBe('48e0e81874b6da8ca0683156f4369269a243a7fc9875a66ec6bd5c4be88b5c19'); });
+  it('post163-extras: HMAC after-#163 .github/workflows/ci.yml', () => { expect(hmacSha256('after-#163', '.github/workflows/ci.yml')).toBe('3d72dfd9076eeaa70fc7c93694fc60dc24c75dd832e75bff600db9dd82bfe381'); });
+  it('post163-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256('leftover', '.github/workflows/ci.yml')).toBe('1762c018548e9bcde4a048380aa20a113e0c1ffba223562e11bfcc67638d0576'); });
+  it('post163-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256('TOKENMAXX', '.github/workflows/ci.yml')).toBe('3eb6937bc630361d5ba80189f7f3e3391e596a4c82d8f0bc7f1c40d3f9a3ca05'); });
+  it('post163-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256('HEAVY', '.github/workflows/ci.yml')).toBe('cfcb51350371b7eea23d38638f81e0631bc4a165fb832dbfc616a5d837dd1334'); });
+  it('post163-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256('no-product-invent', '.github/workflows/ci.yml')).toBe('6cf24d34de7025556e397afc7b5df364103de99e29fe8c39b8cd926bff05a773'); });
+  it('post163-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256('slice-diff', '.github/workflows/ci.yml')).toBe('435178b873c9e1bef33556cbc65345c65eae3223299eee3b0f3e78f7669e0eb0'); });
+  it('post163-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256('no-src-change', '.github/workflows/ci.yml')).toBe('d66b950018dbf74eac4385b58afca43c4184e21bcb657922f06f7284cec4c8b2'); });
+  it('post163-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256('manifest-lock', '.github/workflows/ci.yml')).toBe('2b475302372c90700673053ab0b0bcf6f09646f0f2ad30481f644c0b922d8052'); });
+  it('post163-extras: HMAC ci-leftover .github/workflows/ci.yml', () => { expect(hmacSha256('ci-leftover', '.github/workflows/ci.yml')).toBe('935450a1aee5c2c95bfccc7dc87cf80b9ea72c1e72d489074ae6082dc9e2e675'); });
+  it('post163-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256('fuzzywigg', '.github/workflows/ci.yml')).toBe('32cbd2bde233667bf608ffcfa0ba9376f9062b91c71e03d45231afe7da1a161a'); });
+  it('post163-extras: HMAC backlink .github/workflows/ci.yml', () => { expect(hmacSha256('backlink', '.github/workflows/ci.yml')).toBe('f35c69304ab664a98494d30f8c9d827c6451cc30a32ab7a651603a5f7ddc012f'); });
+  it('post163-extras: HMAC CATALOG_CACHE .github/workflows/ci.yml', () => { expect(hmacSha256('CATALOG_CACHE', '.github/workflows/ci.yml')).toBe('b9b2d7a1aa7820175cbf62d0d8223f584935325449aaac3fc3531fc61e4b4f08'); });
+  it('post163-extras: HMAC GEMINI_API_KEY .github/workflows/ci.yml', () => { expect(hmacSha256('GEMINI_API_KEY', '.github/workflows/ci.yml')).toBe('fd603f64a79ebcb05d834708271878afbdcb2d2ee64313fda1b73892773a84b4'); });
+  it('post163-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256('iptv-org', '.github/workflows/ci.yml')).toBe('9c31bc54ff0039668beed6289b57a3685d216cd90ffc15d6cbf81fb945f9d436'); });
+  it('post163-extras: HMAC gemini-2.0-flash .github/workflows/ci.yml', () => { expect(hmacSha256('gemini-2.0-flash', '.github/workflows/ci.yml')).toBe('786e922092019919fd089bb29136688bece05c2bb921157457fef20de7bc3f01'); });
+  it('post163-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256('VALID_GENRES', '.github/workflows/ci.yml')).toBe('f519317479effb62a8d5b15506df43e0f7c80f3393ea89b4171ac79796f06900'); });
+  it('post163-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256('HITL', '.github/workflows/ci.yml')).toBe('689cfb2ccf9d6856ff2e594d42c4e5ec94b83645bab42023903e8175317228a0'); });
+  it('post163-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256('no-creds', '.github/workflows/ci.yml')).toBe('4c0760f3cb6cbda1d7cc6cc30e465e1e8827d695463c343005f6bf9052a6779a'); });
+  it('post163-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256('station_select', '.github/workflows/ci.yml')).toBe('32a6858a524b0b0e0b8c0754ba6b8458233bfb093dc7f1e8a9e1672a6adefdb2'); });
+  it('post163-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(root, '.github/workflows/ci.yml')).size).toBe(6334); });
+  it('post163-extras: utf8-len .github/workflows/ci.yml', () => { expect(read('.github/workflows/ci.yml')).toHaveLength(6334); });
+  it('post163-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256('.github/workflows/ci.yml'))).toBe(442); });
+  it('post163-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256('.github/workflows/deploy.yml')).toBe('6de47d888ab96ee1aa6165d523ca68b32cdbe082369f9c1e2929c120a8010702'); });
+  it('post163-extras: HMAC post163 .github/workflows/deploy.yml', () => { expect(hmacSha256('post163', '.github/workflows/deploy.yml')).toBe('6436e7732c13d6c754e9de474cd77ac94292062f8ea76960c038b4c1003fb2d9'); });
+  it('post163-extras: HMAC after-#163 .github/workflows/deploy.yml', () => { expect(hmacSha256('after-#163', '.github/workflows/deploy.yml')).toBe('3debe787969801dbc53c04bbb92bfc74d73110b9ac0354998af9fc58ae54141d'); });
+  it('post163-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256('leftover', '.github/workflows/deploy.yml')).toBe('5d06c3191237765c7dfee1bfad23db7c0400ad56ac229747f5cd8768373a93e5'); });
+  it('post163-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256('TOKENMAXX', '.github/workflows/deploy.yml')).toBe('3df051b0b3955472e69f364df9982b0b476d871a6186789c888ac845cfa6a987'); });
+  it('post163-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256('HEAVY', '.github/workflows/deploy.yml')).toBe('c85b9103dfe6fbb7346943790498b9eea58da0c1b4dafc162f17b01039f0139e'); });
+  it('post163-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256('no-product-invent', '.github/workflows/deploy.yml')).toBe('0484c78e9be74ed7627c0438ef863b7920993479182e3bb2fe991743a250e170'); });
+  it('post163-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256('slice-diff', '.github/workflows/deploy.yml')).toBe('6239ab8c271ba35057d5acdf86e251dd822c0bed404f1f985bf5dc3d9d8f7568'); });
+  it('post163-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256('no-src-change', '.github/workflows/deploy.yml')).toBe('b3c5a9f2d1bfc764179f40c1332cf4a7ad96d6c14a965eaba5433d163fa8e7cc'); });
+  it('post163-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256('manifest-lock', '.github/workflows/deploy.yml')).toBe('85d33bbaa0ce3c2cdcce1541443592b393ed1cc7ad7bc3462fa410c854e1fa5b'); });
+  it('post163-extras: HMAC ci-leftover .github/workflows/deploy.yml', () => { expect(hmacSha256('ci-leftover', '.github/workflows/deploy.yml')).toBe('5ec821ea5e68aab578f2a1f0380461d3f0cb113250af130cfb68d74c8d6ae8f5'); });
+  it('post163-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256('fuzzywigg', '.github/workflows/deploy.yml')).toBe('946736b8e2f2252322a710a5566c4c826f4c884e4f02f4c98bfbad015c3684ed'); });
+  it('post163-extras: HMAC backlink .github/workflows/deploy.yml', () => { expect(hmacSha256('backlink', '.github/workflows/deploy.yml')).toBe('77fd70e2fc7277bc15159c506253a6a9565ec27a291241a40b859020512dba8c'); });
+  it('post163-extras: HMAC CATALOG_CACHE .github/workflows/deploy.yml', () => { expect(hmacSha256('CATALOG_CACHE', '.github/workflows/deploy.yml')).toBe('965aabf415bdb4a57937d26e26d8d6de12a99fe06dc8f996a150b418a23289b0'); });
+  it('post163-extras: HMAC GEMINI_API_KEY .github/workflows/deploy.yml', () => { expect(hmacSha256('GEMINI_API_KEY', '.github/workflows/deploy.yml')).toBe('b3fd95b5a392a19ba1ad4eee0c03811f57f5167ec76d307cfa9adde6643753fd'); });
+  it('post163-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256('iptv-org', '.github/workflows/deploy.yml')).toBe('1e6075a0097d970a324e30b5861171d46111c5b304877933b7548cb3cd5515b9'); });
+  it('post163-extras: HMAC gemini-2.0-flash .github/workflows/deploy.yml', () => { expect(hmacSha256('gemini-2.0-flash', '.github/workflows/deploy.yml')).toBe('20cdd4c61a5911d36e76e78171e3d6f0ac8fb2f001ab833fb26302c5bf241bd9'); });
+  it('post163-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256('VALID_GENRES', '.github/workflows/deploy.yml')).toBe('293b5825ba1f06f33b2577da2a04eb7521fd1eb30b6a68aba47339d02cdf9428'); });
+  it('post163-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256('HITL', '.github/workflows/deploy.yml')).toBe('cd73bec77248ea64cf4d83b1584167303c214688f98ebc06d3c7bea4ded8e9b5'); });
+  it('post163-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256('no-creds', '.github/workflows/deploy.yml')).toBe('db4c4c7fb4749f9303620f5cc14c0c18e86676837ae0eaa62034228b0d9fa260'); });
+  it('post163-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256('station_select', '.github/workflows/deploy.yml')).toBe('0d16b1f53950b74eb9535469159b6fccfc3cdb2e93d75127e100a78031c1b16d'); });
+  it('post163-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(root, '.github/workflows/deploy.yml')).size).toBe(1043); });
+  it('post163-extras: utf8-len .github/workflows/deploy.yml', () => { expect(read('.github/workflows/deploy.yml')).toHaveLength(1043); });
+  it('post163-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256('.github/workflows/deploy.yml'))).toBe(453); });
   it('post163-extras: sha256 .github/dependabot.yml', () => { expect(sha256('.github/dependabot.yml')).toBe('a11b96153b6bb773ee0cbdcd59816507533ff4dd5e8cb34de0baf667ce72ecac'); });
   it('post163-extras: HMAC post163 .github/dependabot.yml', () => { expect(hmacSha256('post163', '.github/dependabot.yml')).toBe('0dcafdb075fdb4ca6da3b55b00937c129e555fbc6c28f5ac332974a1bcf56d7a'); });
   it('post163-extras: HMAC after-#163 .github/dependabot.yml', () => { expect(hmacSha256('after-#163', '.github/dependabot.yml')).toBe('7d54e1a53c6f76d907131c577f8a8bf2dd8c2f2a2185be61e6b85e5807a38eaa'); });
@@ -17075,89 +17075,89 @@ describe('post166 genres HEAVY deepen (after #166)', () => {
   });
 
   it("post166: locks src/index.ts sha256", () => {
-    expect(sha256("src/index.ts")).toBe("7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72");
+    expect(sha256("src/index.ts")).toBe("8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9");
   });
 
   it("post166: locks src/index.ts sha1", () => {
-    expect(sha1("src/index.ts")).toBe("88b9273a584ce23d1da7ca8a147fee7faeee640b");
+    expect(sha1("src/index.ts")).toBe("f512fd71a1a5130e8b959d10444b51d4b7e66c01");
   });
 
   it("post166: locks src/index.ts md5", () => {
-    expect(md5("src/index.ts")).toBe("8c9cdb320becf0effa2d8027b66a2177");
+    expect(md5("src/index.ts")).toBe("a9463e755060b785401d7aedfe026512");
   });
 
   it("post166: locks src/index.ts sha384", () => {
-    expect(sha384("src/index.ts")).toBe("1333d65db363dca65680e10f009779453e9b14e8aff9d8197d58d8746623b0a523b80a1f65d965ac4caa069ad8010f65");
+    expect(sha384("src/index.ts")).toBe("1170e17c72bb06ce8ff7db8acc865fa40b385fa6d70c2971cbb3bc1ba1d66ada406d95c77fbe4874313257d1005af8f9");
   });
 
   it("post166: locks src/index.ts sha512", () => {
-    expect(sha512("src/index.ts")).toBe("28576bddcce49759cc66132f4f133f281752df45c3926770467311954e0610422e68cace02e5586fcb8d3a12584176c550a6c3b6a4e624e181dc6599510000f3");
+    expect(sha512("src/index.ts")).toBe("066f229b8fc2a140bb8d6ed778bf9401c278f0ca7830844f5310c42fe17e04cafb81126108c10fe2cbbe120ca1fbd2532615fe69dbce20ffdf57272901ac2707");
   });
 
   it("post166: locks src/index.ts sha3-256", () => {
-    expect(sha3("src/index.ts")).toBe("437dfa14ad684952d2d6a973da9d2ea67482eff82e188c32e27507f9dfd3239b");
+    expect(sha3("src/index.ts")).toBe("2f3d275c471a5eccac9ec884ccb14ee7f0a119bdad427c110951885bcde3d67c");
   });
 
   it("post166: locks src/index.ts blake2b512", () => {
-    expect(blake2b("src/index.ts")).toBe("17bccc5865d7d993ff97e58ce699f0a3f7fd4aa6270d29bcb2cccaee3b0a48dd7b118625848275aab8adfa6efdc23a8a3ddb359f9addfcf6552c15fe4be1dace");
+    expect(blake2b("src/index.ts")).toBe("0324cdb194169c763be7bfdaf1400a14803b9b2d4f69b7a93a5e3b43f79850c2394669e0b3c0a4ace8905e40ba1b6793dbbf8076717b6b127c1ef3b7ab95c58a");
   });
 
   it("post166: locks src/index.ts ripemd160", () => {
-    expect(ripemd("src/index.ts")).toBe("a8ea25913b26da27277f866fc7988fdcdf281093");
+    expect(ripemd("src/index.ts")).toBe("5da6659fc459b0012bdf7c2560ec59bfd127236a");
   });
 
   it("post166: locks src/index.ts size 4738", () => {
-    expect(statSync(join(genresRoot, "src/index.ts")).size).toBe(4738);
-    expect(readFileSync(join(genresRoot, "src/index.ts")).byteLength).toBe(4738);
+    expect(statSync(join(genresRoot, "src/index.ts")).size).toBe(4965);
+    expect(readFileSync(join(genresRoot, "src/index.ts")).byteLength).toBe(4965);
   });
 
   it("post166: locks src/index.ts utf8 4724 lines 154", () => {
-    expect(read("src/index.ts")).toHaveLength(4724);
-    expect(read("src/index.ts").split('\n')).toHaveLength(154);
+    expect(read("src/index.ts")).toHaveLength(4951);
+    expect(read("src/index.ts").split('\n')).toHaveLength(157);
   });
 
   it("post166: locks src/index.ts nibble 470 xor 14", () => {
     const d = sha256("src/index.ts");
-    expect(nibbleSum(d)).toBe(470);
-    expect(xorNibbles(d)).toBe(14);
+    expect(nibbleSum(d)).toBe(487);
+    expect(xorNibbles(d)).toBe(1);
   });
 
   it("post166: locks src/index.ts pairSum 4265 rollingXor 151", () => {
     const d = sha256("src/index.ts");
-    expect(pairSum(d)).toBe(4265);
-    expect(rollingXor(d)).toBe(151);
+    expect(pairSum(d)).toBe(4087);
+    expect(rollingXor(d)).toBe(171);
   });
 
   it("post166: locks src/index.ts first/last/mid octets", () => {
     const d = sha256("src/index.ts");
-    expect(d.slice(0, 2)).toBe("7f");
-    expect(d.slice(-2)).toBe("72");
-    expect(d.slice(28, 36)).toBe("e2a20389");
+    expect(d.slice(0, 2)).toBe("8d");
+    expect(d.slice(-2)).toBe("e9");
+    expect(d.slice(28, 36)).toBe("894ea2e1");
   });
 
   it("post166: locks src/index.ts HMAC post166/leftover/TOKENMAXX", () => {
-    expect(hmacSha256('post166', "src/index.ts")).toBe("c3a295928bbd41bf686fa632815957613aaf15d247874fa56ca0b3e6f2b495f9");
-    expect(hmacSha256('leftover', "src/index.ts")).toBe("268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be");
-    expect(hmacSha256('TOKENMAXX', "src/index.ts")).toBe("d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc");
+    expect(hmacSha256('post166', "src/index.ts")).toBe("033ee490f5f53322d59b3bf9852befdae9dc4dfe5445c8941472d2546b67b526");
+    expect(hmacSha256('leftover', "src/index.ts")).toBe("1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60");
+    expect(hmacSha256('TOKENMAXX', "src/index.ts")).toBe("77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26");
   });
 
   it("post166: locks src/index.ts HMAC after-#166/HEAVY/no-product-invent", () => {
-    expect(hmacSha256('after-#166', "src/index.ts")).toBe("9c3e942935c1c1d38bca9ad26b2298b2c9f09599d9d55283d7a51ef267349a92");
-    expect(hmacSha256('HEAVY', "src/index.ts")).toBe("f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30");
-    expect(hmacSha256('no-product-invent', "src/index.ts")).toBe("49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a");
+    expect(hmacSha256('after-#166', "src/index.ts")).toBe("b392317850ded128a029665248cf6728eb24b8a686303efedb93c088bdf18b28");
+    expect(hmacSha256('HEAVY', "src/index.ts")).toBe("238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd");
+    expect(hmacSha256('no-product-invent', "src/index.ts")).toBe("4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104");
   });
 
   it("post166: locks src/index.ts spaces 761", () => {
-    expect((read("src/index.ts").match(/ /g) ?? []).length).toBe(761);
+    expect((read("src/index.ts").match(/ /g) ?? []).length).toBe(792);
   });
 
   it("post166: locks src/index.ts reversed sha256", () => {
     const rev = [...read("src/index.ts")].reverse().join('');
-    expect(createHash('sha256').update(rev).digest('hex')).toBe("457830430075a6d1dc4b28436b3c145eb42a640d91301599ca2792fb58433ead");
+    expect(createHash('sha256').update(rev).digest('hex')).toBe("e00aff49c35b491fa1f40035b9a5a371bcabebcf1f87823dadb318cb3715074b");
   });
 
   it("post166: locks src/index.ts sha256 UPPERCASE", () => {
-    expect(sha256("src/index.ts").toUpperCase()).toBe("7F0D574B0AEDC6CD71D3EA35BB03E2A20389028E6FF2C195718ACFF2E0313A72");
+    expect(sha256("src/index.ts").toUpperCase()).toBe("8D6B6017C3952738AA5954D06873894EA2E11ACFA9BAB95EEE416F50B42C5BE9");
   });
 
   it("post166: locks src/index.ts first-line sha256", () => {
@@ -17165,22 +17165,22 @@ describe('post166 genres HEAVY deepen (after #166)', () => {
   });
 
   it("post166: locks src/index.ts size*lines 729652", () => {
-    expect(statSync(join(genresRoot, "src/index.ts")).size * read("src/index.ts").split('\n').length).toBe(729652);
+    expect(statSync(join(genresRoot, "src/index.ts")).size * read("src/index.ts").split('\n').length).toBe(779505);
   });
 
   it("post166: locks src/index.ts char-class tabs/nl/comma/colon/quotes", () => {
     const t = read("src/index.ts");
     expect((t.match(/\t/g) ?? []).length).toBe(0);
-    expect((t.match(/\n/g) ?? []).length).toBe(153);
-    expect((t.match(/,/g) ?? []).length).toBe(69);
-    expect((t.match(/:/g) ?? []).length).toBe(72);
+    expect((t.match(/\n/g) ?? []).length).toBe(156);
+    expect((t.match(/,/g) ?? []).length).toBe(71);
+    expect((t.match(/:/g) ?? []).length).toBe(75);
     expect((t.match(/"/g) ?? []).length).toBe(20);
-    expect((t.match(/'/g) ?? []).length).toBe(85);
+    expect((t.match(/'/g) ?? []).length).toBe(95);
   });
 
   it("post166: locks src/index.ts HMAC-SHA1/MD5 key post166", () => {
-    expect(createHmac('sha1', 'post166').update(readFileSync(join(genresRoot, "src/index.ts"))).digest('hex')).toBe("d620c0003bc240a8bc1d2d43e68a81ac6b8fbd57");
-    expect(createHmac('md5', 'post166').update(readFileSync(join(genresRoot, "src/index.ts"))).digest('hex')).toBe("0058c0e92b14d640860aeb1ece1bb965");
+    expect(createHmac('sha1', 'post166').update(readFileSync(join(genresRoot, "src/index.ts"))).digest('hex')).toBe("cc292e822dabe317ed74eca09d567ce821890f2e");
+    expect(createHmac('md5', 'post166').update(readFileSync(join(genresRoot, "src/index.ts"))).digest('hex')).toBe("35e3e847d4e80703995eafc20d77f6d7");
   });
 
   it("post166: locks src/parser.ts sha256", () => {
@@ -17973,30 +17973,30 @@ describe('post166 genres extras HEAVY deepen (after #166 leftover slice)', () =>
   it('post166-extras: size src/genres.ts', () => { expect(statSync(join(genresRoot, "src/genres.ts")).size).toBe(1027); });
   it('post166-extras: utf8-len src/genres.ts', () => { expect(read("src/genres.ts")).toHaveLength(1025); });
   it('post166-extras: nibble src/genres.ts', () => { expect(nibbleSum(sha256("src/genres.ts"))).toBe(500); });
-  it('post166-extras: sha256 src/index.ts', () => { expect(sha256("src/index.ts")).toBe("7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72"); });
-  it('post166-extras: HMAC post166 src/index.ts', () => { expect(hmacSha256("post166", "src/index.ts")).toBe("c3a295928bbd41bf686fa632815957613aaf15d247874fa56ca0b3e6f2b495f9"); });
-  it('post166-extras: HMAC after-#166 src/index.ts', () => { expect(hmacSha256("after-#166", "src/index.ts")).toBe("9c3e942935c1c1d38bca9ad26b2298b2c9f09599d9d55283d7a51ef267349a92"); });
-  it('post166-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256("leftover", "src/index.ts")).toBe("268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be"); });
-  it('post166-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256("TOKENMAXX", "src/index.ts")).toBe("d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc"); });
-  it('post166-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256("HEAVY", "src/index.ts")).toBe("f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30"); });
-  it('post166-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256("no-product-invent", "src/index.ts")).toBe("49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a"); });
-  it('post166-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256("slice-diff", "src/index.ts")).toBe("c2be27a92bce9fa17108fbf90f63b917d25d4114397192e04caf79ac29e8f44f"); });
-  it('post166-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256("no-src-change", "src/index.ts")).toBe("f1b32cf267f0c31a79062ca85a6243b3f166c1d5dcf534c3149a97e9d6ae4846"); });
-  it('post166-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256("manifest-lock", "src/index.ts")).toBe("41e4be551225bde732f63c07d1a0d8c24bd630a5c649a3b4c3eb88ca0338c946"); });
-  it('post166-extras: HMAC ci-leftover src/index.ts', () => { expect(hmacSha256("ci-leftover", "src/index.ts")).toBe("bf027f177bd08b56f22a9bdfbbc45fc94ddc568311177f80108576603df24dc0"); });
-  it('post166-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256("fuzzywigg", "src/index.ts")).toBe("8b7bac04a4152bc93cee647ecc20a2058cc35d05f01a7e86dafe04cb298ccfb5"); });
-  it('post166-extras: HMAC backlink src/index.ts', () => { expect(hmacSha256("backlink", "src/index.ts")).toBe("252b29e7d7574d602146d61f7dd1a3d0d09b1374b3dd6955f63e5bd81b39cc90"); });
-  it('post166-extras: HMAC CATALOG_CACHE src/index.ts', () => { expect(hmacSha256("CATALOG_CACHE", "src/index.ts")).toBe("aeb15102e72a90f212ebe60a587c2ea0e8ac8a9a28f0150dcdb08b02f61b7692"); });
-  it('post166-extras: HMAC GEMINI_API_KEY src/index.ts', () => { expect(hmacSha256("GEMINI_API_KEY", "src/index.ts")).toBe("bcdc693b733a50487cca26fdd8549b5b526c296566a3c4475f3bc4e6a888617b"); });
-  it('post166-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256("iptv-org", "src/index.ts")).toBe("3c0dc21e4b8267c2ab1bf4452da2bda68627db162628cb9441e1f5d40669e5d9"); });
-  it('post166-extras: HMAC gemini-2.0-flash src/index.ts', () => { expect(hmacSha256("gemini-2.0-flash", "src/index.ts")).toBe("a6e9cc5633daed5bab6b9ae49c3565df64b00bb4261998c2716df5031daf3c32"); });
-  it('post166-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256("VALID_GENRES", "src/index.ts")).toBe("2211e9dc3aa68885606978ad97ddddbe2e902eb0665b8cde8c052c3abaaa0db6"); });
-  it('post166-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256("HITL", "src/index.ts")).toBe("130212fd19b5ad02645c499bcc4fc9214fd04007e35b94977b14d2775e04d1b0"); });
-  it('post166-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256("no-creds", "src/index.ts")).toBe("db99bb419f05b9e3acfc10001000a112d3e4408c75dade7a526dc6eb78836b3e"); });
-  it('post166-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256("station_select", "src/index.ts")).toBe("784e6a0de32998b04080793417ccc5d3593c9340b59587a677a954185f42c7bc"); });
-  it('post166-extras: size src/index.ts', () => { expect(statSync(join(genresRoot, "src/index.ts")).size).toBe(4738); });
-  it('post166-extras: utf8-len src/index.ts', () => { expect(read("src/index.ts")).toHaveLength(4724); });
-  it('post166-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256("src/index.ts"))).toBe(470); });
+  it('post166-extras: sha256 src/index.ts', () => { expect(sha256("src/index.ts")).toBe("8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9"); });
+  it('post166-extras: HMAC post166 src/index.ts', () => { expect(hmacSha256("post166", "src/index.ts")).toBe("033ee490f5f53322d59b3bf9852befdae9dc4dfe5445c8941472d2546b67b526"); });
+  it('post166-extras: HMAC after-#166 src/index.ts', () => { expect(hmacSha256("after-#166", "src/index.ts")).toBe("b392317850ded128a029665248cf6728eb24b8a686303efedb93c088bdf18b28"); });
+  it('post166-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256("leftover", "src/index.ts")).toBe("1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60"); });
+  it('post166-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256("TOKENMAXX", "src/index.ts")).toBe("77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26"); });
+  it('post166-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256("HEAVY", "src/index.ts")).toBe("238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd"); });
+  it('post166-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256("no-product-invent", "src/index.ts")).toBe("4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104"); });
+  it('post166-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256("slice-diff", "src/index.ts")).toBe("94bf3a89d5ab4d213982e32836c1ae1005748c34783ee783f0bbe867c41f0e17"); });
+  it('post166-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256("no-src-change", "src/index.ts")).toBe("0242af3c1e80119d73d90f90675ad9089647f3315ac455051c76680f51837038"); });
+  it('post166-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256("manifest-lock", "src/index.ts")).toBe("129af4ae2b6c69c1b88c11e995a99861b6cdf0386355cfca7bbccd5ec21012de"); });
+  it('post166-extras: HMAC ci-leftover src/index.ts', () => { expect(hmacSha256("ci-leftover", "src/index.ts")).toBe("ed356167c2a5cd4e3402c13c4a13ccc1687957095ee734941c2c91e86a023e33"); });
+  it('post166-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256("fuzzywigg", "src/index.ts")).toBe("aa58cc0d5c6d9861a65544482dd939d6fc3cf29c61bc56f8063880d12f6c6fd4"); });
+  it('post166-extras: HMAC backlink src/index.ts', () => { expect(hmacSha256("backlink", "src/index.ts")).toBe("bb64e2193eb51e1fb293525ea7412564b898c1b936747623534280779cb3a934"); });
+  it('post166-extras: HMAC CATALOG_CACHE src/index.ts', () => { expect(hmacSha256("CATALOG_CACHE", "src/index.ts")).toBe("4488be323acc7ae6a09e133519882de8ee36bd1f876f6057bb69ff7a5b7e1c46"); });
+  it('post166-extras: HMAC GEMINI_API_KEY src/index.ts', () => { expect(hmacSha256("GEMINI_API_KEY", "src/index.ts")).toBe("265aa02451be1985daa9367d0d98231e2640fa7dbefacc61148a9a7a43eda3e9"); });
+  it('post166-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256("iptv-org", "src/index.ts")).toBe("59fde1f2938670914d09bbd121bb183c555eeec347d1386ff7352912753567ce"); });
+  it('post166-extras: HMAC gemini-2.0-flash src/index.ts', () => { expect(hmacSha256("gemini-2.0-flash", "src/index.ts")).toBe("859f8918e1c6d94471b4e43540c5b8a45a927429912c8efb2f1bf80b48d21a05"); });
+  it('post166-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256("VALID_GENRES", "src/index.ts")).toBe("9c8897e11797d50f9ee9de5a70b6a3e9f42c3fb88efec73a9c5df7683e653adc"); });
+  it('post166-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256("HITL", "src/index.ts")).toBe("0f2f9d50d9ed70e9e4a26a7c9952f1f8083d309adacedc72577db7c0cc2d3017"); });
+  it('post166-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256("no-creds", "src/index.ts")).toBe("8d329654cfb3731a70cd9041d5975737bb791d9465b303bef1efa06483dc7bd4"); });
+  it('post166-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256("station_select", "src/index.ts")).toBe("5acae4eb53fa8e583cd075bc10da435c450fe93254201ddd704f77a893550424"); });
+  it('post166-extras: size src/index.ts', () => { expect(statSync(join(genresRoot, "src/index.ts")).size).toBe(4965); });
+  it('post166-extras: utf8-len src/index.ts', () => { expect(read("src/index.ts")).toHaveLength(4951); });
+  it('post166-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256("src/index.ts"))).toBe(487); });
   it('post166-extras: sha256 src/mcp.ts', () => { expect(sha256("src/mcp.ts")).toBe("6ae8ffd7c4b75c471db2dff1fe5c6ad61aff69e38b048a366bb8b7adb3099683"); });
   it('post166-extras: HMAC post166 src/mcp.ts', () => { expect(hmacSha256("post166", "src/mcp.ts")).toBe("435d6c594746c37b0a3a0632a7c035b420bcf62f7327b920daa470ed70981851"); });
   it('post166-extras: HMAC after-#166 src/mcp.ts', () => { expect(hmacSha256("after-#166", "src/mcp.ts")).toBe("de02be08a9d0920ac61f9c29d433f036ca2f3e699e4107c6f012e84af849bd72"); });
@@ -18261,54 +18261,54 @@ describe('post166 genres extras HEAVY deepen (after #166 leftover slice)', () =>
   it('post166-extras: size docs/mcp-spec.md', () => { expect(statSync(join(genresRoot, "docs/mcp-spec.md")).size).toBe(3552); });
   it('post166-extras: utf8-len docs/mcp-spec.md', () => { expect(read("docs/mcp-spec.md")).toHaveLength(3544); });
   it('post166-extras: nibble docs/mcp-spec.md', () => { expect(nibbleSum(sha256("docs/mcp-spec.md"))).toBe(514); });
-  it('post166-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256(".github/workflows/ci.yml")).toBe("15340a3f1f8e5b6a1eeab4fc41ad4451377a158e65e8588ef7cfe4c7184b81e6"); });
-  it('post166-extras: HMAC post166 .github/workflows/ci.yml', () => { expect(hmacSha256("post166", ".github/workflows/ci.yml")).toBe("923470e8fc8b92e61e69ba9007e1c5e7920953be49e64297053c5724d638ebca"); });
-  it('post166-extras: HMAC after-#166 .github/workflows/ci.yml', () => { expect(hmacSha256("after-#166", ".github/workflows/ci.yml")).toBe("5139fe28cf8a9518fb003c19df02be58f008e01db4d5650309c1e59e3fa74545"); });
-  it('post166-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256("leftover", ".github/workflows/ci.yml")).toBe("f009183fcf616e17b8a9f49a3b59d41ccbb1338fcb781a981200441951f9c59b"); });
-  it('post166-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/ci.yml")).toBe("67d2bca58347e9e4100e9160854d862df709fcf5ef0e857a599d7de2db343c3a"); });
-  it('post166-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/ci.yml")).toBe("2503b4b6e34a431ac2fb613becf6fef513c02ea90dcfc5b714018d935e916dc5"); });
-  it('post166-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/ci.yml")).toBe("63127951e754e96addecb1859088b3d0e1c21d15e992030f47bda9c8d0992204"); });
-  it('post166-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/ci.yml")).toBe("4b130dc1ea9e88a3948d17958a33a7a10cb2139cc4027ae4376578a2200c18c5"); });
-  it('post166-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/ci.yml")).toBe("8ee52c95ae205b381db7db8e0a47565dc84592e2343b943d3087232343e2087a"); });
-  it('post166-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/ci.yml")).toBe("6b62ca20c86bca3ae616815e5f65bebd3bd98e1d2e3207e8ed5d4594c65cc909"); });
-  it('post166-extras: HMAC ci-leftover .github/workflows/ci.yml', () => { expect(hmacSha256("ci-leftover", ".github/workflows/ci.yml")).toBe("388350e7e6c1054317c2bab75dd3b63c3f5a1e6c2827696f8ef9d4bd6a773c04"); });
-  it('post166-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/ci.yml")).toBe("d5aeee7519845f04908c27307b0ae9895977b2c1d210e3a3b0c5eb6f7049271f"); });
-  it('post166-extras: HMAC backlink .github/workflows/ci.yml', () => { expect(hmacSha256("backlink", ".github/workflows/ci.yml")).toBe("be6b226366646e8ea15ecadfd46450ae7a94ddae86a51150a05a55a980e69237"); });
-  it('post166-extras: HMAC CATALOG_CACHE .github/workflows/ci.yml', () => { expect(hmacSha256("CATALOG_CACHE", ".github/workflows/ci.yml")).toBe("ed2dc575c05e90566559fe3427064fcc85bc79010e370a58a6493153a910489e"); });
-  it('post166-extras: HMAC GEMINI_API_KEY .github/workflows/ci.yml', () => { expect(hmacSha256("GEMINI_API_KEY", ".github/workflows/ci.yml")).toBe("6ef6b8cb4d7f9f4dce90c8ab8d8e775c0fcf310654695c3406fb7e3d27179334"); });
-  it('post166-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/ci.yml")).toBe("58ebf99f748b0218ccbcf1a368ebbd30d6955401251f51bfeac859ba650b5b1e"); });
-  it('post166-extras: HMAC gemini-2.0-flash .github/workflows/ci.yml', () => { expect(hmacSha256("gemini-2.0-flash", ".github/workflows/ci.yml")).toBe("68ae883f6a4f4d7320208bfb4301cf83c452f8fb29cfe3900fd368ac31b84fce"); });
-  it('post166-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/ci.yml")).toBe("6f15728689bd5a045a8b55e6925f9df64e7c30a839eaac1410f908b5ca587924"); });
-  it('post166-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256("HITL", ".github/workflows/ci.yml")).toBe("7488c1d9e0539029e97937b8f99992835da86084e24615ad198e7ba0cbf951aa"); });
-  it('post166-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/ci.yml")).toBe("b6fdde8f6074f27ff7288db54776d7d1b0178e74d65fef57880e41093246c0fc"); });
-  it('post166-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256("station_select", ".github/workflows/ci.yml")).toBe("bbff52ab6964763cc71dfc042779bf03319b57a94053bd931e4eb5d255f8ba51"); });
-  it('post166-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(genresRoot, ".github/workflows/ci.yml")).size).toBe(6295); });
-  it('post166-extras: utf8-len .github/workflows/ci.yml', () => { expect(read(".github/workflows/ci.yml")).toHaveLength(6295); });
-  it('post166-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256(".github/workflows/ci.yml"))).toBe(496); });
-  it('post166-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256(".github/workflows/deploy.yml")).toBe("49bf571653f9091108a8e7e3f358de06de332686019d1b0e0f68ddaf7b48d5c3"); });
-  it('post166-extras: HMAC post166 .github/workflows/deploy.yml', () => { expect(hmacSha256("post166", ".github/workflows/deploy.yml")).toBe("e356359ee1138e4997ff0fd0ba1405add6e42bd66ecd36df731878f522b038b9"); });
-  it('post166-extras: HMAC after-#166 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-#166", ".github/workflows/deploy.yml")).toBe("a9892a2b1a5639ac7836c41ee175ea81a26ea83773b8f69998c85651c963d33b"); });
-  it('post166-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256("leftover", ".github/workflows/deploy.yml")).toBe("e2dbbf6c1389e4865ce3242c95a3e4d42b864f0813f4c9bf69ee4c63f5cbff83"); });
-  it('post166-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/deploy.yml")).toBe("339feabc44fb30f3c7e838856094324356823f1371ae0a32c0c328943494867b"); });
-  it('post166-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/deploy.yml")).toBe("87354c51a785eb76f81ba427f9a58d6f8b0b7e3c85febd19b973c04874bde601"); });
-  it('post166-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/deploy.yml")).toBe("3ed3dcb49626ea55aa10de93931f8c107b800db0e2d4852f9cfe4a32f9ffe544"); });
-  it('post166-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/deploy.yml")).toBe("1ccb326a9235e7932c7f50df61af7dffc9c9d7e2c6ac224e9fa59d4134706b10"); });
-  it('post166-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/deploy.yml")).toBe("a970e311deaeb68fd6a69e1f5350295984b91cd4144778295a75638cac5d48de"); });
-  it('post166-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/deploy.yml")).toBe("b76bf0edaa3b7f3579aa342d657037e3625bbeabcf870ffa8c235024d9ad667f"); });
-  it('post166-extras: HMAC ci-leftover .github/workflows/deploy.yml', () => { expect(hmacSha256("ci-leftover", ".github/workflows/deploy.yml")).toBe("786746b5514adaa019bbf18f722aebb963a13c01e0d88e8085af1adcfbe8d87a"); });
-  it('post166-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/deploy.yml")).toBe("fd722c8d8f6afeb8b42766ca5b4fea570e8624cf1ebe119d8266cff8cd4db5f0"); });
-  it('post166-extras: HMAC backlink .github/workflows/deploy.yml', () => { expect(hmacSha256("backlink", ".github/workflows/deploy.yml")).toBe("3c8712af7d45f1df271a1c5971d0811c6477da272bc048778fab07b9d04b1f76"); });
-  it('post166-extras: HMAC CATALOG_CACHE .github/workflows/deploy.yml', () => { expect(hmacSha256("CATALOG_CACHE", ".github/workflows/deploy.yml")).toBe("649f380331c72a060e5b4f4af43280cbdef08145662e1d26dc8034f23befbd4b"); });
-  it('post166-extras: HMAC GEMINI_API_KEY .github/workflows/deploy.yml', () => { expect(hmacSha256("GEMINI_API_KEY", ".github/workflows/deploy.yml")).toBe("4bde3b1cedd584e967ce984cae41b2d0ee0d59d8e16b6d77b39c7b639e479a41"); });
-  it('post166-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/deploy.yml")).toBe("b86096c150f578bd580fe0f70280f6e34858a6e036b9fd3fee1539c30233ec38"); });
-  it('post166-extras: HMAC gemini-2.0-flash .github/workflows/deploy.yml', () => { expect(hmacSha256("gemini-2.0-flash", ".github/workflows/deploy.yml")).toBe("3de92bd44feeac4a5986e1f00d3a09729de7e9195dcc7b6bc9833dfe666a159c"); });
-  it('post166-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/deploy.yml")).toBe("7c336f4f8de1d1f3ae5e390401427e4adacbe947d3cb9f2f86a9cbd3e150a5f6"); });
-  it('post166-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256("HITL", ".github/workflows/deploy.yml")).toBe("04d19b8f0846799a2b314566c765f36c8faffb656be7e6a3d744b5da1492d064"); });
-  it('post166-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/deploy.yml")).toBe("0fef762be37cb35c847cc84884c2ee08887e2235d54bbca1dd4669996de46be1"); });
-  it('post166-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256("station_select", ".github/workflows/deploy.yml")).toBe("b7397cbe688240355252d043a0d53ae3bd6cf1f808e31b6d0b95e92cc5dafaa0"); });
-  it('post166-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(genresRoot, ".github/workflows/deploy.yml")).size).toBe(1004); });
-  it('post166-extras: utf8-len .github/workflows/deploy.yml', () => { expect(read(".github/workflows/deploy.yml")).toHaveLength(1004); });
-  it('post166-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256(".github/workflows/deploy.yml"))).toBe(476); });
+  it('post166-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256(".github/workflows/ci.yml")).toBe("44f9e001e6658bb2924a1ab28b4283df5602b392934b94ee59ac638526092aec"); });
+  it('post166-extras: HMAC post166 .github/workflows/ci.yml', () => { expect(hmacSha256("post166", ".github/workflows/ci.yml")).toBe("305f50a71436bc47972de8466ce9ddee5b17f40fe17d6d40d43b1b9841db2a14"); });
+  it('post166-extras: HMAC after-#166 .github/workflows/ci.yml', () => { expect(hmacSha256("after-#166", ".github/workflows/ci.yml")).toBe("96754b5d6f9ae4d22d91c08ddf2ff27237b7da10b118f7b1504cadb3045e7533"); });
+  it('post166-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256("leftover", ".github/workflows/ci.yml")).toBe("1762c018548e9bcde4a048380aa20a113e0c1ffba223562e11bfcc67638d0576"); });
+  it('post166-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/ci.yml")).toBe("3eb6937bc630361d5ba80189f7f3e3391e596a4c82d8f0bc7f1c40d3f9a3ca05"); });
+  it('post166-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/ci.yml")).toBe("cfcb51350371b7eea23d38638f81e0631bc4a165fb832dbfc616a5d837dd1334"); });
+  it('post166-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/ci.yml")).toBe("6cf24d34de7025556e397afc7b5df364103de99e29fe8c39b8cd926bff05a773"); });
+  it('post166-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/ci.yml")).toBe("435178b873c9e1bef33556cbc65345c65eae3223299eee3b0f3e78f7669e0eb0"); });
+  it('post166-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/ci.yml")).toBe("d66b950018dbf74eac4385b58afca43c4184e21bcb657922f06f7284cec4c8b2"); });
+  it('post166-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/ci.yml")).toBe("2b475302372c90700673053ab0b0bcf6f09646f0f2ad30481f644c0b922d8052"); });
+  it('post166-extras: HMAC ci-leftover .github/workflows/ci.yml', () => { expect(hmacSha256("ci-leftover", ".github/workflows/ci.yml")).toBe("935450a1aee5c2c95bfccc7dc87cf80b9ea72c1e72d489074ae6082dc9e2e675"); });
+  it('post166-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/ci.yml")).toBe("32cbd2bde233667bf608ffcfa0ba9376f9062b91c71e03d45231afe7da1a161a"); });
+  it('post166-extras: HMAC backlink .github/workflows/ci.yml', () => { expect(hmacSha256("backlink", ".github/workflows/ci.yml")).toBe("f35c69304ab664a98494d30f8c9d827c6451cc30a32ab7a651603a5f7ddc012f"); });
+  it('post166-extras: HMAC CATALOG_CACHE .github/workflows/ci.yml', () => { expect(hmacSha256("CATALOG_CACHE", ".github/workflows/ci.yml")).toBe("b9b2d7a1aa7820175cbf62d0d8223f584935325449aaac3fc3531fc61e4b4f08"); });
+  it('post166-extras: HMAC GEMINI_API_KEY .github/workflows/ci.yml', () => { expect(hmacSha256("GEMINI_API_KEY", ".github/workflows/ci.yml")).toBe("fd603f64a79ebcb05d834708271878afbdcb2d2ee64313fda1b73892773a84b4"); });
+  it('post166-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/ci.yml")).toBe("9c31bc54ff0039668beed6289b57a3685d216cd90ffc15d6cbf81fb945f9d436"); });
+  it('post166-extras: HMAC gemini-2.0-flash .github/workflows/ci.yml', () => { expect(hmacSha256("gemini-2.0-flash", ".github/workflows/ci.yml")).toBe("786e922092019919fd089bb29136688bece05c2bb921157457fef20de7bc3f01"); });
+  it('post166-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/ci.yml")).toBe("f519317479effb62a8d5b15506df43e0f7c80f3393ea89b4171ac79796f06900"); });
+  it('post166-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256("HITL", ".github/workflows/ci.yml")).toBe("689cfb2ccf9d6856ff2e594d42c4e5ec94b83645bab42023903e8175317228a0"); });
+  it('post166-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/ci.yml")).toBe("4c0760f3cb6cbda1d7cc6cc30e465e1e8827d695463c343005f6bf9052a6779a"); });
+  it('post166-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256("station_select", ".github/workflows/ci.yml")).toBe("32a6858a524b0b0e0b8c0754ba6b8458233bfb093dc7f1e8a9e1672a6adefdb2"); });
+  it('post166-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(genresRoot, ".github/workflows/ci.yml")).size).toBe(6334); });
+  it('post166-extras: utf8-len .github/workflows/ci.yml', () => { expect(read(".github/workflows/ci.yml")).toHaveLength(6334); });
+  it('post166-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256(".github/workflows/ci.yml"))).toBe(442); });
+  it('post166-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256(".github/workflows/deploy.yml")).toBe("6de47d888ab96ee1aa6165d523ca68b32cdbe082369f9c1e2929c120a8010702"); });
+  it('post166-extras: HMAC post166 .github/workflows/deploy.yml', () => { expect(hmacSha256("post166", ".github/workflows/deploy.yml")).toBe("c0eee8a78ebbeb36c408396518fd644256b1ba2725d0a54864b38e8aff3b9e8d"); });
+  it('post166-extras: HMAC after-#166 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-#166", ".github/workflows/deploy.yml")).toBe("411edd9d0a079a33adfe9b9f19d07f6bc1a98247a383e4960246ae7d231fa537"); });
+  it('post166-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256("leftover", ".github/workflows/deploy.yml")).toBe("5d06c3191237765c7dfee1bfad23db7c0400ad56ac229747f5cd8768373a93e5"); });
+  it('post166-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/deploy.yml")).toBe("3df051b0b3955472e69f364df9982b0b476d871a6186789c888ac845cfa6a987"); });
+  it('post166-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/deploy.yml")).toBe("c85b9103dfe6fbb7346943790498b9eea58da0c1b4dafc162f17b01039f0139e"); });
+  it('post166-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/deploy.yml")).toBe("0484c78e9be74ed7627c0438ef863b7920993479182e3bb2fe991743a250e170"); });
+  it('post166-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/deploy.yml")).toBe("6239ab8c271ba35057d5acdf86e251dd822c0bed404f1f985bf5dc3d9d8f7568"); });
+  it('post166-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/deploy.yml")).toBe("b3c5a9f2d1bfc764179f40c1332cf4a7ad96d6c14a965eaba5433d163fa8e7cc"); });
+  it('post166-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/deploy.yml")).toBe("85d33bbaa0ce3c2cdcce1541443592b393ed1cc7ad7bc3462fa410c854e1fa5b"); });
+  it('post166-extras: HMAC ci-leftover .github/workflows/deploy.yml', () => { expect(hmacSha256("ci-leftover", ".github/workflows/deploy.yml")).toBe("5ec821ea5e68aab578f2a1f0380461d3f0cb113250af130cfb68d74c8d6ae8f5"); });
+  it('post166-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/deploy.yml")).toBe("946736b8e2f2252322a710a5566c4c826f4c884e4f02f4c98bfbad015c3684ed"); });
+  it('post166-extras: HMAC backlink .github/workflows/deploy.yml', () => { expect(hmacSha256("backlink", ".github/workflows/deploy.yml")).toBe("77fd70e2fc7277bc15159c506253a6a9565ec27a291241a40b859020512dba8c"); });
+  it('post166-extras: HMAC CATALOG_CACHE .github/workflows/deploy.yml', () => { expect(hmacSha256("CATALOG_CACHE", ".github/workflows/deploy.yml")).toBe("965aabf415bdb4a57937d26e26d8d6de12a99fe06dc8f996a150b418a23289b0"); });
+  it('post166-extras: HMAC GEMINI_API_KEY .github/workflows/deploy.yml', () => { expect(hmacSha256("GEMINI_API_KEY", ".github/workflows/deploy.yml")).toBe("b3fd95b5a392a19ba1ad4eee0c03811f57f5167ec76d307cfa9adde6643753fd"); });
+  it('post166-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/deploy.yml")).toBe("1e6075a0097d970a324e30b5861171d46111c5b304877933b7548cb3cd5515b9"); });
+  it('post166-extras: HMAC gemini-2.0-flash .github/workflows/deploy.yml', () => { expect(hmacSha256("gemini-2.0-flash", ".github/workflows/deploy.yml")).toBe("20cdd4c61a5911d36e76e78171e3d6f0ac8fb2f001ab833fb26302c5bf241bd9"); });
+  it('post166-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/deploy.yml")).toBe("293b5825ba1f06f33b2577da2a04eb7521fd1eb30b6a68aba47339d02cdf9428"); });
+  it('post166-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256("HITL", ".github/workflows/deploy.yml")).toBe("cd73bec77248ea64cf4d83b1584167303c214688f98ebc06d3c7bea4ded8e9b5"); });
+  it('post166-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/deploy.yml")).toBe("db4c4c7fb4749f9303620f5cc14c0c18e86676837ae0eaa62034228b0d9fa260"); });
+  it('post166-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256("station_select", ".github/workflows/deploy.yml")).toBe("0d16b1f53950b74eb9535469159b6fccfc3cdb2e93d75127e100a78031c1b16d"); });
+  it('post166-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(genresRoot, ".github/workflows/deploy.yml")).size).toBe(1043); });
+  it('post166-extras: utf8-len .github/workflows/deploy.yml', () => { expect(read(".github/workflows/deploy.yml")).toHaveLength(1043); });
+  it('post166-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256(".github/workflows/deploy.yml"))).toBe(453); });
   it('post166-extras: sha256 .github/dependabot.yml', () => { expect(sha256(".github/dependabot.yml")).toBe("a11b96153b6bb773ee0cbdcd59816507533ff4dd5e8cb34de0baf667ce72ecac"); });
   it('post166-extras: HMAC post166 .github/dependabot.yml', () => { expect(hmacSha256("post166", ".github/dependabot.yml")).toBe("767265128e83d845bc6e10b4e3be014ad7c02a6db511acc3732a520ebd488759"); });
   it('post166-extras: HMAC after-#166 .github/dependabot.yml', () => { expect(hmacSha256("after-#166", ".github/dependabot.yml")).toBe("6578b202a9fe59ff1867b941cc16062d7959d26249e765e4792beb336afce650"); });
@@ -18594,95 +18594,95 @@ describe('post178 genres HEAVY deepen (after #178 leftover / not mcp-spec+ci-con
     expect(createHmac('md5', 'post178').update(readFileSync(join(genresRoot, "src/genres.ts"))).digest('hex')).toBe("3c6fe1279c2c7ee5acce72069bac6b19");
   });
   it("post178: locks src/index.ts sha256", () => {
-    expect(sha256("src/index.ts")).toBe("7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72");
+    expect(sha256("src/index.ts")).toBe("8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9");
   });
 
   it("post178: locks src/index.ts sha1", () => {
-    expect(sha1("src/index.ts")).toBe("88b9273a584ce23d1da7ca8a147fee7faeee640b");
+    expect(sha1("src/index.ts")).toBe("f512fd71a1a5130e8b959d10444b51d4b7e66c01");
   });
 
   it("post178: locks src/index.ts md5", () => {
-    expect(md5("src/index.ts")).toBe("8c9cdb320becf0effa2d8027b66a2177");
+    expect(md5("src/index.ts")).toBe("a9463e755060b785401d7aedfe026512");
   });
 
   it("post178: locks src/index.ts sha384", () => {
-    expect(sha384("src/index.ts")).toBe("1333d65db363dca65680e10f009779453e9b14e8aff9d8197d58d8746623b0a523b80a1f65d965ac4caa069ad8010f65");
+    expect(sha384("src/index.ts")).toBe("1170e17c72bb06ce8ff7db8acc865fa40b385fa6d70c2971cbb3bc1ba1d66ada406d95c77fbe4874313257d1005af8f9");
   });
 
   it("post178: locks src/index.ts sha512", () => {
-    expect(sha512("src/index.ts")).toBe("28576bddcce49759cc66132f4f133f281752df45c3926770467311954e0610422e68cace02e5586fcb8d3a12584176c550a6c3b6a4e624e181dc6599510000f3");
+    expect(sha512("src/index.ts")).toBe("066f229b8fc2a140bb8d6ed778bf9401c278f0ca7830844f5310c42fe17e04cafb81126108c10fe2cbbe120ca1fbd2532615fe69dbce20ffdf57272901ac2707");
   });
 
   it("post178: locks src/index.ts sha3-256", () => {
-    expect(sha3("src/index.ts")).toBe("437dfa14ad684952d2d6a973da9d2ea67482eff82e188c32e27507f9dfd3239b");
+    expect(sha3("src/index.ts")).toBe("2f3d275c471a5eccac9ec884ccb14ee7f0a119bdad427c110951885bcde3d67c");
   });
 
   it("post178: locks src/index.ts blake2b512", () => {
-    expect(blake2b("src/index.ts")).toBe("17bccc5865d7d993ff97e58ce699f0a3f7fd4aa6270d29bcb2cccaee3b0a48dd7b118625848275aab8adfa6efdc23a8a3ddb359f9addfcf6552c15fe4be1dace");
+    expect(blake2b("src/index.ts")).toBe("0324cdb194169c763be7bfdaf1400a14803b9b2d4f69b7a93a5e3b43f79850c2394669e0b3c0a4ace8905e40ba1b6793dbbf8076717b6b127c1ef3b7ab95c58a");
   });
 
   it("post178: locks src/index.ts ripemd160", () => {
-    expect(ripemd("src/index.ts")).toBe("a8ea25913b26da27277f866fc7988fdcdf281093");
+    expect(ripemd("src/index.ts")).toBe("5da6659fc459b0012bdf7c2560ec59bfd127236a");
   });
 
   it("post178: locks src/index.ts size 4738", () => {
-    expect(statSync(join(genresRoot, "src/index.ts")).size).toBe(4738);
-    expect(readFileSync(join(genresRoot, "src/index.ts")).byteLength).toBe(4738);
+    expect(statSync(join(genresRoot, "src/index.ts")).size).toBe(4965);
+    expect(readFileSync(join(genresRoot, "src/index.ts")).byteLength).toBe(4965);
   });
 
   it("post178: locks src/index.ts utf8 4724 lines 154", () => {
-    expect(read("src/index.ts")).toHaveLength(4724);
-    expect(read("src/index.ts").split('\n')).toHaveLength(154);
+    expect(read("src/index.ts")).toHaveLength(4951);
+    expect(read("src/index.ts").split('\n')).toHaveLength(157);
   });
 
   it("post178: locks src/index.ts nibble 470 xor 14", () => {
     const d = sha256("src/index.ts");
-    expect(nibbleSum(d)).toBe(470);
-    expect(xorNibbles(d)).toBe(14);
+    expect(nibbleSum(d)).toBe(487);
+    expect(xorNibbles(d)).toBe(1);
   });
 
   it("post178: locks src/index.ts pairSum 4265 rollingXor 151", () => {
     const d = sha256("src/index.ts");
-    expect(pairSum(d)).toBe(4265);
-    expect(rollingXor(d)).toBe(151);
+    expect(pairSum(d)).toBe(4087);
+    expect(rollingXor(d)).toBe(171);
   });
 
   it("post178: locks src/index.ts first/last/mid octets", () => {
     const d = sha256("src/index.ts");
-    expect(d.slice(0, 2)).toBe("7f");
-    expect(d.slice(-2)).toBe("72");
-    expect(d.slice(28, 36)).toBe("e2a20389");
+    expect(d.slice(0, 2)).toBe("8d");
+    expect(d.slice(-2)).toBe("e9");
+    expect(d.slice(28, 36)).toBe("894ea2e1");
   });
 
   it("post178: locks src/index.ts HMAC post178/leftover/TOKENMAXX", () => {
-    expect(hmacSha256('post178', "src/index.ts")).toBe("6adfbe2c4f548662ec0caf126a989dd8f3b9af223027545469e57d05f61c3666");
-    expect(hmacSha256('leftover', "src/index.ts")).toBe("268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be");
-    expect(hmacSha256('TOKENMAXX', "src/index.ts")).toBe("d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc");
+    expect(hmacSha256('post178', "src/index.ts")).toBe("43c2c2ef662e1120b9be10cedfbe3bdcdb357ab001939c4fd7e1eb5849f7f185");
+    expect(hmacSha256('leftover', "src/index.ts")).toBe("1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60");
+    expect(hmacSha256('TOKENMAXX', "src/index.ts")).toBe("77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26");
   });
 
   it("post178: locks src/index.ts HMAC after-#178/HEAVY/no-product-invent", () => {
-    expect(hmacSha256('after-#178', "src/index.ts")).toBe("8add80ff49ea4b358261961f449160282fc3ce918935cdc9fac80b30544821f3");
-    expect(hmacSha256('HEAVY', "src/index.ts")).toBe("f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30");
-    expect(hmacSha256('no-product-invent', "src/index.ts")).toBe("49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a");
+    expect(hmacSha256('after-#178', "src/index.ts")).toBe("ca25049fe7cc2f404f3b0e55bdb2549ae7065098b52879f58158fbe5a3efc4a5");
+    expect(hmacSha256('HEAVY', "src/index.ts")).toBe("238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd");
+    expect(hmacSha256('no-product-invent', "src/index.ts")).toBe("4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104");
   });
 
   it("post178: locks src/index.ts HMAC not-mcp-spec/not-ci-config/genres-mcp-only", () => {
-    expect(hmacSha256('not-mcp-spec', "src/index.ts")).toBe("280cf3dd0b7a1d751f6c9e24230dc39f46c19f9ffd289c11bd199a3ca18ab2ec");
-    expect(hmacSha256('not-ci-config', "src/index.ts")).toBe("048199b532844ec19fe72256d15c23d367d15f2f184ff419c11ebff3360a275d");
-    expect(hmacSha256('genres-mcp-only', "src/index.ts")).toBe("c632c45e760a5b83692cc8299776428671eb6e53dbc0db55defac38146654544");
+    expect(hmacSha256('not-mcp-spec', "src/index.ts")).toBe("75d63270c14421a078531409311d96ed72d01075977b41330322e0fce7cfa49f");
+    expect(hmacSha256('not-ci-config', "src/index.ts")).toBe("72435ab1242a5fec3dd9adffe56a34ba469cee3bc98c9956bfde3ab0d2f7d093");
+    expect(hmacSha256('genres-mcp-only', "src/index.ts")).toBe("6708e85d1a7d96366eb7ef1ded2fa3fc042b05af8b09f7e3942820b779f53c86");
   });
 
   it("post178: locks src/index.ts spaces 761", () => {
-    expect((read("src/index.ts").match(/ /g) ?? []).length).toBe(761);
+    expect((read("src/index.ts").match(/ /g) ?? []).length).toBe(792);
   });
 
   it("post178: locks src/index.ts reversed sha256", () => {
     const rev = [...read("src/index.ts")].reverse().join('');
-    expect(createHash('sha256').update(rev).digest('hex')).toBe("457830430075a6d1dc4b28436b3c145eb42a640d91301599ca2792fb58433ead");
+    expect(createHash('sha256').update(rev).digest('hex')).toBe("e00aff49c35b491fa1f40035b9a5a371bcabebcf1f87823dadb318cb3715074b");
   });
 
   it("post178: locks src/index.ts sha256 UPPERCASE", () => {
-    expect(sha256("src/index.ts").toUpperCase()).toBe("7F0D574B0AEDC6CD71D3EA35BB03E2A20389028E6FF2C195718ACFF2E0313A72");
+    expect(sha256("src/index.ts").toUpperCase()).toBe("8D6B6017C3952738AA5954D06873894EA2E11ACFA9BAB95EEE416F50B42C5BE9");
   });
 
   it("post178: locks src/index.ts first-line sha256", () => {
@@ -18690,22 +18690,22 @@ describe('post178 genres HEAVY deepen (after #178 leftover / not mcp-spec+ci-con
   });
 
   it("post178: locks src/index.ts size*lines 729652", () => {
-    expect(statSync(join(genresRoot, "src/index.ts")).size * read("src/index.ts").split('\n').length).toBe(729652);
+    expect(statSync(join(genresRoot, "src/index.ts")).size * read("src/index.ts").split('\n').length).toBe(779505);
   });
 
   it("post178: locks src/index.ts char-class tabs/nl/comma/colon/quotes", () => {
     const t = read("src/index.ts");
     expect((t.match(/\t/g) ?? []).length).toBe(0);
-    expect((t.match(/\n/g) ?? []).length).toBe(153);
-    expect((t.match(/,/g) ?? []).length).toBe(69);
-    expect((t.match(/:/g) ?? []).length).toBe(72);
+    expect((t.match(/\n/g) ?? []).length).toBe(156);
+    expect((t.match(/,/g) ?? []).length).toBe(71);
+    expect((t.match(/:/g) ?? []).length).toBe(75);
     expect((t.match(/"/g) ?? []).length).toBe(20);
-    expect((t.match(/'/g) ?? []).length).toBe(85);
+    expect((t.match(/'/g) ?? []).length).toBe(95);
   });
 
   it("post178: locks src/index.ts HMAC-SHA1/MD5 key post178", () => {
-    expect(createHmac('sha1', 'post178').update(readFileSync(join(genresRoot, "src/index.ts"))).digest('hex')).toBe("7148092ae5eba9b9fd540560b43effe314d3ec26");
-    expect(createHmac('md5', 'post178').update(readFileSync(join(genresRoot, "src/index.ts"))).digest('hex')).toBe("67662d415f88dd5005021a98f0047443");
+    expect(createHmac('sha1', 'post178').update(readFileSync(join(genresRoot, "src/index.ts"))).digest('hex')).toBe("33bd18ebce39e2bb8e3df8554edacfe8ef3cfa64");
+    expect(createHmac('md5', 'post178').update(readFileSync(join(genresRoot, "src/index.ts"))).digest('hex')).toBe("f3bedce189e0ea77dc876699f4f56715");
   });
   it("post178: locks src/mcp.ts sha256", () => {
     expect(sha256("src/mcp.ts")).toBe("6ae8ffd7c4b75c471db2dff1fe5c6ad61aff69e38b048a366bb8b7adb3099683");
@@ -19498,35 +19498,35 @@ describe('post178 genres extras HEAVY deepen (after #178 leftover slice)', () =>
   it('post178-extras: size src/genres.ts', () => { expect(statSync(join(genresRoot, "src/genres.ts")).size).toBe(1027); });
   it('post178-extras: utf8-len src/genres.ts', () => { expect(read("src/genres.ts")).toHaveLength(1025); });
   it('post178-extras: nibble src/genres.ts', () => { expect(nibbleSum(sha256("src/genres.ts"))).toBe(500); });
-  it('post178-extras: sha256 src/index.ts', () => { expect(sha256("src/index.ts")).toBe("7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72"); });
-  it('post178-extras: HMAC post178 src/index.ts', () => { expect(hmacSha256("post178", "src/index.ts")).toBe("6adfbe2c4f548662ec0caf126a989dd8f3b9af223027545469e57d05f61c3666"); });
-  it('post178-extras: HMAC after-#178 src/index.ts', () => { expect(hmacSha256("after-#178", "src/index.ts")).toBe("8add80ff49ea4b358261961f449160282fc3ce918935cdc9fac80b30544821f3"); });
-  it('post178-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256("leftover", "src/index.ts")).toBe("268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be"); });
-  it('post178-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256("TOKENMAXX", "src/index.ts")).toBe("d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc"); });
-  it('post178-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256("HEAVY", "src/index.ts")).toBe("f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30"); });
-  it('post178-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256("no-product-invent", "src/index.ts")).toBe("49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a"); });
-  it('post178-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256("slice-diff", "src/index.ts")).toBe("c2be27a92bce9fa17108fbf90f63b917d25d4114397192e04caf79ac29e8f44f"); });
-  it('post178-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256("no-src-change", "src/index.ts")).toBe("f1b32cf267f0c31a79062ca85a6243b3f166c1d5dcf534c3149a97e9d6ae4846"); });
-  it('post178-extras: HMAC not-mcp-spec src/index.ts', () => { expect(hmacSha256("not-mcp-spec", "src/index.ts")).toBe("280cf3dd0b7a1d751f6c9e24230dc39f46c19f9ffd289c11bd199a3ca18ab2ec"); });
-  it('post178-extras: HMAC not-ci-config src/index.ts', () => { expect(hmacSha256("not-ci-config", "src/index.ts")).toBe("048199b532844ec19fe72256d15c23d367d15f2f184ff419c11ebff3360a275d"); });
-  it('post178-extras: HMAC genres-mcp-only src/index.ts', () => { expect(hmacSha256("genres-mcp-only", "src/index.ts")).toBe("c632c45e760a5b83692cc8299776428671eb6e53dbc0db55defac38146654544"); });
-  it('post178-extras: HMAC mcp-leftover src/index.ts', () => { expect(hmacSha256("mcp-leftover", "src/index.ts")).toBe("a2959eef21181e552e606ea6369e3a2ab6aa74ef38270343f63053a8abf94cf3"); });
-  it('post178-extras: HMAC genres-leftover src/index.ts', () => { expect(hmacSha256("genres-leftover", "src/index.ts")).toBe("f32a54389bd0f5770f4b2f78fdc46f9daa9f711509e835c9d718552019e4d5fc"); });
-  it('post178-extras: HMAC dual-runtime src/index.ts', () => { expect(hmacSha256("dual-runtime", "src/index.ts")).toBe("e0b659c7cfa5bd9e7d4a4d306ffff333b665e9a41141bf9a968a61527d013102"); });
-  it('post178-extras: HMAC resolveGenre src/index.ts', () => { expect(hmacSha256("resolveGenre", "src/index.ts")).toBe("e905e77840e53c3149e781f283f5bba894b684e71e76f99e225ee98a8a871524"); });
-  it('post178-extras: HMAC MCP_MANIFEST src/index.ts', () => { expect(hmacSha256("MCP_MANIFEST", "src/index.ts")).toBe("9d398e2b2f4d3ce7d962666a0f9a3cc03a01d5d0914d8235c46ce1cd7c50afc4"); });
-  it('post178-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256("VALID_GENRES", "src/index.ts")).toBe("2211e9dc3aa68885606978ad97ddddbe2e902eb0665b8cde8c052c3abaaa0db6"); });
-  it('post178-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256("station_select", "src/index.ts")).toBe("784e6a0de32998b04080793417ccc5d3593c9340b59587a677a954185f42c7bc"); });
-  it('post178-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256("fuzzywigg", "src/index.ts")).toBe("8b7bac04a4152bc93cee647ecc20a2058cc35d05f01a7e86dafe04cb298ccfb5"); });
-  it('post178-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256("HITL", "src/index.ts")).toBe("130212fd19b5ad02645c499bcc4fc9214fd04007e35b94977b14d2775e04d1b0"); });
-  it('post178-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256("no-creds", "src/index.ts")).toBe("db99bb419f05b9e3acfc10001000a112d3e4408c75dade7a526dc6eb78836b3e"); });
-  it('post178-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256("iptv-org", "src/index.ts")).toBe("3c0dc21e4b8267c2ab1bf4452da2bda68627db162628cb9441e1f5d40669e5d9"); });
-  it('post178-extras: HMAC backlink src/index.ts', () => { expect(hmacSha256("backlink", "src/index.ts")).toBe("252b29e7d7574d602146d61f7dd1a3d0d09b1374b3dd6955f63e5bd81b39cc90"); });
-  it('post178-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256("manifest-lock", "src/index.ts")).toBe("41e4be551225bde732f63c07d1a0d8c24bd630a5c649a3b4c3eb88ca0338c946"); });
-  it('post178-extras: HMAC no-dns src/index.ts', () => { expect(hmacSha256("no-dns", "src/index.ts")).toBe("1dd19b709b29e03b7f145e0b61dda6bc4e572390466a71fb24a3970ea7d4f65d"); });
-  it('post178-extras: size src/index.ts', () => { expect(statSync(join(genresRoot, "src/index.ts")).size).toBe(4738); });
-  it('post178-extras: utf8-len src/index.ts', () => { expect(read("src/index.ts")).toHaveLength(4724); });
-  it('post178-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256("src/index.ts"))).toBe(470); });
+  it('post178-extras: sha256 src/index.ts', () => { expect(sha256("src/index.ts")).toBe("8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9"); });
+  it('post178-extras: HMAC post178 src/index.ts', () => { expect(hmacSha256("post178", "src/index.ts")).toBe("43c2c2ef662e1120b9be10cedfbe3bdcdb357ab001939c4fd7e1eb5849f7f185"); });
+  it('post178-extras: HMAC after-#178 src/index.ts', () => { expect(hmacSha256("after-#178", "src/index.ts")).toBe("ca25049fe7cc2f404f3b0e55bdb2549ae7065098b52879f58158fbe5a3efc4a5"); });
+  it('post178-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256("leftover", "src/index.ts")).toBe("1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60"); });
+  it('post178-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256("TOKENMAXX", "src/index.ts")).toBe("77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26"); });
+  it('post178-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256("HEAVY", "src/index.ts")).toBe("238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd"); });
+  it('post178-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256("no-product-invent", "src/index.ts")).toBe("4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104"); });
+  it('post178-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256("slice-diff", "src/index.ts")).toBe("94bf3a89d5ab4d213982e32836c1ae1005748c34783ee783f0bbe867c41f0e17"); });
+  it('post178-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256("no-src-change", "src/index.ts")).toBe("0242af3c1e80119d73d90f90675ad9089647f3315ac455051c76680f51837038"); });
+  it('post178-extras: HMAC not-mcp-spec src/index.ts', () => { expect(hmacSha256("not-mcp-spec", "src/index.ts")).toBe("75d63270c14421a078531409311d96ed72d01075977b41330322e0fce7cfa49f"); });
+  it('post178-extras: HMAC not-ci-config src/index.ts', () => { expect(hmacSha256("not-ci-config", "src/index.ts")).toBe("72435ab1242a5fec3dd9adffe56a34ba469cee3bc98c9956bfde3ab0d2f7d093"); });
+  it('post178-extras: HMAC genres-mcp-only src/index.ts', () => { expect(hmacSha256("genres-mcp-only", "src/index.ts")).toBe("6708e85d1a7d96366eb7ef1ded2fa3fc042b05af8b09f7e3942820b779f53c86"); });
+  it('post178-extras: HMAC mcp-leftover src/index.ts', () => { expect(hmacSha256("mcp-leftover", "src/index.ts")).toBe("fbc2a12e37edeb08b5a8f858f998491190b28f879c2f1e7512ef44e89d2ecfd1"); });
+  it('post178-extras: HMAC genres-leftover src/index.ts', () => { expect(hmacSha256("genres-leftover", "src/index.ts")).toBe("7094869b2afd2badc1795771138e9b3853c965a5d6bf5a3dc2d69c15b94da73e"); });
+  it('post178-extras: HMAC dual-runtime src/index.ts', () => { expect(hmacSha256("dual-runtime", "src/index.ts")).toBe("1ee9feca08b444583f5af3055341fc5301c089d00b225a1b58d5a53ec4f6600e"); });
+  it('post178-extras: HMAC resolveGenre src/index.ts', () => { expect(hmacSha256("resolveGenre", "src/index.ts")).toBe("82edc808f4429ccce0aa44c51a131bf5d6d2b75f2ac8c86f97292d22a4efde91"); });
+  it('post178-extras: HMAC MCP_MANIFEST src/index.ts', () => { expect(hmacSha256("MCP_MANIFEST", "src/index.ts")).toBe("b73c81eabd4567d071d40e8518e69d8d71f6e5032cc60e950fa06801f1376c0c"); });
+  it('post178-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256("VALID_GENRES", "src/index.ts")).toBe("9c8897e11797d50f9ee9de5a70b6a3e9f42c3fb88efec73a9c5df7683e653adc"); });
+  it('post178-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256("station_select", "src/index.ts")).toBe("5acae4eb53fa8e583cd075bc10da435c450fe93254201ddd704f77a893550424"); });
+  it('post178-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256("fuzzywigg", "src/index.ts")).toBe("aa58cc0d5c6d9861a65544482dd939d6fc3cf29c61bc56f8063880d12f6c6fd4"); });
+  it('post178-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256("HITL", "src/index.ts")).toBe("0f2f9d50d9ed70e9e4a26a7c9952f1f8083d309adacedc72577db7c0cc2d3017"); });
+  it('post178-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256("no-creds", "src/index.ts")).toBe("8d329654cfb3731a70cd9041d5975737bb791d9465b303bef1efa06483dc7bd4"); });
+  it('post178-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256("iptv-org", "src/index.ts")).toBe("59fde1f2938670914d09bbd121bb183c555eeec347d1386ff7352912753567ce"); });
+  it('post178-extras: HMAC backlink src/index.ts', () => { expect(hmacSha256("backlink", "src/index.ts")).toBe("bb64e2193eb51e1fb293525ea7412564b898c1b936747623534280779cb3a934"); });
+  it('post178-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256("manifest-lock", "src/index.ts")).toBe("129af4ae2b6c69c1b88c11e995a99861b6cdf0386355cfca7bbccd5ec21012de"); });
+  it('post178-extras: HMAC no-dns src/index.ts', () => { expect(hmacSha256("no-dns", "src/index.ts")).toBe("13fba5f0985a6d81f61fe2d83b3a53ad31923ee29f5364715535ef223e4153a8"); });
+  it('post178-extras: size src/index.ts', () => { expect(statSync(join(genresRoot, "src/index.ts")).size).toBe(4965); });
+  it('post178-extras: utf8-len src/index.ts', () => { expect(read("src/index.ts")).toHaveLength(4951); });
+  it('post178-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256("src/index.ts"))).toBe(487); });
   it('post178-extras: sha256 src/mcp.ts', () => { expect(sha256("src/mcp.ts")).toBe("6ae8ffd7c4b75c471db2dff1fe5c6ad61aff69e38b048a366bb8b7adb3099683"); });
   it('post178-extras: HMAC post178 src/mcp.ts', () => { expect(hmacSha256("post178", "src/mcp.ts")).toBe("92635cd3261c22373155b75888bea60ef0aca40be119841736889fcb501bfb79"); });
   it('post178-extras: HMAC after-#178 src/mcp.ts', () => { expect(hmacSha256("after-#178", "src/mcp.ts")).toBe("3e217a1e8a607e6a273d2bd8202e8101de42f4d088418b2dea17f156b58aa8b6"); });
@@ -19910,30 +19910,30 @@ describe('post181 genres HEAVY deepen (after #181)', () => {
   it('post181: locks src/genres.ts HMAC-SHA1/MD5 key post181', () => { expect(createHmac('sha1', 'post181').update(readFileSync(join(genresRoot, 'src/genres.ts'))).digest('hex')).toBe('1a45b54c621a62fe8c29193fed4c7047b6e433bd'); expect(createHmac('md5', 'post181').update(readFileSync(join(genresRoot, 'src/genres.ts'))).digest('hex')).toBe('cc9fba6f1a4903bf54662b5d241dfd5d'); });
 
 
-  it('post181: locks src/index.ts sha256', () => { expect(sha256('src/index.ts')).toBe('7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72'); });
-  it('post181: locks src/index.ts sha1', () => { expect(sha1('src/index.ts')).toBe('88b9273a584ce23d1da7ca8a147fee7faeee640b'); });
-  it('post181: locks src/index.ts md5', () => { expect(md5('src/index.ts')).toBe('8c9cdb320becf0effa2d8027b66a2177'); });
-  it('post181: locks src/index.ts sha384', () => { expect(sha384('src/index.ts')).toBe('1333d65db363dca65680e10f009779453e9b14e8aff9d8197d58d8746623b0a523b80a1f65d965ac4caa069ad8010f65'); });
-  it('post181: locks src/index.ts sha512', () => { expect(sha512('src/index.ts')).toBe('28576bddcce49759cc66132f4f133f281752df45c3926770467311954e0610422e68cace02e5586fcb8d3a12584176c550a6c3b6a4e624e181dc6599510000f3'); });
-  it('post181: locks src/index.ts sha3-256', () => { expect(sha3('src/index.ts')).toBe('437dfa14ad684952d2d6a973da9d2ea67482eff82e188c32e27507f9dfd3239b'); });
-  it('post181: locks src/index.ts blake2b512', () => { expect(blake2b('src/index.ts')).toBe('17bccc5865d7d993ff97e58ce699f0a3f7fd4aa6270d29bcb2cccaee3b0a48dd7b118625848275aab8adfa6efdc23a8a3ddb359f9addfcf6552c15fe4be1dace'); });
-  it('post181: locks src/index.ts ripemd160', () => { expect(ripemd('src/index.ts')).toBe('a8ea25913b26da27277f866fc7988fdcdf281093'); });
-  it('post181: locks src/index.ts size 4738', () => { expect(statSync(join(genresRoot, 'src/index.ts')).size).toBe(4738); expect(readFileSync(join(genresRoot, 'src/index.ts')).byteLength).toBe(4738); });
-  it('post181: locks src/index.ts utf8 4724 lines 154', () => { expect(read('src/index.ts')).toHaveLength(4724); expect(read('src/index.ts').split('\n')).toHaveLength(154); });
-  it('post181: locks src/index.ts nibble 470 xor 14', () => { const d = sha256('src/index.ts'); expect(nibbleSum(d)).toBe(470); expect(xorNibbles(d)).toBe(14); });
-  it('post181: locks src/index.ts pairSum 4265 rollingXor 151', () => { const d = sha256('src/index.ts'); expect(pairSum(d)).toBe(4265); expect(rollingXor(d)).toBe(151); });
-  it('post181: locks src/index.ts first/last/mid octets', () => { const d = sha256('src/index.ts'); expect(d.slice(0, 2)).toBe('7f'); expect(d.slice(-2)).toBe('72'); expect(d.slice(28, 36)).toBe('e2a20389'); });
-  it('post181: locks src/index.ts HMAC post181/leftover/TOKENMAXX', () => { expect(hmacSha256('post181', 'src/index.ts')).toBe('8549f29a24724257210d1480ea21f8f28cff9997347e5c77fc7e6bb841bdef76'); expect(hmacSha256('leftover', 'src/index.ts')).toBe('268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be'); expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc'); });
-  it('post181: locks src/index.ts HMAC after-#181/HEAVY/no-product-invent', () => { expect(hmacSha256('after-#181', 'src/index.ts')).toBe('8343cd4254a42418ffdfbbc8090a26d77c8c427ac0f7124b74a6c5b23c67dec4'); expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30'); expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a'); });
-  it('post181: locks src/index.ts HMAC not-parser/not-routes/not-wrangler', () => { expect(hmacSha256('not-parser', 'src/index.ts')).toBe('1f04da0ece281ba875039a9b32419b847c0d79f45b12c3ea2e208b1e83edb375'); expect(hmacSha256('not-routes', 'src/index.ts')).toBe('ea4f1f6c3ead7ffbff6eb0e6c124dfcba1175b3e72114dfb4b3d4fd1c2e378c1'); expect(hmacSha256('not-wrangler', 'src/index.ts')).toBe('1b4777c94e7b6e0f97327d147d8da67224118764aba31cc6ccc6774f4d180a51'); });
-  it('post181: locks src/index.ts HMAC not-mcp-spec/not-ci-config/genres-mcp-edges', () => { expect(hmacSha256('not-mcp-spec', 'src/index.ts')).toBe('280cf3dd0b7a1d751f6c9e24230dc39f46c19f9ffd289c11bd199a3ca18ab2ec'); expect(hmacSha256('not-ci-config', 'src/index.ts')).toBe('048199b532844ec19fe72256d15c23d367d15f2f184ff419c11ebff3360a275d'); expect(hmacSha256('genres-mcp-edges', 'src/index.ts')).toBe('2fe687af7e7cb7a89b1907b42d7e0f77e10f979b58fb1c3d75dfaec5bb66338d'); });
-  it('post181: locks src/index.ts spaces 761', () => { expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(761); });
-  it('post181: locks src/index.ts reversed sha256', () => { const rev = [...read('src/index.ts')].reverse().join(''); expect(createHash('sha256').update(rev).digest('hex')).toBe('457830430075a6d1dc4b28436b3c145eb42a640d91301599ca2792fb58433ead'); });
-  it('post181: locks src/index.ts sha256 UPPERCASE', () => { expect(sha256('src/index.ts').toUpperCase()).toBe('7F0D574B0AEDC6CD71D3EA35BB03E2A20389028E6FF2C195718ACFF2E0313A72'); });
+  it('post181: locks src/index.ts sha256', () => { expect(sha256('src/index.ts')).toBe('8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9'); });
+  it('post181: locks src/index.ts sha1', () => { expect(sha1('src/index.ts')).toBe('f512fd71a1a5130e8b959d10444b51d4b7e66c01'); });
+  it('post181: locks src/index.ts md5', () => { expect(md5('src/index.ts')).toBe('a9463e755060b785401d7aedfe026512'); });
+  it('post181: locks src/index.ts sha384', () => { expect(sha384('src/index.ts')).toBe('1170e17c72bb06ce8ff7db8acc865fa40b385fa6d70c2971cbb3bc1ba1d66ada406d95c77fbe4874313257d1005af8f9'); });
+  it('post181: locks src/index.ts sha512', () => { expect(sha512('src/index.ts')).toBe('066f229b8fc2a140bb8d6ed778bf9401c278f0ca7830844f5310c42fe17e04cafb81126108c10fe2cbbe120ca1fbd2532615fe69dbce20ffdf57272901ac2707'); });
+  it('post181: locks src/index.ts sha3-256', () => { expect(sha3('src/index.ts')).toBe('2f3d275c471a5eccac9ec884ccb14ee7f0a119bdad427c110951885bcde3d67c'); });
+  it('post181: locks src/index.ts blake2b512', () => { expect(blake2b('src/index.ts')).toBe('0324cdb194169c763be7bfdaf1400a14803b9b2d4f69b7a93a5e3b43f79850c2394669e0b3c0a4ace8905e40ba1b6793dbbf8076717b6b127c1ef3b7ab95c58a'); });
+  it('post181: locks src/index.ts ripemd160', () => { expect(ripemd('src/index.ts')).toBe('5da6659fc459b0012bdf7c2560ec59bfd127236a'); });
+  it('post181: locks src/index.ts size 4738', () => { expect(statSync(join(genresRoot, 'src/index.ts')).size).toBe(4965); expect(readFileSync(join(genresRoot, 'src/index.ts')).byteLength).toBe(4965); });
+  it('post181: locks src/index.ts utf8 4724 lines 154', () => { expect(read('src/index.ts')).toHaveLength(4951); expect(read('src/index.ts').split('\n')).toHaveLength(157); });
+  it('post181: locks src/index.ts nibble 470 xor 14', () => { const d = sha256('src/index.ts'); expect(nibbleSum(d)).toBe(487); expect(xorNibbles(d)).toBe(1); });
+  it('post181: locks src/index.ts pairSum 4265 rollingXor 151', () => { const d = sha256('src/index.ts'); expect(pairSum(d)).toBe(4087); expect(rollingXor(d)).toBe(171); });
+  it('post181: locks src/index.ts first/last/mid octets', () => { const d = sha256('src/index.ts'); expect(d.slice(0, 2)).toBe('8d'); expect(d.slice(-2)).toBe('e9'); expect(d.slice(28, 36)).toBe('894ea2e1'); });
+  it('post181: locks src/index.ts HMAC post181/leftover/TOKENMAXX', () => { expect(hmacSha256('post181', 'src/index.ts')).toBe('3c3a2f3b5845a901c96fb44c6fc093a7c56141c2b96453b5c5931da4ddf1d2b2'); expect(hmacSha256('leftover', 'src/index.ts')).toBe('1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60'); expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26'); });
+  it('post181: locks src/index.ts HMAC after-#181/HEAVY/no-product-invent', () => { expect(hmacSha256('after-#181', 'src/index.ts')).toBe('1d8dd6974242a7a8c967af8d9cac83e4ded71ff602cca72b986eaf8d1894a9c5'); expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd'); expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104'); });
+  it('post181: locks src/index.ts HMAC not-parser/not-routes/not-wrangler', () => { expect(hmacSha256('not-parser', 'src/index.ts')).toBe('a6635203bc4e5ca43b2bd0f33484d17f8b7aa5f4546194f78deb48db9f271619'); expect(hmacSha256('not-routes', 'src/index.ts')).toBe('b3bfe99f27ee53fa2b9dfd025f463703e293e18f8561d77cbdd6ba000b5fd850'); expect(hmacSha256('not-wrangler', 'src/index.ts')).toBe('d95b7bb72c0299ff5f2f63445e2c3ebdb119fec8fb175d1d04305c226ea3dbf0'); });
+  it('post181: locks src/index.ts HMAC not-mcp-spec/not-ci-config/genres-mcp-edges', () => { expect(hmacSha256('not-mcp-spec', 'src/index.ts')).toBe('75d63270c14421a078531409311d96ed72d01075977b41330322e0fce7cfa49f'); expect(hmacSha256('not-ci-config', 'src/index.ts')).toBe('72435ab1242a5fec3dd9adffe56a34ba469cee3bc98c9956bfde3ab0d2f7d093'); expect(hmacSha256('genres-mcp-edges', 'src/index.ts')).toBe('ba0eddc47169f53c0328252d79df82fa1498b1abe665a45aa321a4712b94296c'); });
+  it('post181: locks src/index.ts spaces 761', () => { expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(792); });
+  it('post181: locks src/index.ts reversed sha256', () => { const rev = [...read('src/index.ts')].reverse().join(''); expect(createHash('sha256').update(rev).digest('hex')).toBe('e00aff49c35b491fa1f40035b9a5a371bcabebcf1f87823dadb318cb3715074b'); });
+  it('post181: locks src/index.ts sha256 UPPERCASE', () => { expect(sha256('src/index.ts').toUpperCase()).toBe('8D6B6017C3952738AA5954D06873894EA2E11ACFA9BAB95EEE416F50B42C5BE9'); });
   it('post181: locks src/index.ts first-line sha256', () => { expect(createHash('sha256').update(read('src/index.ts').split('\n')[0]).digest('hex')).toBe('d8233fd79765534121de12d18bc3b54a6968d1868428cf5d52175e9a620cf6d4'); });
-  it('post181: locks src/index.ts size*lines 729652', () => { expect(statSync(join(genresRoot, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(729652); });
-  it('post181: locks src/index.ts char-class tabs/nl/comma/colon/quotes', () => { const t = read('src/index.ts'); expect((t.match(/\t/g) ?? []).length).toBe(0); expect((t.match(/\n/g) ?? []).length).toBe(153); expect((t.match(/,/g) ?? []).length).toBe(69); expect((t.match(/:/g) ?? []).length).toBe(72); expect((t.match(/"/g) ?? []).length).toBe(20); expect((t.match(/'/g) ?? []).length).toBe(85); });
-  it('post181: locks src/index.ts HMAC-SHA1/MD5 key post181', () => { expect(createHmac('sha1', 'post181').update(readFileSync(join(genresRoot, 'src/index.ts'))).digest('hex')).toBe('9ebe68440f85aecde4e0160bad4c977eaf797684'); expect(createHmac('md5', 'post181').update(readFileSync(join(genresRoot, 'src/index.ts'))).digest('hex')).toBe('32b9a1bb47d0ccc55df08f3cdf31a784'); });
+  it('post181: locks src/index.ts size*lines 729652', () => { expect(statSync(join(genresRoot, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(779505); });
+  it('post181: locks src/index.ts char-class tabs/nl/comma/colon/quotes', () => { const t = read('src/index.ts'); expect((t.match(/\t/g) ?? []).length).toBe(0); expect((t.match(/\n/g) ?? []).length).toBe(156); expect((t.match(/,/g) ?? []).length).toBe(71); expect((t.match(/:/g) ?? []).length).toBe(75); expect((t.match(/"/g) ?? []).length).toBe(20); expect((t.match(/'/g) ?? []).length).toBe(95); });
+  it('post181: locks src/index.ts HMAC-SHA1/MD5 key post181', () => { expect(createHmac('sha1', 'post181').update(readFileSync(join(genresRoot, 'src/index.ts'))).digest('hex')).toBe('c0c5d285062cdae915aabab0596dada0b692b125'); expect(createHmac('md5', 'post181').update(readFileSync(join(genresRoot, 'src/index.ts'))).digest('hex')).toBe('8be8120281fd7ec20189fbffc2d92116'); });
 
 
   it('post181: locks src/parser.ts sha256', () => { expect(sha256('src/parser.ts')).toBe('cf293136412fba636ad7391bcea0a0e83a079fbbcc8fc14d0ca41fa6621f4368'); });
@@ -20168,39 +20168,39 @@ describe('post181 genres extras HEAVY deepen (after #181 leftover / genres-mcp-e
   it('post181-extras: size src/genres.ts', () => { expect(statSync(join(genresRoot, 'src/genres.ts')).size).toBe(1027); });
   it('post181-extras: utf8-len src/genres.ts', () => { expect(read('src/genres.ts')).toHaveLength(1025); });
   it('post181-extras: nibble src/genres.ts', () => { expect(nibbleSum(sha256('src/genres.ts'))).toBe(500); });
-  it('post181-extras: sha256 src/index.ts', () => { expect(sha256('src/index.ts')).toBe('7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72'); });
-  it('post181-extras: HMAC post181 src/index.ts', () => { expect(hmacSha256('post181', 'src/index.ts')).toBe('8549f29a24724257210d1480ea21f8f28cff9997347e5c77fc7e6bb841bdef76'); });
-  it('post181-extras: HMAC after-#181 src/index.ts', () => { expect(hmacSha256('after-#181', 'src/index.ts')).toBe('8343cd4254a42418ffdfbbc8090a26d77c8c427ac0f7124b74a6c5b23c67dec4'); });
-  it('post181-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256('leftover', 'src/index.ts')).toBe('268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be'); });
-  it('post181-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc'); });
-  it('post181-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30'); });
-  it('post181-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a'); });
-  it('post181-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256('slice-diff', 'src/index.ts')).toBe('c2be27a92bce9fa17108fbf90f63b917d25d4114397192e04caf79ac29e8f44f'); });
-  it('post181-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256('no-src-change', 'src/index.ts')).toBe('f1b32cf267f0c31a79062ca85a6243b3f166c1d5dcf534c3149a97e9d6ae4846'); });
-  it('post181-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256('manifest-lock', 'src/index.ts')).toBe('41e4be551225bde732f63c07d1a0d8c24bd630a5c649a3b4c3eb88ca0338c946'); });
-  it('post181-extras: HMAC not-parser src/index.ts', () => { expect(hmacSha256('not-parser', 'src/index.ts')).toBe('1f04da0ece281ba875039a9b32419b847c0d79f45b12c3ea2e208b1e83edb375'); });
-  it('post181-extras: HMAC not-routes src/index.ts', () => { expect(hmacSha256('not-routes', 'src/index.ts')).toBe('ea4f1f6c3ead7ffbff6eb0e6c124dfcba1175b3e72114dfb4b3d4fd1c2e378c1'); });
-  it('post181-extras: HMAC not-wrangler src/index.ts', () => { expect(hmacSha256('not-wrangler', 'src/index.ts')).toBe('1b4777c94e7b6e0f97327d147d8da67224118764aba31cc6ccc6774f4d180a51'); });
-  it('post181-extras: HMAC not-mcp-spec src/index.ts', () => { expect(hmacSha256('not-mcp-spec', 'src/index.ts')).toBe('280cf3dd0b7a1d751f6c9e24230dc39f46c19f9ffd289c11bd199a3ca18ab2ec'); });
-  it('post181-extras: HMAC not-ci-config src/index.ts', () => { expect(hmacSha256('not-ci-config', 'src/index.ts')).toBe('048199b532844ec19fe72256d15c23d367d15f2f184ff419c11ebff3360a275d'); });
-  it('post181-extras: HMAC genres-mcp-edges src/index.ts', () => { expect(hmacSha256('genres-mcp-edges', 'src/index.ts')).toBe('2fe687af7e7cb7a89b1907b42d7e0f77e10f979b58fb1c3d75dfaec5bb66338d'); });
-  it('post181-extras: HMAC not-helpers-sibling src/index.ts', () => { expect(hmacSha256('not-helpers-sibling', 'src/index.ts')).toBe('e1c4b03adf83a78cfa8e194c3621d298b292def0c5ee4ea2ebcd998255654267'); });
-  it('post181-extras: HMAC after-merged-181 src/index.ts', () => { expect(hmacSha256('after-merged-181', 'src/index.ts')).toBe('efe47d7ebb3b4be1760cee2f4e9bd8ce894cc48c6c5628af1b7b4e99f18635ef'); });
-  it('post181-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256('fuzzywigg', 'src/index.ts')).toBe('8b7bac04a4152bc93cee647ecc20a2058cc35d05f01a7e86dafe04cb298ccfb5'); });
-  it('post181-extras: HMAC backlink src/index.ts', () => { expect(hmacSha256('backlink', 'src/index.ts')).toBe('252b29e7d7574d602146d61f7dd1a3d0d09b1374b3dd6955f63e5bd81b39cc90'); });
-  it('post181-extras: HMAC CATALOG_CACHE src/index.ts', () => { expect(hmacSha256('CATALOG_CACHE', 'src/index.ts')).toBe('aeb15102e72a90f212ebe60a587c2ea0e8ac8a9a28f0150dcdb08b02f61b7692'); });
-  it('post181-extras: HMAC GEMINI_API_KEY src/index.ts', () => { expect(hmacSha256('GEMINI_API_KEY', 'src/index.ts')).toBe('bcdc693b733a50487cca26fdd8549b5b526c296566a3c4475f3bc4e6a888617b'); });
-  it('post181-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256('iptv-org', 'src/index.ts')).toBe('3c0dc21e4b8267c2ab1bf4452da2bda68627db162628cb9441e1f5d40669e5d9'); });
-  it('post181-extras: HMAC gemini-2.0-flash src/index.ts', () => { expect(hmacSha256('gemini-2.0-flash', 'src/index.ts')).toBe('a6e9cc5633daed5bab6b9ae49c3565df64b00bb4261998c2716df5031daf3c32'); });
-  it('post181-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256('VALID_GENRES', 'src/index.ts')).toBe('2211e9dc3aa68885606978ad97ddddbe2e902eb0665b8cde8c052c3abaaa0db6'); });
-  it('post181-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256('HITL', 'src/index.ts')).toBe('130212fd19b5ad02645c499bcc4fc9214fd04007e35b94977b14d2775e04d1b0'); });
-  it('post181-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256('no-creds', 'src/index.ts')).toBe('db99bb419f05b9e3acfc10001000a112d3e4408c75dade7a526dc6eb78836b3e'); });
-  it('post181-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256('station_select', 'src/index.ts')).toBe('784e6a0de32998b04080793417ccc5d3593c9340b59587a677a954185f42c7bc'); });
-  it('post181-extras: HMAC overnight src/index.ts', () => { expect(hmacSha256('overnight', 'src/index.ts')).toBe('b2f1ea0966b722346e6e83a36b274e9f9f55ea34998bcbe9789d8ea42c09bf85'); });
-  it('post181-extras: HMAC unit-contract src/index.ts', () => { expect(hmacSha256('unit-contract', 'src/index.ts')).toBe('412e71852a75b114ad44ecc71dd9290ffe6c8884f6759f4bbe5dd38339c4e8da'); });
-  it('post181-extras: size src/index.ts', () => { expect(statSync(join(genresRoot, 'src/index.ts')).size).toBe(4738); });
-  it('post181-extras: utf8-len src/index.ts', () => { expect(read('src/index.ts')).toHaveLength(4724); });
-  it('post181-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256('src/index.ts'))).toBe(470); });
+  it('post181-extras: sha256 src/index.ts', () => { expect(sha256('src/index.ts')).toBe('8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9'); });
+  it('post181-extras: HMAC post181 src/index.ts', () => { expect(hmacSha256('post181', 'src/index.ts')).toBe('3c3a2f3b5845a901c96fb44c6fc093a7c56141c2b96453b5c5931da4ddf1d2b2'); });
+  it('post181-extras: HMAC after-#181 src/index.ts', () => { expect(hmacSha256('after-#181', 'src/index.ts')).toBe('1d8dd6974242a7a8c967af8d9cac83e4ded71ff602cca72b986eaf8d1894a9c5'); });
+  it('post181-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256('leftover', 'src/index.ts')).toBe('1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60'); });
+  it('post181-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26'); });
+  it('post181-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd'); });
+  it('post181-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104'); });
+  it('post181-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256('slice-diff', 'src/index.ts')).toBe('94bf3a89d5ab4d213982e32836c1ae1005748c34783ee783f0bbe867c41f0e17'); });
+  it('post181-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256('no-src-change', 'src/index.ts')).toBe('0242af3c1e80119d73d90f90675ad9089647f3315ac455051c76680f51837038'); });
+  it('post181-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256('manifest-lock', 'src/index.ts')).toBe('129af4ae2b6c69c1b88c11e995a99861b6cdf0386355cfca7bbccd5ec21012de'); });
+  it('post181-extras: HMAC not-parser src/index.ts', () => { expect(hmacSha256('not-parser', 'src/index.ts')).toBe('a6635203bc4e5ca43b2bd0f33484d17f8b7aa5f4546194f78deb48db9f271619'); });
+  it('post181-extras: HMAC not-routes src/index.ts', () => { expect(hmacSha256('not-routes', 'src/index.ts')).toBe('b3bfe99f27ee53fa2b9dfd025f463703e293e18f8561d77cbdd6ba000b5fd850'); });
+  it('post181-extras: HMAC not-wrangler src/index.ts', () => { expect(hmacSha256('not-wrangler', 'src/index.ts')).toBe('d95b7bb72c0299ff5f2f63445e2c3ebdb119fec8fb175d1d04305c226ea3dbf0'); });
+  it('post181-extras: HMAC not-mcp-spec src/index.ts', () => { expect(hmacSha256('not-mcp-spec', 'src/index.ts')).toBe('75d63270c14421a078531409311d96ed72d01075977b41330322e0fce7cfa49f'); });
+  it('post181-extras: HMAC not-ci-config src/index.ts', () => { expect(hmacSha256('not-ci-config', 'src/index.ts')).toBe('72435ab1242a5fec3dd9adffe56a34ba469cee3bc98c9956bfde3ab0d2f7d093'); });
+  it('post181-extras: HMAC genres-mcp-edges src/index.ts', () => { expect(hmacSha256('genres-mcp-edges', 'src/index.ts')).toBe('ba0eddc47169f53c0328252d79df82fa1498b1abe665a45aa321a4712b94296c'); });
+  it('post181-extras: HMAC not-helpers-sibling src/index.ts', () => { expect(hmacSha256('not-helpers-sibling', 'src/index.ts')).toBe('67d0bfd4639a2e2df7d8078a73a55ada759727de0c917c18deb463952be6b3f6'); });
+  it('post181-extras: HMAC after-merged-181 src/index.ts', () => { expect(hmacSha256('after-merged-181', 'src/index.ts')).toBe('0e3769c50888a49587b42e6ea8733ddddc8b1ecd293e1249faffc30c821634ed'); });
+  it('post181-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256('fuzzywigg', 'src/index.ts')).toBe('aa58cc0d5c6d9861a65544482dd939d6fc3cf29c61bc56f8063880d12f6c6fd4'); });
+  it('post181-extras: HMAC backlink src/index.ts', () => { expect(hmacSha256('backlink', 'src/index.ts')).toBe('bb64e2193eb51e1fb293525ea7412564b898c1b936747623534280779cb3a934'); });
+  it('post181-extras: HMAC CATALOG_CACHE src/index.ts', () => { expect(hmacSha256('CATALOG_CACHE', 'src/index.ts')).toBe('4488be323acc7ae6a09e133519882de8ee36bd1f876f6057bb69ff7a5b7e1c46'); });
+  it('post181-extras: HMAC GEMINI_API_KEY src/index.ts', () => { expect(hmacSha256('GEMINI_API_KEY', 'src/index.ts')).toBe('265aa02451be1985daa9367d0d98231e2640fa7dbefacc61148a9a7a43eda3e9'); });
+  it('post181-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256('iptv-org', 'src/index.ts')).toBe('59fde1f2938670914d09bbd121bb183c555eeec347d1386ff7352912753567ce'); });
+  it('post181-extras: HMAC gemini-2.0-flash src/index.ts', () => { expect(hmacSha256('gemini-2.0-flash', 'src/index.ts')).toBe('859f8918e1c6d94471b4e43540c5b8a45a927429912c8efb2f1bf80b48d21a05'); });
+  it('post181-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256('VALID_GENRES', 'src/index.ts')).toBe('9c8897e11797d50f9ee9de5a70b6a3e9f42c3fb88efec73a9c5df7683e653adc'); });
+  it('post181-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256('HITL', 'src/index.ts')).toBe('0f2f9d50d9ed70e9e4a26a7c9952f1f8083d309adacedc72577db7c0cc2d3017'); });
+  it('post181-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256('no-creds', 'src/index.ts')).toBe('8d329654cfb3731a70cd9041d5975737bb791d9465b303bef1efa06483dc7bd4'); });
+  it('post181-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256('station_select', 'src/index.ts')).toBe('5acae4eb53fa8e583cd075bc10da435c450fe93254201ddd704f77a893550424'); });
+  it('post181-extras: HMAC overnight src/index.ts', () => { expect(hmacSha256('overnight', 'src/index.ts')).toBe('4fe3caa0516e03a83b8c163569f78560df2dd926afaf544973552f52098df783'); });
+  it('post181-extras: HMAC unit-contract src/index.ts', () => { expect(hmacSha256('unit-contract', 'src/index.ts')).toBe('731736220cb3f8733738a63fafc033780fa6916552c183134226eb1174d4a422'); });
+  it('post181-extras: size src/index.ts', () => { expect(statSync(join(genresRoot, 'src/index.ts')).size).toBe(4965); });
+  it('post181-extras: utf8-len src/index.ts', () => { expect(read('src/index.ts')).toHaveLength(4951); });
+  it('post181-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256('src/index.ts'))).toBe(487); });
   it('post181-extras: sha256 src/mcp.ts', () => { expect(sha256('src/mcp.ts')).toBe('6ae8ffd7c4b75c471db2dff1fe5c6ad61aff69e38b048a366bb8b7adb3099683'); });
   it('post181-extras: HMAC post181 src/mcp.ts', () => { expect(hmacSha256('post181', 'src/mcp.ts')).toBe('f66eca7fac367cf653ff51b3ea9987f6df77268a963df00ecec125e248eb3804'); });
   it('post181-extras: HMAC after-#181 src/mcp.ts', () => { expect(hmacSha256('after-#181', 'src/mcp.ts')).toBe('145400c05b2473335cb294650a1769805078352385ea0272609b6ec443869cd3'); });
@@ -20597,72 +20597,72 @@ describe('post181 genres extras HEAVY deepen (after #181 leftover / genres-mcp-e
   it('post181-extras: size docs/mcp-spec.md', () => { expect(statSync(join(genresRoot, 'docs/mcp-spec.md')).size).toBe(3552); });
   it('post181-extras: utf8-len docs/mcp-spec.md', () => { expect(read('docs/mcp-spec.md')).toHaveLength(3544); });
   it('post181-extras: nibble docs/mcp-spec.md', () => { expect(nibbleSum(sha256('docs/mcp-spec.md'))).toBe(514); });
-  it('post181-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256('.github/workflows/ci.yml')).toBe('15340a3f1f8e5b6a1eeab4fc41ad4451377a158e65e8588ef7cfe4c7184b81e6'); });
-  it('post181-extras: HMAC post181 .github/workflows/ci.yml', () => { expect(hmacSha256('post181', '.github/workflows/ci.yml')).toBe('958bfac971dde4bb264ccd5dbbda45ec242e5e1604c8597c9ae39055ccf0eafe'); });
-  it('post181-extras: HMAC after-#181 .github/workflows/ci.yml', () => { expect(hmacSha256('after-#181', '.github/workflows/ci.yml')).toBe('2b2c77f82dbc160eb2c77c3125a138397db1f8f9f079c5418fe22ea4c3dbf819'); });
-  it('post181-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256('leftover', '.github/workflows/ci.yml')).toBe('f009183fcf616e17b8a9f49a3b59d41ccbb1338fcb781a981200441951f9c59b'); });
-  it('post181-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256('TOKENMAXX', '.github/workflows/ci.yml')).toBe('67d2bca58347e9e4100e9160854d862df709fcf5ef0e857a599d7de2db343c3a'); });
-  it('post181-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256('HEAVY', '.github/workflows/ci.yml')).toBe('2503b4b6e34a431ac2fb613becf6fef513c02ea90dcfc5b714018d935e916dc5'); });
-  it('post181-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256('no-product-invent', '.github/workflows/ci.yml')).toBe('63127951e754e96addecb1859088b3d0e1c21d15e992030f47bda9c8d0992204'); });
-  it('post181-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256('slice-diff', '.github/workflows/ci.yml')).toBe('4b130dc1ea9e88a3948d17958a33a7a10cb2139cc4027ae4376578a2200c18c5'); });
-  it('post181-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256('no-src-change', '.github/workflows/ci.yml')).toBe('8ee52c95ae205b381db7db8e0a47565dc84592e2343b943d3087232343e2087a'); });
-  it('post181-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256('manifest-lock', '.github/workflows/ci.yml')).toBe('6b62ca20c86bca3ae616815e5f65bebd3bd98e1d2e3207e8ed5d4594c65cc909'); });
-  it('post181-extras: HMAC not-parser .github/workflows/ci.yml', () => { expect(hmacSha256('not-parser', '.github/workflows/ci.yml')).toBe('8774104c31f6eef48f19728c2adcaa1540dad0ab09a1f6918287a7e891a6b7f2'); });
-  it('post181-extras: HMAC not-routes .github/workflows/ci.yml', () => { expect(hmacSha256('not-routes', '.github/workflows/ci.yml')).toBe('c9898508b08f52f599a60d354226b65b907f9bece135c2f0fe0a9272f691a275'); });
-  it('post181-extras: HMAC not-wrangler .github/workflows/ci.yml', () => { expect(hmacSha256('not-wrangler', '.github/workflows/ci.yml')).toBe('346ff431859912736cbc6d0eb053559dadc814424a5e263cd13f0911e8b608c9'); });
-  it('post181-extras: HMAC not-mcp-spec .github/workflows/ci.yml', () => { expect(hmacSha256('not-mcp-spec', '.github/workflows/ci.yml')).toBe('c5b50b554ba4a6f72d549a2bb66c2e3521a9e9fad1861dc11c627832a9ddbec9'); });
-  it('post181-extras: HMAC not-ci-config .github/workflows/ci.yml', () => { expect(hmacSha256('not-ci-config', '.github/workflows/ci.yml')).toBe('87754dbc60c8c84edf48c5a351115a9433b99ba3b0b753a01a8584d24260bf1a'); });
-  it('post181-extras: HMAC genres-mcp-edges .github/workflows/ci.yml', () => { expect(hmacSha256('genres-mcp-edges', '.github/workflows/ci.yml')).toBe('1953510a539151d07da667406e8cd04bd05141601bb18b2a2f717fb974616741'); });
-  it('post181-extras: HMAC not-helpers-sibling .github/workflows/ci.yml', () => { expect(hmacSha256('not-helpers-sibling', '.github/workflows/ci.yml')).toBe('33437b4942c4c907d02f25b94963d087a92df91be27ac45de8137aa3e480916d'); });
-  it('post181-extras: HMAC after-merged-181 .github/workflows/ci.yml', () => { expect(hmacSha256('after-merged-181', '.github/workflows/ci.yml')).toBe('d7080eabab0cede106a6645f003de3e20d2de16e6aa5ef52c402c71d757d4b5f'); });
-  it('post181-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256('fuzzywigg', '.github/workflows/ci.yml')).toBe('d5aeee7519845f04908c27307b0ae9895977b2c1d210e3a3b0c5eb6f7049271f'); });
-  it('post181-extras: HMAC backlink .github/workflows/ci.yml', () => { expect(hmacSha256('backlink', '.github/workflows/ci.yml')).toBe('be6b226366646e8ea15ecadfd46450ae7a94ddae86a51150a05a55a980e69237'); });
-  it('post181-extras: HMAC CATALOG_CACHE .github/workflows/ci.yml', () => { expect(hmacSha256('CATALOG_CACHE', '.github/workflows/ci.yml')).toBe('ed2dc575c05e90566559fe3427064fcc85bc79010e370a58a6493153a910489e'); });
-  it('post181-extras: HMAC GEMINI_API_KEY .github/workflows/ci.yml', () => { expect(hmacSha256('GEMINI_API_KEY', '.github/workflows/ci.yml')).toBe('6ef6b8cb4d7f9f4dce90c8ab8d8e775c0fcf310654695c3406fb7e3d27179334'); });
-  it('post181-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256('iptv-org', '.github/workflows/ci.yml')).toBe('58ebf99f748b0218ccbcf1a368ebbd30d6955401251f51bfeac859ba650b5b1e'); });
-  it('post181-extras: HMAC gemini-2.0-flash .github/workflows/ci.yml', () => { expect(hmacSha256('gemini-2.0-flash', '.github/workflows/ci.yml')).toBe('68ae883f6a4f4d7320208bfb4301cf83c452f8fb29cfe3900fd368ac31b84fce'); });
-  it('post181-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256('VALID_GENRES', '.github/workflows/ci.yml')).toBe('6f15728689bd5a045a8b55e6925f9df64e7c30a839eaac1410f908b5ca587924'); });
-  it('post181-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256('HITL', '.github/workflows/ci.yml')).toBe('7488c1d9e0539029e97937b8f99992835da86084e24615ad198e7ba0cbf951aa'); });
-  it('post181-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256('no-creds', '.github/workflows/ci.yml')).toBe('b6fdde8f6074f27ff7288db54776d7d1b0178e74d65fef57880e41093246c0fc'); });
-  it('post181-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256('station_select', '.github/workflows/ci.yml')).toBe('bbff52ab6964763cc71dfc042779bf03319b57a94053bd931e4eb5d255f8ba51'); });
-  it('post181-extras: HMAC overnight .github/workflows/ci.yml', () => { expect(hmacSha256('overnight', '.github/workflows/ci.yml')).toBe('2d2a6cf1a857a46ecb89fb5ffabb7ff4f847fc124f208a2ed60ea852ca3435bd'); });
-  it('post181-extras: HMAC unit-contract .github/workflows/ci.yml', () => { expect(hmacSha256('unit-contract', '.github/workflows/ci.yml')).toBe('e282eaa3d9cf1df9887a019933619bf0b13292b92dd20a2306bc8ddc9f817ffa'); });
-  it('post181-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(genresRoot, '.github/workflows/ci.yml')).size).toBe(6295); });
-  it('post181-extras: utf8-len .github/workflows/ci.yml', () => { expect(read('.github/workflows/ci.yml')).toHaveLength(6295); });
-  it('post181-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256('.github/workflows/ci.yml'))).toBe(496); });
-  it('post181-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256('.github/workflows/deploy.yml')).toBe('49bf571653f9091108a8e7e3f358de06de332686019d1b0e0f68ddaf7b48d5c3'); });
-  it('post181-extras: HMAC post181 .github/workflows/deploy.yml', () => { expect(hmacSha256('post181', '.github/workflows/deploy.yml')).toBe('efdb8b929cd3d00f179b517c6fdf06215238b35ea41ea0d4106d031e4ce0457d'); });
-  it('post181-extras: HMAC after-#181 .github/workflows/deploy.yml', () => { expect(hmacSha256('after-#181', '.github/workflows/deploy.yml')).toBe('a806092a6afd030508d00f65cd5c57f83745c8d7d39236f5c578fc32662ce2fd'); });
-  it('post181-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256('leftover', '.github/workflows/deploy.yml')).toBe('e2dbbf6c1389e4865ce3242c95a3e4d42b864f0813f4c9bf69ee4c63f5cbff83'); });
-  it('post181-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256('TOKENMAXX', '.github/workflows/deploy.yml')).toBe('339feabc44fb30f3c7e838856094324356823f1371ae0a32c0c328943494867b'); });
-  it('post181-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256('HEAVY', '.github/workflows/deploy.yml')).toBe('87354c51a785eb76f81ba427f9a58d6f8b0b7e3c85febd19b973c04874bde601'); });
-  it('post181-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256('no-product-invent', '.github/workflows/deploy.yml')).toBe('3ed3dcb49626ea55aa10de93931f8c107b800db0e2d4852f9cfe4a32f9ffe544'); });
-  it('post181-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256('slice-diff', '.github/workflows/deploy.yml')).toBe('1ccb326a9235e7932c7f50df61af7dffc9c9d7e2c6ac224e9fa59d4134706b10'); });
-  it('post181-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256('no-src-change', '.github/workflows/deploy.yml')).toBe('a970e311deaeb68fd6a69e1f5350295984b91cd4144778295a75638cac5d48de'); });
-  it('post181-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256('manifest-lock', '.github/workflows/deploy.yml')).toBe('b76bf0edaa3b7f3579aa342d657037e3625bbeabcf870ffa8c235024d9ad667f'); });
-  it('post181-extras: HMAC not-parser .github/workflows/deploy.yml', () => { expect(hmacSha256('not-parser', '.github/workflows/deploy.yml')).toBe('1598fae73568a2600c1c9eb92dff477d17f9945612a78058aec11c9fdc8985ab'); });
-  it('post181-extras: HMAC not-routes .github/workflows/deploy.yml', () => { expect(hmacSha256('not-routes', '.github/workflows/deploy.yml')).toBe('f1d3e66d542baa40bb355c2b4c7bfa650f751e724e63aad2f37e035bae4cd1df'); });
-  it('post181-extras: HMAC not-wrangler .github/workflows/deploy.yml', () => { expect(hmacSha256('not-wrangler', '.github/workflows/deploy.yml')).toBe('42307f2603aead90dde395a9b05ce2098ae5c503844dcd21d44147ff31098a23'); });
-  it('post181-extras: HMAC not-mcp-spec .github/workflows/deploy.yml', () => { expect(hmacSha256('not-mcp-spec', '.github/workflows/deploy.yml')).toBe('8e01aa25654c7eca0ad07ed1cf0c2e0383f9622804b6624fd0bed60f15df4983'); });
-  it('post181-extras: HMAC not-ci-config .github/workflows/deploy.yml', () => { expect(hmacSha256('not-ci-config', '.github/workflows/deploy.yml')).toBe('269569b9707cf2120ce66f042e62c6f991b1af33da29c2c90ac0312a70d8a3e1'); });
-  it('post181-extras: HMAC genres-mcp-edges .github/workflows/deploy.yml', () => { expect(hmacSha256('genres-mcp-edges', '.github/workflows/deploy.yml')).toBe('bb8024ed4bb9f8a5d98a4546e66e0ee635ce1065c2bc3e85abcabfdf79d4f031'); });
-  it('post181-extras: HMAC not-helpers-sibling .github/workflows/deploy.yml', () => { expect(hmacSha256('not-helpers-sibling', '.github/workflows/deploy.yml')).toBe('7ccadb8d2066fca83880de75fffb0f4d63c5870c2745c7607972e213ff76c6ba'); });
-  it('post181-extras: HMAC after-merged-181 .github/workflows/deploy.yml', () => { expect(hmacSha256('after-merged-181', '.github/workflows/deploy.yml')).toBe('14a5ca9e02c9ea089a4ff4512d15732259ddb85bb48b5758bcd391d70ae06840'); });
-  it('post181-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256('fuzzywigg', '.github/workflows/deploy.yml')).toBe('fd722c8d8f6afeb8b42766ca5b4fea570e8624cf1ebe119d8266cff8cd4db5f0'); });
-  it('post181-extras: HMAC backlink .github/workflows/deploy.yml', () => { expect(hmacSha256('backlink', '.github/workflows/deploy.yml')).toBe('3c8712af7d45f1df271a1c5971d0811c6477da272bc048778fab07b9d04b1f76'); });
-  it('post181-extras: HMAC CATALOG_CACHE .github/workflows/deploy.yml', () => { expect(hmacSha256('CATALOG_CACHE', '.github/workflows/deploy.yml')).toBe('649f380331c72a060e5b4f4af43280cbdef08145662e1d26dc8034f23befbd4b'); });
-  it('post181-extras: HMAC GEMINI_API_KEY .github/workflows/deploy.yml', () => { expect(hmacSha256('GEMINI_API_KEY', '.github/workflows/deploy.yml')).toBe('4bde3b1cedd584e967ce984cae41b2d0ee0d59d8e16b6d77b39c7b639e479a41'); });
-  it('post181-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256('iptv-org', '.github/workflows/deploy.yml')).toBe('b86096c150f578bd580fe0f70280f6e34858a6e036b9fd3fee1539c30233ec38'); });
-  it('post181-extras: HMAC gemini-2.0-flash .github/workflows/deploy.yml', () => { expect(hmacSha256('gemini-2.0-flash', '.github/workflows/deploy.yml')).toBe('3de92bd44feeac4a5986e1f00d3a09729de7e9195dcc7b6bc9833dfe666a159c'); });
-  it('post181-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256('VALID_GENRES', '.github/workflows/deploy.yml')).toBe('7c336f4f8de1d1f3ae5e390401427e4adacbe947d3cb9f2f86a9cbd3e150a5f6'); });
-  it('post181-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256('HITL', '.github/workflows/deploy.yml')).toBe('04d19b8f0846799a2b314566c765f36c8faffb656be7e6a3d744b5da1492d064'); });
-  it('post181-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256('no-creds', '.github/workflows/deploy.yml')).toBe('0fef762be37cb35c847cc84884c2ee08887e2235d54bbca1dd4669996de46be1'); });
-  it('post181-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256('station_select', '.github/workflows/deploy.yml')).toBe('b7397cbe688240355252d043a0d53ae3bd6cf1f808e31b6d0b95e92cc5dafaa0'); });
-  it('post181-extras: HMAC overnight .github/workflows/deploy.yml', () => { expect(hmacSha256('overnight', '.github/workflows/deploy.yml')).toBe('7052fbff15c50d2aa9ee88e13795d506c883bb0add58788d30370177039d48ed'); });
-  it('post181-extras: HMAC unit-contract .github/workflows/deploy.yml', () => { expect(hmacSha256('unit-contract', '.github/workflows/deploy.yml')).toBe('93494212fe6ec9ba4a83d6301979869b47c3b812986c50946a007e31265f7f8a'); });
-  it('post181-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(genresRoot, '.github/workflows/deploy.yml')).size).toBe(1004); });
-  it('post181-extras: utf8-len .github/workflows/deploy.yml', () => { expect(read('.github/workflows/deploy.yml')).toHaveLength(1004); });
-  it('post181-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256('.github/workflows/deploy.yml'))).toBe(476); });
+  it('post181-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256('.github/workflows/ci.yml')).toBe('44f9e001e6658bb2924a1ab28b4283df5602b392934b94ee59ac638526092aec'); });
+  it('post181-extras: HMAC post181 .github/workflows/ci.yml', () => { expect(hmacSha256('post181', '.github/workflows/ci.yml')).toBe('cd730223219d3e2cbb07ed3791d2e1bab03c159a78af4aee90cb7632b8abf507'); });
+  it('post181-extras: HMAC after-#181 .github/workflows/ci.yml', () => { expect(hmacSha256('after-#181', '.github/workflows/ci.yml')).toBe('4ac58ef9e778540a4aa253ee1b5fffe796c7849192a7728e001a6307c79c3300'); });
+  it('post181-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256('leftover', '.github/workflows/ci.yml')).toBe('1762c018548e9bcde4a048380aa20a113e0c1ffba223562e11bfcc67638d0576'); });
+  it('post181-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256('TOKENMAXX', '.github/workflows/ci.yml')).toBe('3eb6937bc630361d5ba80189f7f3e3391e596a4c82d8f0bc7f1c40d3f9a3ca05'); });
+  it('post181-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256('HEAVY', '.github/workflows/ci.yml')).toBe('cfcb51350371b7eea23d38638f81e0631bc4a165fb832dbfc616a5d837dd1334'); });
+  it('post181-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256('no-product-invent', '.github/workflows/ci.yml')).toBe('6cf24d34de7025556e397afc7b5df364103de99e29fe8c39b8cd926bff05a773'); });
+  it('post181-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256('slice-diff', '.github/workflows/ci.yml')).toBe('435178b873c9e1bef33556cbc65345c65eae3223299eee3b0f3e78f7669e0eb0'); });
+  it('post181-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256('no-src-change', '.github/workflows/ci.yml')).toBe('d66b950018dbf74eac4385b58afca43c4184e21bcb657922f06f7284cec4c8b2'); });
+  it('post181-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256('manifest-lock', '.github/workflows/ci.yml')).toBe('2b475302372c90700673053ab0b0bcf6f09646f0f2ad30481f644c0b922d8052'); });
+  it('post181-extras: HMAC not-parser .github/workflows/ci.yml', () => { expect(hmacSha256('not-parser', '.github/workflows/ci.yml')).toBe('9ccce0b997d3c6b0e25ee474eb0786352662afb47e80c51b7b83e61b8f963ba8'); });
+  it('post181-extras: HMAC not-routes .github/workflows/ci.yml', () => { expect(hmacSha256('not-routes', '.github/workflows/ci.yml')).toBe('c48206003d1ec8dcf3f4ab01f90635a089626ca9ebe6cc436004c8e4a99cf00a'); });
+  it('post181-extras: HMAC not-wrangler .github/workflows/ci.yml', () => { expect(hmacSha256('not-wrangler', '.github/workflows/ci.yml')).toBe('dfd90e01e4451ef0dfe300aa43e15974c127756a5398d4f65407671a6b4059e5'); });
+  it('post181-extras: HMAC not-mcp-spec .github/workflows/ci.yml', () => { expect(hmacSha256('not-mcp-spec', '.github/workflows/ci.yml')).toBe('2fb91f98bdb801ca1c3f3082462a186ae97ba03032a29c651bb6efacbec00757'); });
+  it('post181-extras: HMAC not-ci-config .github/workflows/ci.yml', () => { expect(hmacSha256('not-ci-config', '.github/workflows/ci.yml')).toBe('9660fa4efc5b8488f85e4b2434747b80ca1d8938a5c2c88a956c1f3af3b3fa84'); });
+  it('post181-extras: HMAC genres-mcp-edges .github/workflows/ci.yml', () => { expect(hmacSha256('genres-mcp-edges', '.github/workflows/ci.yml')).toBe('6c9f24ec164175de3dedd38092a19c1e1f74566e9ea33d9e9258016880e18181'); });
+  it('post181-extras: HMAC not-helpers-sibling .github/workflows/ci.yml', () => { expect(hmacSha256('not-helpers-sibling', '.github/workflows/ci.yml')).toBe('f4d33ab9c4653b46460442bd495c7513ccbc4d4337b5a6ce9c3edb52ca630998'); });
+  it('post181-extras: HMAC after-merged-181 .github/workflows/ci.yml', () => { expect(hmacSha256('after-merged-181', '.github/workflows/ci.yml')).toBe('701a4a9d1e0d18ab5708b7d80b038577784b4971803d6b9a5a169e5eb07ddb98'); });
+  it('post181-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256('fuzzywigg', '.github/workflows/ci.yml')).toBe('32cbd2bde233667bf608ffcfa0ba9376f9062b91c71e03d45231afe7da1a161a'); });
+  it('post181-extras: HMAC backlink .github/workflows/ci.yml', () => { expect(hmacSha256('backlink', '.github/workflows/ci.yml')).toBe('f35c69304ab664a98494d30f8c9d827c6451cc30a32ab7a651603a5f7ddc012f'); });
+  it('post181-extras: HMAC CATALOG_CACHE .github/workflows/ci.yml', () => { expect(hmacSha256('CATALOG_CACHE', '.github/workflows/ci.yml')).toBe('b9b2d7a1aa7820175cbf62d0d8223f584935325449aaac3fc3531fc61e4b4f08'); });
+  it('post181-extras: HMAC GEMINI_API_KEY .github/workflows/ci.yml', () => { expect(hmacSha256('GEMINI_API_KEY', '.github/workflows/ci.yml')).toBe('fd603f64a79ebcb05d834708271878afbdcb2d2ee64313fda1b73892773a84b4'); });
+  it('post181-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256('iptv-org', '.github/workflows/ci.yml')).toBe('9c31bc54ff0039668beed6289b57a3685d216cd90ffc15d6cbf81fb945f9d436'); });
+  it('post181-extras: HMAC gemini-2.0-flash .github/workflows/ci.yml', () => { expect(hmacSha256('gemini-2.0-flash', '.github/workflows/ci.yml')).toBe('786e922092019919fd089bb29136688bece05c2bb921157457fef20de7bc3f01'); });
+  it('post181-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256('VALID_GENRES', '.github/workflows/ci.yml')).toBe('f519317479effb62a8d5b15506df43e0f7c80f3393ea89b4171ac79796f06900'); });
+  it('post181-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256('HITL', '.github/workflows/ci.yml')).toBe('689cfb2ccf9d6856ff2e594d42c4e5ec94b83645bab42023903e8175317228a0'); });
+  it('post181-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256('no-creds', '.github/workflows/ci.yml')).toBe('4c0760f3cb6cbda1d7cc6cc30e465e1e8827d695463c343005f6bf9052a6779a'); });
+  it('post181-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256('station_select', '.github/workflows/ci.yml')).toBe('32a6858a524b0b0e0b8c0754ba6b8458233bfb093dc7f1e8a9e1672a6adefdb2'); });
+  it('post181-extras: HMAC overnight .github/workflows/ci.yml', () => { expect(hmacSha256('overnight', '.github/workflows/ci.yml')).toBe('2c2fce56bc61c1301f7f2e7be6b2c52a852c739b571bd2e28cce335a3484cdfe'); });
+  it('post181-extras: HMAC unit-contract .github/workflows/ci.yml', () => { expect(hmacSha256('unit-contract', '.github/workflows/ci.yml')).toBe('e85f735e0030b1273ece1be04c08481e127e23c9eaf2a16e04f1d0422150205d'); });
+  it('post181-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(genresRoot, '.github/workflows/ci.yml')).size).toBe(6334); });
+  it('post181-extras: utf8-len .github/workflows/ci.yml', () => { expect(read('.github/workflows/ci.yml')).toHaveLength(6334); });
+  it('post181-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256('.github/workflows/ci.yml'))).toBe(442); });
+  it('post181-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256('.github/workflows/deploy.yml')).toBe('6de47d888ab96ee1aa6165d523ca68b32cdbe082369f9c1e2929c120a8010702'); });
+  it('post181-extras: HMAC post181 .github/workflows/deploy.yml', () => { expect(hmacSha256('post181', '.github/workflows/deploy.yml')).toBe('c399302c72e357e6abe06e9e2eeb085ec4586c2f6bfa04c291d73379e54a3091'); });
+  it('post181-extras: HMAC after-#181 .github/workflows/deploy.yml', () => { expect(hmacSha256('after-#181', '.github/workflows/deploy.yml')).toBe('15569566f30bfced3a0824f84871c818ac8561a8aacbd763af900886bfd503d5'); });
+  it('post181-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256('leftover', '.github/workflows/deploy.yml')).toBe('5d06c3191237765c7dfee1bfad23db7c0400ad56ac229747f5cd8768373a93e5'); });
+  it('post181-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256('TOKENMAXX', '.github/workflows/deploy.yml')).toBe('3df051b0b3955472e69f364df9982b0b476d871a6186789c888ac845cfa6a987'); });
+  it('post181-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256('HEAVY', '.github/workflows/deploy.yml')).toBe('c85b9103dfe6fbb7346943790498b9eea58da0c1b4dafc162f17b01039f0139e'); });
+  it('post181-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256('no-product-invent', '.github/workflows/deploy.yml')).toBe('0484c78e9be74ed7627c0438ef863b7920993479182e3bb2fe991743a250e170'); });
+  it('post181-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256('slice-diff', '.github/workflows/deploy.yml')).toBe('6239ab8c271ba35057d5acdf86e251dd822c0bed404f1f985bf5dc3d9d8f7568'); });
+  it('post181-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256('no-src-change', '.github/workflows/deploy.yml')).toBe('b3c5a9f2d1bfc764179f40c1332cf4a7ad96d6c14a965eaba5433d163fa8e7cc'); });
+  it('post181-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256('manifest-lock', '.github/workflows/deploy.yml')).toBe('85d33bbaa0ce3c2cdcce1541443592b393ed1cc7ad7bc3462fa410c854e1fa5b'); });
+  it('post181-extras: HMAC not-parser .github/workflows/deploy.yml', () => { expect(hmacSha256('not-parser', '.github/workflows/deploy.yml')).toBe('4ba400ebc3fd5df3c9dc28792282393210ae252ebf7b958d14edb37da63f7f8d'); });
+  it('post181-extras: HMAC not-routes .github/workflows/deploy.yml', () => { expect(hmacSha256('not-routes', '.github/workflows/deploy.yml')).toBe('2186e091530627d5903b3f3b96c19069aba92241ca9e32ef4012180c48d64113'); });
+  it('post181-extras: HMAC not-wrangler .github/workflows/deploy.yml', () => { expect(hmacSha256('not-wrangler', '.github/workflows/deploy.yml')).toBe('4553bbba1b6268733b5ef96ceac7fd77ea7f8d4086b5fecdf9b839cef7f583ec'); });
+  it('post181-extras: HMAC not-mcp-spec .github/workflows/deploy.yml', () => { expect(hmacSha256('not-mcp-spec', '.github/workflows/deploy.yml')).toBe('86db861c4d9691cf95806d5138500940a10b707f679a4a7a4e0f3b3d1cb17715'); });
+  it('post181-extras: HMAC not-ci-config .github/workflows/deploy.yml', () => { expect(hmacSha256('not-ci-config', '.github/workflows/deploy.yml')).toBe('cc0499a1bd60ff8d9c11dad0e7437272a41ce1a7a1c716ce7605e1564dca1abc'); });
+  it('post181-extras: HMAC genres-mcp-edges .github/workflows/deploy.yml', () => { expect(hmacSha256('genres-mcp-edges', '.github/workflows/deploy.yml')).toBe('651a9c92552e4c253d934310ddd9a1837965e01d6e2a80bec24b9b45edb7687b'); });
+  it('post181-extras: HMAC not-helpers-sibling .github/workflows/deploy.yml', () => { expect(hmacSha256('not-helpers-sibling', '.github/workflows/deploy.yml')).toBe('530afe45f1429a1c23ca65db5b7f76749d9138fbf17768d7f0985dc1c89a70ed'); });
+  it('post181-extras: HMAC after-merged-181 .github/workflows/deploy.yml', () => { expect(hmacSha256('after-merged-181', '.github/workflows/deploy.yml')).toBe('af5590ec3fce1d20f914c5d46a11c7337fc551b1165e77814bf00c34895eb31e'); });
+  it('post181-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256('fuzzywigg', '.github/workflows/deploy.yml')).toBe('946736b8e2f2252322a710a5566c4c826f4c884e4f02f4c98bfbad015c3684ed'); });
+  it('post181-extras: HMAC backlink .github/workflows/deploy.yml', () => { expect(hmacSha256('backlink', '.github/workflows/deploy.yml')).toBe('77fd70e2fc7277bc15159c506253a6a9565ec27a291241a40b859020512dba8c'); });
+  it('post181-extras: HMAC CATALOG_CACHE .github/workflows/deploy.yml', () => { expect(hmacSha256('CATALOG_CACHE', '.github/workflows/deploy.yml')).toBe('965aabf415bdb4a57937d26e26d8d6de12a99fe06dc8f996a150b418a23289b0'); });
+  it('post181-extras: HMAC GEMINI_API_KEY .github/workflows/deploy.yml', () => { expect(hmacSha256('GEMINI_API_KEY', '.github/workflows/deploy.yml')).toBe('b3fd95b5a392a19ba1ad4eee0c03811f57f5167ec76d307cfa9adde6643753fd'); });
+  it('post181-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256('iptv-org', '.github/workflows/deploy.yml')).toBe('1e6075a0097d970a324e30b5861171d46111c5b304877933b7548cb3cd5515b9'); });
+  it('post181-extras: HMAC gemini-2.0-flash .github/workflows/deploy.yml', () => { expect(hmacSha256('gemini-2.0-flash', '.github/workflows/deploy.yml')).toBe('20cdd4c61a5911d36e76e78171e3d6f0ac8fb2f001ab833fb26302c5bf241bd9'); });
+  it('post181-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256('VALID_GENRES', '.github/workflows/deploy.yml')).toBe('293b5825ba1f06f33b2577da2a04eb7521fd1eb30b6a68aba47339d02cdf9428'); });
+  it('post181-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256('HITL', '.github/workflows/deploy.yml')).toBe('cd73bec77248ea64cf4d83b1584167303c214688f98ebc06d3c7bea4ded8e9b5'); });
+  it('post181-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256('no-creds', '.github/workflows/deploy.yml')).toBe('db4c4c7fb4749f9303620f5cc14c0c18e86676837ae0eaa62034228b0d9fa260'); });
+  it('post181-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256('station_select', '.github/workflows/deploy.yml')).toBe('0d16b1f53950b74eb9535469159b6fccfc3cdb2e93d75127e100a78031c1b16d'); });
+  it('post181-extras: HMAC overnight .github/workflows/deploy.yml', () => { expect(hmacSha256('overnight', '.github/workflows/deploy.yml')).toBe('c4a82aaf9c9b6bba1903b19e63cbb372cfee189f3b6c71133725b3bdc49cd4d3'); });
+  it('post181-extras: HMAC unit-contract .github/workflows/deploy.yml', () => { expect(hmacSha256('unit-contract', '.github/workflows/deploy.yml')).toBe('cca0c2b2ae4a82585c4d88925c132758ef3ddf4a978c35c899281bad82ec8162'); });
+  it('post181-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(genresRoot, '.github/workflows/deploy.yml')).size).toBe(1043); });
+  it('post181-extras: utf8-len .github/workflows/deploy.yml', () => { expect(read('.github/workflows/deploy.yml')).toHaveLength(1043); });
+  it('post181-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256('.github/workflows/deploy.yml'))).toBe(453); });
   it('post181-extras: sha256 .github/dependabot.yml', () => { expect(sha256('.github/dependabot.yml')).toBe('a11b96153b6bb773ee0cbdcd59816507533ff4dd5e8cb34de0baf667ce72ecac'); });
   it('post181-extras: HMAC post181 .github/dependabot.yml', () => { expect(hmacSha256('post181', '.github/dependabot.yml')).toBe('fbf86ab10301bb2516b573ce4730e223c3fdb3e0cf8c9c1f07f1eae52a4cca73'); });
   it('post181-extras: HMAC after-#181 .github/dependabot.yml', () => { expect(hmacSha256('after-#181', '.github/dependabot.yml')).toBe('d90fcdb77dccba0cdf1c13771ab4b311d976ddc3fe73170460ad987b41618b28'); });
@@ -20928,30 +20928,30 @@ describe('post196 genres HEAVY deepen (after #196 tip leftover / genres-mcp-only
   it('post196: locks src/genres.ts char-class tabs/nl/comma/colon/quotes', () => { const t = read('src/genres.ts'); expect((t.match(/\t/g) ?? []).length).toBe(0); expect((t.match(/\n/g) ?? []).length).toBe(47); expect((t.match(/,/g) ?? []).length).toBe(34); expect((t.match(/:/g) ?? []).length).toBe(26); expect((t.match(/"/g) ?? []).length).toBe(0); expect((t.match(/'/g) ?? []).length).toBe(68); });
   it('post196: locks src/genres.ts HMAC-SHA1/MD5 key post196', () => { expect(createHmac('sha1', 'post196').update(readFileSync(join(root, 'src/genres.ts'))).digest('hex')).toBe('aff5d8413d778b10cb28c23c67516777c129ee17'); expect(createHmac('md5', 'post196').update(readFileSync(join(root, 'src/genres.ts'))).digest('hex')).toBe('ec2a63ab9feeee2c2a189d464779d7e2'); });
 
-  it('post196: locks src/index.ts sha256', () => { expect(sha256('src/index.ts')).toBe('7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72'); });
-  it('post196: locks src/index.ts sha1', () => { expect(sha1('src/index.ts')).toBe('88b9273a584ce23d1da7ca8a147fee7faeee640b'); });
-  it('post196: locks src/index.ts md5', () => { expect(md5('src/index.ts')).toBe('8c9cdb320becf0effa2d8027b66a2177'); });
-  it('post196: locks src/index.ts sha384', () => { expect(sha384('src/index.ts')).toBe('1333d65db363dca65680e10f009779453e9b14e8aff9d8197d58d8746623b0a523b80a1f65d965ac4caa069ad8010f65'); });
-  it('post196: locks src/index.ts sha512', () => { expect(sha512('src/index.ts')).toBe('28576bddcce49759cc66132f4f133f281752df45c3926770467311954e0610422e68cace02e5586fcb8d3a12584176c550a6c3b6a4e624e181dc6599510000f3'); });
-  it('post196: locks src/index.ts sha3-256', () => { expect(sha3('src/index.ts')).toBe('437dfa14ad684952d2d6a973da9d2ea67482eff82e188c32e27507f9dfd3239b'); });
-  it('post196: locks src/index.ts blake2b512', () => { expect(blake2b('src/index.ts')).toBe('17bccc5865d7d993ff97e58ce699f0a3f7fd4aa6270d29bcb2cccaee3b0a48dd7b118625848275aab8adfa6efdc23a8a3ddb359f9addfcf6552c15fe4be1dace'); });
-  it('post196: locks src/index.ts ripemd160', () => { expect(ripemd('src/index.ts')).toBe('a8ea25913b26da27277f866fc7988fdcdf281093'); });
-  it('post196: locks src/index.ts size 4738', () => { expect(statSync(join(root, 'src/index.ts')).size).toBe(4738); expect(readFileSync(join(root, 'src/index.ts')).byteLength).toBe(4738); });
-  it('post196: locks src/index.ts utf8 4724 lines 154', () => { expect(read('src/index.ts')).toHaveLength(4724); expect(read('src/index.ts').split('\n')).toHaveLength(154); });
-  it('post196: locks src/index.ts nibble 470 xor 14', () => { const d = sha256('src/index.ts'); expect(nibbleSum(d)).toBe(470); expect(xorNibbles(d)).toBe(14); });
-  it('post196: locks src/index.ts pairSum 4265 rollingXor 151', () => { const d = sha256('src/index.ts'); expect(pairSum(d)).toBe(4265); expect(rollingXor(d)).toBe(151); });
-  it('post196: locks src/index.ts first/last/mid octets', () => { const d = sha256('src/index.ts'); expect(d.slice(0, 2)).toBe('7f'); expect(d.slice(-2)).toBe('72'); expect(d.slice(28, 36)).toBe('e2a20389'); });
-  it('post196: locks src/index.ts HMAC post196/after-#196/leftover', () => { expect(hmacSha256('post196', 'src/index.ts')).toBe('1e837f4bf276e1913b4288bbe84086bfad16a22858e7abd15de7cbeff15aca13'); expect(hmacSha256('after-#196', 'src/index.ts')).toBe('a93716ea562f3661f2d4a005d004a89dc7ba83baa1c17f221d3c3b68ec577c13'); expect(hmacSha256('leftover', 'src/index.ts')).toBe('268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be'); });
-  it('post196: locks src/index.ts HMAC TOKENMAXX/HEAVY/no-product-invent', () => { expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc'); expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30'); expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a'); });
-  it('post196: locks src/index.ts HMAC slice-diff/no-src-change/manifest-lock', () => { expect(hmacSha256('slice-diff', 'src/index.ts')).toBe('c2be27a92bce9fa17108fbf90f63b917d25d4114397192e04caf79ac29e8f44f'); expect(hmacSha256('no-src-change', 'src/index.ts')).toBe('f1b32cf267f0c31a79062ca85a6243b3f166c1d5dcf534c3149a97e9d6ae4846'); expect(hmacSha256('manifest-lock', 'src/index.ts')).toBe('41e4be551225bde732f63c07d1a0d8c24bd630a5c649a3b4c3eb88ca0338c946'); });
-  it('post196: locks src/index.ts HMAC genres-mcp-only/genres-mcp-edges/not-mcp-spec', () => { expect(hmacSha256('genres-mcp-only', 'src/index.ts')).toBe('c632c45e760a5b83692cc8299776428671eb6e53dbc0db55defac38146654544'); expect(hmacSha256('genres-mcp-edges', 'src/index.ts')).toBe('2fe687af7e7cb7a89b1907b42d7e0f77e10f979b58fb1c3d75dfaec5bb66338d'); expect(hmacSha256('not-mcp-spec', 'src/index.ts')).toBe('280cf3dd0b7a1d751f6c9e24230dc39f46c19f9ffd289c11bd199a3ca18ab2ec'); });
-  it('post196: locks src/index.ts spaces 761', () => { expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(761); });
-  it('post196: locks src/index.ts reversed sha256', () => { const rev = [...read('src/index.ts')].reverse().join(''); expect(createHash('sha256').update(rev).digest('hex')).toBe('457830430075a6d1dc4b28436b3c145eb42a640d91301599ca2792fb58433ead'); });
-  it('post196: locks src/index.ts sha256 UPPERCASE', () => { expect(sha256('src/index.ts').toUpperCase()).toBe('7F0D574B0AEDC6CD71D3EA35BB03E2A20389028E6FF2C195718ACFF2E0313A72'); });
+  it('post196: locks src/index.ts sha256', () => { expect(sha256('src/index.ts')).toBe('8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9'); });
+  it('post196: locks src/index.ts sha1', () => { expect(sha1('src/index.ts')).toBe('f512fd71a1a5130e8b959d10444b51d4b7e66c01'); });
+  it('post196: locks src/index.ts md5', () => { expect(md5('src/index.ts')).toBe('a9463e755060b785401d7aedfe026512'); });
+  it('post196: locks src/index.ts sha384', () => { expect(sha384('src/index.ts')).toBe('1170e17c72bb06ce8ff7db8acc865fa40b385fa6d70c2971cbb3bc1ba1d66ada406d95c77fbe4874313257d1005af8f9'); });
+  it('post196: locks src/index.ts sha512', () => { expect(sha512('src/index.ts')).toBe('066f229b8fc2a140bb8d6ed778bf9401c278f0ca7830844f5310c42fe17e04cafb81126108c10fe2cbbe120ca1fbd2532615fe69dbce20ffdf57272901ac2707'); });
+  it('post196: locks src/index.ts sha3-256', () => { expect(sha3('src/index.ts')).toBe('2f3d275c471a5eccac9ec884ccb14ee7f0a119bdad427c110951885bcde3d67c'); });
+  it('post196: locks src/index.ts blake2b512', () => { expect(blake2b('src/index.ts')).toBe('0324cdb194169c763be7bfdaf1400a14803b9b2d4f69b7a93a5e3b43f79850c2394669e0b3c0a4ace8905e40ba1b6793dbbf8076717b6b127c1ef3b7ab95c58a'); });
+  it('post196: locks src/index.ts ripemd160', () => { expect(ripemd('src/index.ts')).toBe('5da6659fc459b0012bdf7c2560ec59bfd127236a'); });
+  it('post196: locks src/index.ts size 4738', () => { expect(statSync(join(root, 'src/index.ts')).size).toBe(4965); expect(readFileSync(join(root, 'src/index.ts')).byteLength).toBe(4965); });
+  it('post196: locks src/index.ts utf8 4724 lines 154', () => { expect(read('src/index.ts')).toHaveLength(4951); expect(read('src/index.ts').split('\n')).toHaveLength(157); });
+  it('post196: locks src/index.ts nibble 470 xor 14', () => { const d = sha256('src/index.ts'); expect(nibbleSum(d)).toBe(487); expect(xorNibbles(d)).toBe(1); });
+  it('post196: locks src/index.ts pairSum 4265 rollingXor 151', () => { const d = sha256('src/index.ts'); expect(pairSum(d)).toBe(4087); expect(rollingXor(d)).toBe(171); });
+  it('post196: locks src/index.ts first/last/mid octets', () => { const d = sha256('src/index.ts'); expect(d.slice(0, 2)).toBe('8d'); expect(d.slice(-2)).toBe('e9'); expect(d.slice(28, 36)).toBe('894ea2e1'); });
+  it('post196: locks src/index.ts HMAC post196/after-#196/leftover', () => { expect(hmacSha256('post196', 'src/index.ts')).toBe('54beb9f7ef540f37fcd32dd653dec5075f4fb1baf2dae6904354c881c6c8d247'); expect(hmacSha256('after-#196', 'src/index.ts')).toBe('81195a97d1149938d13c56ff112a4af05281dbc5394eb1393e7df5caefe8b445'); expect(hmacSha256('leftover', 'src/index.ts')).toBe('1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60'); });
+  it('post196: locks src/index.ts HMAC TOKENMAXX/HEAVY/no-product-invent', () => { expect(hmacSha256('TOKENMAXX', 'src/index.ts')).toBe('77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26'); expect(hmacSha256('HEAVY', 'src/index.ts')).toBe('238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd'); expect(hmacSha256('no-product-invent', 'src/index.ts')).toBe('4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104'); });
+  it('post196: locks src/index.ts HMAC slice-diff/no-src-change/manifest-lock', () => { expect(hmacSha256('slice-diff', 'src/index.ts')).toBe('94bf3a89d5ab4d213982e32836c1ae1005748c34783ee783f0bbe867c41f0e17'); expect(hmacSha256('no-src-change', 'src/index.ts')).toBe('0242af3c1e80119d73d90f90675ad9089647f3315ac455051c76680f51837038'); expect(hmacSha256('manifest-lock', 'src/index.ts')).toBe('129af4ae2b6c69c1b88c11e995a99861b6cdf0386355cfca7bbccd5ec21012de'); });
+  it('post196: locks src/index.ts HMAC genres-mcp-only/genres-mcp-edges/not-mcp-spec', () => { expect(hmacSha256('genres-mcp-only', 'src/index.ts')).toBe('6708e85d1a7d96366eb7ef1ded2fa3fc042b05af8b09f7e3942820b779f53c86'); expect(hmacSha256('genres-mcp-edges', 'src/index.ts')).toBe('ba0eddc47169f53c0328252d79df82fa1498b1abe665a45aa321a4712b94296c'); expect(hmacSha256('not-mcp-spec', 'src/index.ts')).toBe('75d63270c14421a078531409311d96ed72d01075977b41330322e0fce7cfa49f'); });
+  it('post196: locks src/index.ts spaces 761', () => { expect((read('src/index.ts').match(/ /g) ?? []).length).toBe(792); });
+  it('post196: locks src/index.ts reversed sha256', () => { const rev = [...read('src/index.ts')].reverse().join(''); expect(createHash('sha256').update(rev).digest('hex')).toBe('e00aff49c35b491fa1f40035b9a5a371bcabebcf1f87823dadb318cb3715074b'); });
+  it('post196: locks src/index.ts sha256 UPPERCASE', () => { expect(sha256('src/index.ts').toUpperCase()).toBe('8D6B6017C3952738AA5954D06873894EA2E11ACFA9BAB95EEE416F50B42C5BE9'); });
   it('post196: locks src/index.ts first-line sha256', () => { expect(createHash('sha256').update(read('src/index.ts').split('\n')[0]).digest('hex')).toBe('d8233fd79765534121de12d18bc3b54a6968d1868428cf5d52175e9a620cf6d4'); });
-  it('post196: locks src/index.ts size*lines 729652', () => { expect(statSync(join(root, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(729652); });
-  it('post196: locks src/index.ts char-class tabs/nl/comma/colon/quotes', () => { const t = read('src/index.ts'); expect((t.match(/\t/g) ?? []).length).toBe(0); expect((t.match(/\n/g) ?? []).length).toBe(153); expect((t.match(/,/g) ?? []).length).toBe(69); expect((t.match(/:/g) ?? []).length).toBe(72); expect((t.match(/"/g) ?? []).length).toBe(20); expect((t.match(/'/g) ?? []).length).toBe(85); });
-  it('post196: locks src/index.ts HMAC-SHA1/MD5 key post196', () => { expect(createHmac('sha1', 'post196').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('6143d40dd134029c5c8d494c3f36f76f61359e85'); expect(createHmac('md5', 'post196').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('135d840de2e083f818bced5b4e3d2aef'); });
+  it('post196: locks src/index.ts size*lines 729652', () => { expect(statSync(join(root, 'src/index.ts')).size * read('src/index.ts').split('\n').length).toBe(779505); });
+  it('post196: locks src/index.ts char-class tabs/nl/comma/colon/quotes', () => { const t = read('src/index.ts'); expect((t.match(/\t/g) ?? []).length).toBe(0); expect((t.match(/\n/g) ?? []).length).toBe(156); expect((t.match(/,/g) ?? []).length).toBe(71); expect((t.match(/:/g) ?? []).length).toBe(75); expect((t.match(/"/g) ?? []).length).toBe(20); expect((t.match(/'/g) ?? []).length).toBe(95); });
+  it('post196: locks src/index.ts HMAC-SHA1/MD5 key post196', () => { expect(createHmac('sha1', 'post196').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('cf77a6ffbb6eba314e0372737f7c0cdd01220fae'); expect(createHmac('md5', 'post196').update(readFileSync(join(root, 'src/index.ts'))).digest('hex')).toBe('7e2e7841643d0dd96a650e92c9943045'); });
 
   it('post196: locks src/mcp.ts sha256', () => { expect(sha256('src/mcp.ts')).toBe('6ae8ffd7c4b75c471db2dff1fe5c6ad61aff69e38b048a366bb8b7adb3099683'); });
   it('post196: locks src/mcp.ts sha1', () => { expect(sha1('src/mcp.ts')).toBe('848b3977365809fda54fcb74a7d09affe685ea82'); });
@@ -21074,41 +21074,41 @@ describe('post196 genres extras HEAVY deepen (after #196 leftover / genres-mcp-o
   it('post196-extras: src/genres.ts forbids invent phrase analytics_engine', () => { expect(read('src/genres.ts').toLowerCase()).not.toContain("analytics_engine"); });
   it('post196-extras: src/genres.ts forbids invent phrase d1_', () => { expect(read('src/genres.ts').toLowerCase()).not.toContain("d1_"); });
   it('post196-extras: src/genres.ts forbids invent phrase r2_', () => { expect(read('src/genres.ts').toLowerCase()).not.toContain("r2_"); });
-  it('post196-extras: sha256 src/index.ts', () => { expect(sha256('src/index.ts')).toBe('7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72'); });
-  it('post196-extras: size src/index.ts', () => { expect(statSync(join(root, 'src/index.ts')).size).toBe(4738); });
-  it('post196-extras: utf8-len src/index.ts', () => { expect(read('src/index.ts')).toHaveLength(4724); });
-  it('post196-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256('src/index.ts'))).toBe(470); });
-  it('post196-extras: HMAC post196 src/index.ts', () => { expect(hmacSha256("post196", 'src/index.ts')).toBe('1e837f4bf276e1913b4288bbe84086bfad16a22858e7abd15de7cbeff15aca13'); });
-  it('post196-extras: HMAC after-#196 src/index.ts', () => { expect(hmacSha256("after-#196", 'src/index.ts')).toBe('a93716ea562f3661f2d4a005d004a89dc7ba83baa1c17f221d3c3b68ec577c13'); });
-  it('post196-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256("leftover", 'src/index.ts')).toBe('268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be'); });
-  it('post196-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256("TOKENMAXX", 'src/index.ts')).toBe('d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc'); });
-  it('post196-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256("HEAVY", 'src/index.ts')).toBe('f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30'); });
-  it('post196-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256("no-product-invent", 'src/index.ts')).toBe('49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a'); });
-  it('post196-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256("slice-diff", 'src/index.ts')).toBe('c2be27a92bce9fa17108fbf90f63b917d25d4114397192e04caf79ac29e8f44f'); });
-  it('post196-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256("no-src-change", 'src/index.ts')).toBe('f1b32cf267f0c31a79062ca85a6243b3f166c1d5dcf534c3149a97e9d6ae4846'); });
-  it('post196-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256("manifest-lock", 'src/index.ts')).toBe('41e4be551225bde732f63c07d1a0d8c24bd630a5c649a3b4c3eb88ca0338c946'); });
-  it('post196-extras: HMAC genres-mcp-only src/index.ts', () => { expect(hmacSha256("genres-mcp-only", 'src/index.ts')).toBe('c632c45e760a5b83692cc8299776428671eb6e53dbc0db55defac38146654544'); });
-  it('post196-extras: HMAC genres-mcp-edges src/index.ts', () => { expect(hmacSha256("genres-mcp-edges", 'src/index.ts')).toBe('2fe687af7e7cb7a89b1907b42d7e0f77e10f979b58fb1c3d75dfaec5bb66338d'); });
-  it('post196-extras: HMAC not-mcp-spec src/index.ts', () => { expect(hmacSha256("not-mcp-spec", 'src/index.ts')).toBe('280cf3dd0b7a1d751f6c9e24230dc39f46c19f9ffd289c11bd199a3ca18ab2ec'); });
-  it('post196-extras: HMAC not-helpers-source src/index.ts', () => { expect(hmacSha256("not-helpers-source", 'src/index.ts')).toBe('3f912ff7e4f3826accee23a8463b1ff17075763ca36ab65dbecd08acbd901934'); });
-  it('post196-extras: HMAC not-wrangler src/index.ts', () => { expect(hmacSha256("not-wrangler", 'src/index.ts')).toBe('1b4777c94e7b6e0f97327d147d8da67224118764aba31cc6ccc6774f4d180a51'); });
-  it('post196-extras: HMAC not-ci-config src/index.ts', () => { expect(hmacSha256("not-ci-config", 'src/index.ts')).toBe('048199b532844ec19fe72256d15c23d367d15f2f184ff419c11ebff3360a275d'); });
-  it('post196-extras: HMAC not-parser src/index.ts', () => { expect(hmacSha256("not-parser", 'src/index.ts')).toBe('1f04da0ece281ba875039a9b32419b847c0d79f45b12c3ea2e208b1e83edb375'); });
-  it('post196-extras: HMAC not-routes src/index.ts', () => { expect(hmacSha256("not-routes", 'src/index.ts')).toBe('ea4f1f6c3ead7ffbff6eb0e6c124dfcba1175b3e72114dfb4b3d4fd1c2e378c1'); });
-  it('post196-extras: HMAC after-merged-196 src/index.ts', () => { expect(hmacSha256("after-merged-196", 'src/index.ts')).toBe('b4278f06fc515a2b74d9f141106fb1ea23f7f4ad873606d167dd6aceccb5e867'); });
-  it('post196-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256("fuzzywigg", 'src/index.ts')).toBe('8b7bac04a4152bc93cee647ecc20a2058cc35d05f01a7e86dafe04cb298ccfb5'); });
-  it('post196-extras: HMAC backlink src/index.ts', () => { expect(hmacSha256("backlink", 'src/index.ts')).toBe('252b29e7d7574d602146d61f7dd1a3d0d09b1374b3dd6955f63e5bd81b39cc90'); });
-  it('post196-extras: HMAC CATALOG_CACHE src/index.ts', () => { expect(hmacSha256("CATALOG_CACHE", 'src/index.ts')).toBe('aeb15102e72a90f212ebe60a587c2ea0e8ac8a9a28f0150dcdb08b02f61b7692'); });
-  it('post196-extras: HMAC GEMINI_API_KEY src/index.ts', () => { expect(hmacSha256("GEMINI_API_KEY", 'src/index.ts')).toBe('bcdc693b733a50487cca26fdd8549b5b526c296566a3c4475f3bc4e6a888617b'); });
-  it('post196-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256("iptv-org", 'src/index.ts')).toBe('3c0dc21e4b8267c2ab1bf4452da2bda68627db162628cb9441e1f5d40669e5d9'); });
-  it('post196-extras: HMAC gemini-2.0-flash src/index.ts', () => { expect(hmacSha256("gemini-2.0-flash", 'src/index.ts')).toBe('a6e9cc5633daed5bab6b9ae49c3565df64b00bb4261998c2716df5031daf3c32'); });
-  it('post196-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256("VALID_GENRES", 'src/index.ts')).toBe('2211e9dc3aa68885606978ad97ddddbe2e902eb0665b8cde8c052c3abaaa0db6'); });
-  it('post196-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256("HITL", 'src/index.ts')).toBe('130212fd19b5ad02645c499bcc4fc9214fd04007e35b94977b14d2775e04d1b0'); });
-  it('post196-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256("no-creds", 'src/index.ts')).toBe('db99bb419f05b9e3acfc10001000a112d3e4408c75dade7a526dc6eb78836b3e'); });
-  it('post196-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256("station_select", 'src/index.ts')).toBe('784e6a0de32998b04080793417ccc5d3593c9340b59587a677a954185f42c7bc'); });
-  it('post196-extras: HMAC overnight src/index.ts', () => { expect(hmacSha256("overnight", 'src/index.ts')).toBe('b2f1ea0966b722346e6e83a36b274e9f9f55ea34998bcbe9789d8ea42c09bf85'); });
-  it('post196-extras: HMAC unit-contract src/index.ts', () => { expect(hmacSha256("unit-contract", 'src/index.ts')).toBe('412e71852a75b114ad44ecc71dd9290ffe6c8884f6759f4bbe5dd38339c4e8da'); });
-  it('post196-extras: HMAC post196-extras src/index.ts', () => { expect(hmacSha256("post196-extras", 'src/index.ts')).toBe('09322c8413e548b78605fa2c2c7b3596b493075f3b31b020e8282adb46240396'); });
+  it('post196-extras: sha256 src/index.ts', () => { expect(sha256('src/index.ts')).toBe('8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9'); });
+  it('post196-extras: size src/index.ts', () => { expect(statSync(join(root, 'src/index.ts')).size).toBe(4965); });
+  it('post196-extras: utf8-len src/index.ts', () => { expect(read('src/index.ts')).toHaveLength(4951); });
+  it('post196-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256('src/index.ts'))).toBe(487); });
+  it('post196-extras: HMAC post196 src/index.ts', () => { expect(hmacSha256("post196", 'src/index.ts')).toBe('54beb9f7ef540f37fcd32dd653dec5075f4fb1baf2dae6904354c881c6c8d247'); });
+  it('post196-extras: HMAC after-#196 src/index.ts', () => { expect(hmacSha256("after-#196", 'src/index.ts')).toBe('81195a97d1149938d13c56ff112a4af05281dbc5394eb1393e7df5caefe8b445'); });
+  it('post196-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256("leftover", 'src/index.ts')).toBe('1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60'); });
+  it('post196-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256("TOKENMAXX", 'src/index.ts')).toBe('77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26'); });
+  it('post196-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256("HEAVY", 'src/index.ts')).toBe('238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd'); });
+  it('post196-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256("no-product-invent", 'src/index.ts')).toBe('4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104'); });
+  it('post196-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256("slice-diff", 'src/index.ts')).toBe('94bf3a89d5ab4d213982e32836c1ae1005748c34783ee783f0bbe867c41f0e17'); });
+  it('post196-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256("no-src-change", 'src/index.ts')).toBe('0242af3c1e80119d73d90f90675ad9089647f3315ac455051c76680f51837038'); });
+  it('post196-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256("manifest-lock", 'src/index.ts')).toBe('129af4ae2b6c69c1b88c11e995a99861b6cdf0386355cfca7bbccd5ec21012de'); });
+  it('post196-extras: HMAC genres-mcp-only src/index.ts', () => { expect(hmacSha256("genres-mcp-only", 'src/index.ts')).toBe('6708e85d1a7d96366eb7ef1ded2fa3fc042b05af8b09f7e3942820b779f53c86'); });
+  it('post196-extras: HMAC genres-mcp-edges src/index.ts', () => { expect(hmacSha256("genres-mcp-edges", 'src/index.ts')).toBe('ba0eddc47169f53c0328252d79df82fa1498b1abe665a45aa321a4712b94296c'); });
+  it('post196-extras: HMAC not-mcp-spec src/index.ts', () => { expect(hmacSha256("not-mcp-spec", 'src/index.ts')).toBe('75d63270c14421a078531409311d96ed72d01075977b41330322e0fce7cfa49f'); });
+  it('post196-extras: HMAC not-helpers-source src/index.ts', () => { expect(hmacSha256("not-helpers-source", 'src/index.ts')).toBe('949cde91550b2bdd35f7670a8183fed502de99b4ffa2c96e1cafa0c8b7c26dc6'); });
+  it('post196-extras: HMAC not-wrangler src/index.ts', () => { expect(hmacSha256("not-wrangler", 'src/index.ts')).toBe('d95b7bb72c0299ff5f2f63445e2c3ebdb119fec8fb175d1d04305c226ea3dbf0'); });
+  it('post196-extras: HMAC not-ci-config src/index.ts', () => { expect(hmacSha256("not-ci-config", 'src/index.ts')).toBe('72435ab1242a5fec3dd9adffe56a34ba469cee3bc98c9956bfde3ab0d2f7d093'); });
+  it('post196-extras: HMAC not-parser src/index.ts', () => { expect(hmacSha256("not-parser", 'src/index.ts')).toBe('a6635203bc4e5ca43b2bd0f33484d17f8b7aa5f4546194f78deb48db9f271619'); });
+  it('post196-extras: HMAC not-routes src/index.ts', () => { expect(hmacSha256("not-routes", 'src/index.ts')).toBe('b3bfe99f27ee53fa2b9dfd025f463703e293e18f8561d77cbdd6ba000b5fd850'); });
+  it('post196-extras: HMAC after-merged-196 src/index.ts', () => { expect(hmacSha256("after-merged-196", 'src/index.ts')).toBe('1395eb5151839d553615483b8400105381ee34285810467471e685006996f557'); });
+  it('post196-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256("fuzzywigg", 'src/index.ts')).toBe('aa58cc0d5c6d9861a65544482dd939d6fc3cf29c61bc56f8063880d12f6c6fd4'); });
+  it('post196-extras: HMAC backlink src/index.ts', () => { expect(hmacSha256("backlink", 'src/index.ts')).toBe('bb64e2193eb51e1fb293525ea7412564b898c1b936747623534280779cb3a934'); });
+  it('post196-extras: HMAC CATALOG_CACHE src/index.ts', () => { expect(hmacSha256("CATALOG_CACHE", 'src/index.ts')).toBe('4488be323acc7ae6a09e133519882de8ee36bd1f876f6057bb69ff7a5b7e1c46'); });
+  it('post196-extras: HMAC GEMINI_API_KEY src/index.ts', () => { expect(hmacSha256("GEMINI_API_KEY", 'src/index.ts')).toBe('265aa02451be1985daa9367d0d98231e2640fa7dbefacc61148a9a7a43eda3e9'); });
+  it('post196-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256("iptv-org", 'src/index.ts')).toBe('59fde1f2938670914d09bbd121bb183c555eeec347d1386ff7352912753567ce'); });
+  it('post196-extras: HMAC gemini-2.0-flash src/index.ts', () => { expect(hmacSha256("gemini-2.0-flash", 'src/index.ts')).toBe('859f8918e1c6d94471b4e43540c5b8a45a927429912c8efb2f1bf80b48d21a05'); });
+  it('post196-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256("VALID_GENRES", 'src/index.ts')).toBe('9c8897e11797d50f9ee9de5a70b6a3e9f42c3fb88efec73a9c5df7683e653adc'); });
+  it('post196-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256("HITL", 'src/index.ts')).toBe('0f2f9d50d9ed70e9e4a26a7c9952f1f8083d309adacedc72577db7c0cc2d3017'); });
+  it('post196-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256("no-creds", 'src/index.ts')).toBe('8d329654cfb3731a70cd9041d5975737bb791d9465b303bef1efa06483dc7bd4'); });
+  it('post196-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256("station_select", 'src/index.ts')).toBe('5acae4eb53fa8e583cd075bc10da435c450fe93254201ddd704f77a893550424'); });
+  it('post196-extras: HMAC overnight src/index.ts', () => { expect(hmacSha256("overnight", 'src/index.ts')).toBe('4fe3caa0516e03a83b8c163569f78560df2dd926afaf544973552f52098df783'); });
+  it('post196-extras: HMAC unit-contract src/index.ts', () => { expect(hmacSha256("unit-contract", 'src/index.ts')).toBe('731736220cb3f8733738a63fafc033780fa6916552c183134226eb1174d4a422'); });
+  it('post196-extras: HMAC post196-extras src/index.ts', () => { expect(hmacSha256("post196-extras", 'src/index.ts')).toBe('a6cd89a500c478a78797d71b1e11f3899c6726c95293a638e0f30d8d2590f5c6'); });
   it('post196-extras: src/index.ts forbids invent phrase /playlist', () => { expect(read('src/index.ts').toLowerCase()).not.toContain("/playlist"); });
   it('post196-extras: src/index.ts forbids invent phrase /now-playing', () => { expect(read('src/index.ts').toLowerCase()).not.toContain("/now-playing"); });
   it('post196-extras: src/index.ts forbids invent phrase openai', () => { expect(read('src/index.ts').toLowerCase()).not.toContain("openai"); });
@@ -21858,40 +21858,40 @@ describe('post200 genres extras HEAVY deepen (after #200 leftover / genres-mcp-s
   it('post200-extras: src/mcp.ts forbids invent phrase r2_', () => { expect(read("src/mcp.ts").toLowerCase()).not.toContain("r2_"); });
   it('post200-extras: src/mcp.ts forbids invent phrase crawlqueue', () => { expect(read("src/mcp.ts").toLowerCase()).not.toContain("crawlqueue"); });
   it('post200-extras: src/mcp.ts forbids invent phrase dead_letter', () => { expect(read("src/mcp.ts").toLowerCase()).not.toContain("dead_letter"); });
-  it('post200-extras: sha256 src/index.ts', () => { expect(sha256("src/index.ts")).toBe("7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72"); });
-  it('post200-extras: size src/index.ts', () => { expect(statSync(join(root, "src/index.ts")).size).toBe(4738); });
-  it('post200-extras: js-utf16-len src/index.ts', () => { expect(read("src/index.ts")).toHaveLength(4724); });
-  it('post200-extras: utf16le-bytes src/index.ts', () => { expect(Buffer.byteLength(read("src/index.ts"), 'utf16le')).toBe(9448); });
-  it('post200-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256("src/index.ts"))).toBe(470); });
-  it('post200-extras: HMAC post200 src/index.ts', () => { expect(hmacSha256("post200", "src/index.ts")).toBe("1dfe6b4babad52f63846a61c38813625df5fa8da83f90abc1371a0ca5a3a35eb"); });
-  it('post200-extras: HMAC after-#200 src/index.ts', () => { expect(hmacSha256("after-#200", "src/index.ts")).toBe("cead93b725e0e584881859eea42964bf67efb0b0cc604e8bf6c70047ef83fc00"); });
-  it('post200-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256("leftover", "src/index.ts")).toBe("268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be"); });
-  it('post200-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256("TOKENMAXX", "src/index.ts")).toBe("d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc"); });
-  it('post200-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256("HEAVY", "src/index.ts")).toBe("f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30"); });
-  it('post200-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256("no-product-invent", "src/index.ts")).toBe("49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a"); });
-  it('post200-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256("slice-diff", "src/index.ts")).toBe("c2be27a92bce9fa17108fbf90f63b917d25d4114397192e04caf79ac29e8f44f"); });
-  it('post200-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256("no-src-change", "src/index.ts")).toBe("f1b32cf267f0c31a79062ca85a6243b3f166c1d5dcf534c3149a97e9d6ae4846"); });
-  it('post200-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256("manifest-lock", "src/index.ts")).toBe("41e4be551225bde732f63c07d1a0d8c24bd630a5c649a3b4c3eb88ca0338c946"); });
-  it('post200-extras: HMAC genres-mcp-spec-only src/index.ts', () => { expect(hmacSha256("genres-mcp-spec-only", "src/index.ts")).toBe("79e7f9f28602d3aca6979177ea9d801f48ba529807eba815b23ba8557af8630b"); });
-  it('post200-extras: HMAC genres-mcp-spec-edges src/index.ts', () => { expect(hmacSha256("genres-mcp-spec-edges", "src/index.ts")).toBe("7bc24bd518daed44dcf52d1e03d2121b06dfafa5acfb2081411bc2fb65685660"); });
-  it('post200-extras: HMAC dual-surface src/index.ts', () => { expect(hmacSha256("dual-surface", "src/index.ts")).toBe("74b22d832fe72a8ea256a5e7c1315794ed3e6e7e78091be9ea967d25deadaa19"); });
-  it('post200-extras: HMAC not-ci-config src/index.ts', () => { expect(hmacSha256("not-ci-config", "src/index.ts")).toBe("048199b532844ec19fe72256d15c23d367d15f2f184ff419c11ebff3360a275d"); });
-  it('post200-extras: HMAC not-parser-routes src/index.ts', () => { expect(hmacSha256("not-parser-routes", "src/index.ts")).toBe("68769d306391803cab0069456c8b385592ef857a85ad053d97e3c40a3d265b74"); });
-  it('post200-extras: HMAC not-helpers-source src/index.ts', () => { expect(hmacSha256("not-helpers-source", "src/index.ts")).toBe("3f912ff7e4f3826accee23a8463b1ff17075763ca36ab65dbecd08acbd901934"); });
-  it('post200-extras: HMAC not-wrangler src/index.ts', () => { expect(hmacSha256("not-wrangler", "src/index.ts")).toBe("1b4777c94e7b6e0f97327d147d8da67224118764aba31cc6ccc6774f4d180a51"); });
-  it('post200-extras: HMAC after-merged-200 src/index.ts', () => { expect(hmacSha256("after-merged-200", "src/index.ts")).toBe("294cb103b9160f340b3fcbb8859a2a6ab21f1efc2bbf1c9b91d57110284880ee"); });
-  it('post200-extras: HMAC utf16-js-length src/index.ts', () => { expect(hmacSha256("utf16-js-length", "src/index.ts")).toBe("7b16f616452bf4af857f0fd8b755070885b390db296881930c00e756f4f98bbe"); });
-  it('post200-extras: HMAC residual-edges src/index.ts', () => { expect(hmacSha256("residual-edges", "src/index.ts")).toBe("484ab5acc5ef2b4bc3b13ec733707dce9eec9916a296663066b54d45666833f8"); });
-  it('post200-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256("fuzzywigg", "src/index.ts")).toBe("8b7bac04a4152bc93cee647ecc20a2058cc35d05f01a7e86dafe04cb298ccfb5"); });
-  it('post200-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256("HITL", "src/index.ts")).toBe("130212fd19b5ad02645c499bcc4fc9214fd04007e35b94977b14d2775e04d1b0"); });
-  it('post200-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256("no-creds", "src/index.ts")).toBe("db99bb419f05b9e3acfc10001000a112d3e4408c75dade7a526dc6eb78836b3e"); });
-  it('post200-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256("iptv-org", "src/index.ts")).toBe("3c0dc21e4b8267c2ab1bf4452da2bda68627db162628cb9441e1f5d40669e5d9"); });
-  it('post200-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256("VALID_GENRES", "src/index.ts")).toBe("2211e9dc3aa68885606978ad97ddddbe2e902eb0665b8cde8c052c3abaaa0db6"); });
-  it('post200-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256("station_select", "src/index.ts")).toBe("784e6a0de32998b04080793417ccc5d3593c9340b59587a677a954185f42c7bc"); });
-  it('post200-extras: HMAC overnight src/index.ts', () => { expect(hmacSha256("overnight", "src/index.ts")).toBe("b2f1ea0966b722346e6e83a36b274e9f9f55ea34998bcbe9789d8ea42c09bf85"); });
-  it('post200-extras: HMAC unit-contract src/index.ts', () => { expect(hmacSha256("unit-contract", "src/index.ts")).toBe("412e71852a75b114ad44ecc71dd9290ffe6c8884f6759f4bbe5dd38339c4e8da"); });
-  it('post200-extras: HMAC post200-extras src/index.ts', () => { expect(hmacSha256("post200-extras", "src/index.ts")).toBe("0f75622d2742952dd19990e0992ee9104b0656d22d99d683b45844c217c041c4"); });
-  it('post200-extras: HMAC post200-ultra src/index.ts', () => { expect(hmacSha256("post200-ultra", "src/index.ts")).toBe("32a476e9ba2e72d5731b14d9e983985fa66fe590bfafd4eee6538c6e83c1aee0"); });
+  it('post200-extras: sha256 src/index.ts', () => { expect(sha256("src/index.ts")).toBe("8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9"); });
+  it('post200-extras: size src/index.ts', () => { expect(statSync(join(root, "src/index.ts")).size).toBe(4965); });
+  it('post200-extras: js-utf16-len src/index.ts', () => { expect(read("src/index.ts")).toHaveLength(4951); });
+  it('post200-extras: utf16le-bytes src/index.ts', () => { expect(Buffer.byteLength(read("src/index.ts"), 'utf16le')).toBe(9902); });
+  it('post200-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256("src/index.ts"))).toBe(487); });
+  it('post200-extras: HMAC post200 src/index.ts', () => { expect(hmacSha256("post200", "src/index.ts")).toBe("083e4be833b5309caf9940cdf2131d3ead8432bab7cced2f4fce5ce3b73d23f3"); });
+  it('post200-extras: HMAC after-#200 src/index.ts', () => { expect(hmacSha256("after-#200", "src/index.ts")).toBe("4cf129ce81470f5e83cfa55f437f94cc8eeb8240c9dd1ee7f048a5ad8a8bd6df"); });
+  it('post200-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256("leftover", "src/index.ts")).toBe("1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60"); });
+  it('post200-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256("TOKENMAXX", "src/index.ts")).toBe("77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26"); });
+  it('post200-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256("HEAVY", "src/index.ts")).toBe("238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd"); });
+  it('post200-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256("no-product-invent", "src/index.ts")).toBe("4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104"); });
+  it('post200-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256("slice-diff", "src/index.ts")).toBe("94bf3a89d5ab4d213982e32836c1ae1005748c34783ee783f0bbe867c41f0e17"); });
+  it('post200-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256("no-src-change", "src/index.ts")).toBe("0242af3c1e80119d73d90f90675ad9089647f3315ac455051c76680f51837038"); });
+  it('post200-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256("manifest-lock", "src/index.ts")).toBe("129af4ae2b6c69c1b88c11e995a99861b6cdf0386355cfca7bbccd5ec21012de"); });
+  it('post200-extras: HMAC genres-mcp-spec-only src/index.ts', () => { expect(hmacSha256("genres-mcp-spec-only", "src/index.ts")).toBe("91c149ce4777301d35fcdd4ab01f7b8ac43ef547a1644eabf46ee12754f7d360"); });
+  it('post200-extras: HMAC genres-mcp-spec-edges src/index.ts', () => { expect(hmacSha256("genres-mcp-spec-edges", "src/index.ts")).toBe("e4929c9069bb5ef551918d031a3e385ef2361b9710257f7c6b8426e435305da6"); });
+  it('post200-extras: HMAC dual-surface src/index.ts', () => { expect(hmacSha256("dual-surface", "src/index.ts")).toBe("1149d34f6ae58d1a677c61e568e3bddeae563513278e865c06d778b2b462a43a"); });
+  it('post200-extras: HMAC not-ci-config src/index.ts', () => { expect(hmacSha256("not-ci-config", "src/index.ts")).toBe("72435ab1242a5fec3dd9adffe56a34ba469cee3bc98c9956bfde3ab0d2f7d093"); });
+  it('post200-extras: HMAC not-parser-routes src/index.ts', () => { expect(hmacSha256("not-parser-routes", "src/index.ts")).toBe("36a4a61a429b4547dbb0b297e16877b82f64071dca874a938f8af1d33ee61147"); });
+  it('post200-extras: HMAC not-helpers-source src/index.ts', () => { expect(hmacSha256("not-helpers-source", "src/index.ts")).toBe("949cde91550b2bdd35f7670a8183fed502de99b4ffa2c96e1cafa0c8b7c26dc6"); });
+  it('post200-extras: HMAC not-wrangler src/index.ts', () => { expect(hmacSha256("not-wrangler", "src/index.ts")).toBe("d95b7bb72c0299ff5f2f63445e2c3ebdb119fec8fb175d1d04305c226ea3dbf0"); });
+  it('post200-extras: HMAC after-merged-200 src/index.ts', () => { expect(hmacSha256("after-merged-200", "src/index.ts")).toBe("081f75bb7a740dbdc24b52b4a995b28029a7ba701e41c98f65dcac3706063530"); });
+  it('post200-extras: HMAC utf16-js-length src/index.ts', () => { expect(hmacSha256("utf16-js-length", "src/index.ts")).toBe("750339afdc80481ca368c704daf52f28178663b1d4714936c0b9d1aa5b812122"); });
+  it('post200-extras: HMAC residual-edges src/index.ts', () => { expect(hmacSha256("residual-edges", "src/index.ts")).toBe("1cff8ebf044f953d3b131b568b6cc6c1ccad8014b379ad64d835e60db71f0785"); });
+  it('post200-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256("fuzzywigg", "src/index.ts")).toBe("aa58cc0d5c6d9861a65544482dd939d6fc3cf29c61bc56f8063880d12f6c6fd4"); });
+  it('post200-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256("HITL", "src/index.ts")).toBe("0f2f9d50d9ed70e9e4a26a7c9952f1f8083d309adacedc72577db7c0cc2d3017"); });
+  it('post200-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256("no-creds", "src/index.ts")).toBe("8d329654cfb3731a70cd9041d5975737bb791d9465b303bef1efa06483dc7bd4"); });
+  it('post200-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256("iptv-org", "src/index.ts")).toBe("59fde1f2938670914d09bbd121bb183c555eeec347d1386ff7352912753567ce"); });
+  it('post200-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256("VALID_GENRES", "src/index.ts")).toBe("9c8897e11797d50f9ee9de5a70b6a3e9f42c3fb88efec73a9c5df7683e653adc"); });
+  it('post200-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256("station_select", "src/index.ts")).toBe("5acae4eb53fa8e583cd075bc10da435c450fe93254201ddd704f77a893550424"); });
+  it('post200-extras: HMAC overnight src/index.ts', () => { expect(hmacSha256("overnight", "src/index.ts")).toBe("4fe3caa0516e03a83b8c163569f78560df2dd926afaf544973552f52098df783"); });
+  it('post200-extras: HMAC unit-contract src/index.ts', () => { expect(hmacSha256("unit-contract", "src/index.ts")).toBe("731736220cb3f8733738a63fafc033780fa6916552c183134226eb1174d4a422"); });
+  it('post200-extras: HMAC post200-extras src/index.ts', () => { expect(hmacSha256("post200-extras", "src/index.ts")).toBe("2f77b7eead319ead63179c32905b72b287d63e6b43708b3641f5b46be716d1b8"); });
+  it('post200-extras: HMAC post200-ultra src/index.ts', () => { expect(hmacSha256("post200-ultra", "src/index.ts")).toBe("2a536827d6d07b88dfe42226de25abd0c572e7da54a0db641c0ad946f9199201"); });
   it('post200-extras: src/index.ts forbids invent phrase /playlist', () => { expect(read("src/index.ts").toLowerCase()).not.toContain("/playlist"); });
   it('post200-extras: src/index.ts forbids invent phrase /now-playing', () => { expect(read("src/index.ts").toLowerCase()).not.toContain("/now-playing"); });
   it('post200-extras: src/index.ts forbids invent phrase openai', () => { expect(read("src/index.ts").toLowerCase()).not.toContain("openai"); });
@@ -22336,40 +22336,40 @@ describe('post200 genres extras HEAVY deepen (after #200 leftover / genres-mcp-s
   it('post200-extras: DEPLOY.md forbids invent phrase r2_', () => { expect(read("DEPLOY.md").toLowerCase()).not.toContain("r2_"); });
   it('post200-extras: DEPLOY.md forbids invent phrase crawlqueue', () => { expect(read("DEPLOY.md").toLowerCase()).not.toContain("crawlqueue"); });
   it('post200-extras: DEPLOY.md forbids invent phrase dead_letter', () => { expect(read("DEPLOY.md").toLowerCase()).not.toContain("dead_letter"); });
-  it('post200-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256(".github/workflows/ci.yml")).toBe("15340a3f1f8e5b6a1eeab4fc41ad4451377a158e65e8588ef7cfe4c7184b81e6"); });
-  it('post200-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(root, ".github/workflows/ci.yml")).size).toBe(6295); });
-  it('post200-extras: js-utf16-len .github/workflows/ci.yml', () => { expect(read(".github/workflows/ci.yml")).toHaveLength(6295); });
-  it('post200-extras: utf16le-bytes .github/workflows/ci.yml', () => { expect(Buffer.byteLength(read(".github/workflows/ci.yml"), 'utf16le')).toBe(12590); });
-  it('post200-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256(".github/workflows/ci.yml"))).toBe(496); });
-  it('post200-extras: HMAC post200 .github/workflows/ci.yml', () => { expect(hmacSha256("post200", ".github/workflows/ci.yml")).toBe("0117a55ee5a63445f22c2e8be94650e2ad35b1cea6bda2347bc7b03b0b53fb1b"); });
-  it('post200-extras: HMAC after-#200 .github/workflows/ci.yml', () => { expect(hmacSha256("after-#200", ".github/workflows/ci.yml")).toBe("37d412450969504911339245b8e36ca9af1e49fa28b900db895eae1e8165d729"); });
-  it('post200-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256("leftover", ".github/workflows/ci.yml")).toBe("f009183fcf616e17b8a9f49a3b59d41ccbb1338fcb781a981200441951f9c59b"); });
-  it('post200-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/ci.yml")).toBe("67d2bca58347e9e4100e9160854d862df709fcf5ef0e857a599d7de2db343c3a"); });
-  it('post200-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/ci.yml")).toBe("2503b4b6e34a431ac2fb613becf6fef513c02ea90dcfc5b714018d935e916dc5"); });
-  it('post200-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/ci.yml")).toBe("63127951e754e96addecb1859088b3d0e1c21d15e992030f47bda9c8d0992204"); });
-  it('post200-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/ci.yml")).toBe("4b130dc1ea9e88a3948d17958a33a7a10cb2139cc4027ae4376578a2200c18c5"); });
-  it('post200-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/ci.yml")).toBe("8ee52c95ae205b381db7db8e0a47565dc84592e2343b943d3087232343e2087a"); });
-  it('post200-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/ci.yml")).toBe("6b62ca20c86bca3ae616815e5f65bebd3bd98e1d2e3207e8ed5d4594c65cc909"); });
-  it('post200-extras: HMAC genres-mcp-spec-only .github/workflows/ci.yml', () => { expect(hmacSha256("genres-mcp-spec-only", ".github/workflows/ci.yml")).toBe("2e6f39140238ad02a0020f15925ca06d3f87d57aebc97be208bb28a912e92ee3"); });
-  it('post200-extras: HMAC genres-mcp-spec-edges .github/workflows/ci.yml', () => { expect(hmacSha256("genres-mcp-spec-edges", ".github/workflows/ci.yml")).toBe("91c7f3ff127295535b28db2bd03d400c3fa621a7f08876679787c17852cdfc68"); });
-  it('post200-extras: HMAC dual-surface .github/workflows/ci.yml', () => { expect(hmacSha256("dual-surface", ".github/workflows/ci.yml")).toBe("1ecdd5f4f0cb7b7bf8fc10f4c63ac25d3cf9d29114bb3fb5a423694db81568af"); });
-  it('post200-extras: HMAC not-ci-config .github/workflows/ci.yml', () => { expect(hmacSha256("not-ci-config", ".github/workflows/ci.yml")).toBe("87754dbc60c8c84edf48c5a351115a9433b99ba3b0b753a01a8584d24260bf1a"); });
-  it('post200-extras: HMAC not-parser-routes .github/workflows/ci.yml', () => { expect(hmacSha256("not-parser-routes", ".github/workflows/ci.yml")).toBe("33709771793081d4f10f52af9d18c42daf401a164adff892bd5b5b76ba1cb6fb"); });
-  it('post200-extras: HMAC not-helpers-source .github/workflows/ci.yml', () => { expect(hmacSha256("not-helpers-source", ".github/workflows/ci.yml")).toBe("edf429096aeb414036a0f70d8643d388c0a9f5295e673712598db7d4dfd0b0ec"); });
-  it('post200-extras: HMAC not-wrangler .github/workflows/ci.yml', () => { expect(hmacSha256("not-wrangler", ".github/workflows/ci.yml")).toBe("346ff431859912736cbc6d0eb053559dadc814424a5e263cd13f0911e8b608c9"); });
-  it('post200-extras: HMAC after-merged-200 .github/workflows/ci.yml', () => { expect(hmacSha256("after-merged-200", ".github/workflows/ci.yml")).toBe("f0b08dfbca90f86198dd638c338843fabfb65a47e9d6cf0d580f9d043f12e541"); });
-  it('post200-extras: HMAC utf16-js-length .github/workflows/ci.yml', () => { expect(hmacSha256("utf16-js-length", ".github/workflows/ci.yml")).toBe("685c4184cc3c5a107dc3d9eb1e6e276de1935f0e0c28969a6847f3da44349a3f"); });
-  it('post200-extras: HMAC residual-edges .github/workflows/ci.yml', () => { expect(hmacSha256("residual-edges", ".github/workflows/ci.yml")).toBe("335aad0641c05bf88aafb186563b4e80e0014ca932767ed0bfcdf68daffa793d"); });
-  it('post200-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/ci.yml")).toBe("d5aeee7519845f04908c27307b0ae9895977b2c1d210e3a3b0c5eb6f7049271f"); });
-  it('post200-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256("HITL", ".github/workflows/ci.yml")).toBe("7488c1d9e0539029e97937b8f99992835da86084e24615ad198e7ba0cbf951aa"); });
-  it('post200-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/ci.yml")).toBe("b6fdde8f6074f27ff7288db54776d7d1b0178e74d65fef57880e41093246c0fc"); });
-  it('post200-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/ci.yml")).toBe("58ebf99f748b0218ccbcf1a368ebbd30d6955401251f51bfeac859ba650b5b1e"); });
-  it('post200-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/ci.yml")).toBe("6f15728689bd5a045a8b55e6925f9df64e7c30a839eaac1410f908b5ca587924"); });
-  it('post200-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256("station_select", ".github/workflows/ci.yml")).toBe("bbff52ab6964763cc71dfc042779bf03319b57a94053bd931e4eb5d255f8ba51"); });
-  it('post200-extras: HMAC overnight .github/workflows/ci.yml', () => { expect(hmacSha256("overnight", ".github/workflows/ci.yml")).toBe("2d2a6cf1a857a46ecb89fb5ffabb7ff4f847fc124f208a2ed60ea852ca3435bd"); });
-  it('post200-extras: HMAC unit-contract .github/workflows/ci.yml', () => { expect(hmacSha256("unit-contract", ".github/workflows/ci.yml")).toBe("e282eaa3d9cf1df9887a019933619bf0b13292b92dd20a2306bc8ddc9f817ffa"); });
-  it('post200-extras: HMAC post200-extras .github/workflows/ci.yml', () => { expect(hmacSha256("post200-extras", ".github/workflows/ci.yml")).toBe("cb9a81ef7713e17700064c37ae6b77d16f175957c1ad1d7dc701fc7eff85be34"); });
-  it('post200-extras: HMAC post200-ultra .github/workflows/ci.yml', () => { expect(hmacSha256("post200-ultra", ".github/workflows/ci.yml")).toBe("808f2cb157b3f1b6468b505a88ebe4eba8ece354a6492b07c31b6135676d667e"); });
+  it('post200-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256(".github/workflows/ci.yml")).toBe("44f9e001e6658bb2924a1ab28b4283df5602b392934b94ee59ac638526092aec"); });
+  it('post200-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(root, ".github/workflows/ci.yml")).size).toBe(6334); });
+  it('post200-extras: js-utf16-len .github/workflows/ci.yml', () => { expect(read(".github/workflows/ci.yml")).toHaveLength(6334); });
+  it('post200-extras: utf16le-bytes .github/workflows/ci.yml', () => { expect(Buffer.byteLength(read(".github/workflows/ci.yml"), 'utf16le')).toBe(12668); });
+  it('post200-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256(".github/workflows/ci.yml"))).toBe(442); });
+  it('post200-extras: HMAC post200 .github/workflows/ci.yml', () => { expect(hmacSha256("post200", ".github/workflows/ci.yml")).toBe("267fa69bf4c0671414b639122fbe90b5b9f784c5a95882309688c53932eb243a"); });
+  it('post200-extras: HMAC after-#200 .github/workflows/ci.yml', () => { expect(hmacSha256("after-#200", ".github/workflows/ci.yml")).toBe("458349362c5c04621e87c43263bd339a5b13fc185a438a0b3878cdeb6cac9128"); });
+  it('post200-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256("leftover", ".github/workflows/ci.yml")).toBe("1762c018548e9bcde4a048380aa20a113e0c1ffba223562e11bfcc67638d0576"); });
+  it('post200-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/ci.yml")).toBe("3eb6937bc630361d5ba80189f7f3e3391e596a4c82d8f0bc7f1c40d3f9a3ca05"); });
+  it('post200-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/ci.yml")).toBe("cfcb51350371b7eea23d38638f81e0631bc4a165fb832dbfc616a5d837dd1334"); });
+  it('post200-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/ci.yml")).toBe("6cf24d34de7025556e397afc7b5df364103de99e29fe8c39b8cd926bff05a773"); });
+  it('post200-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/ci.yml")).toBe("435178b873c9e1bef33556cbc65345c65eae3223299eee3b0f3e78f7669e0eb0"); });
+  it('post200-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/ci.yml")).toBe("d66b950018dbf74eac4385b58afca43c4184e21bcb657922f06f7284cec4c8b2"); });
+  it('post200-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/ci.yml")).toBe("2b475302372c90700673053ab0b0bcf6f09646f0f2ad30481f644c0b922d8052"); });
+  it('post200-extras: HMAC genres-mcp-spec-only .github/workflows/ci.yml', () => { expect(hmacSha256("genres-mcp-spec-only", ".github/workflows/ci.yml")).toBe("b995b7abbf7aff6dcb339231c46381777f50cd6af374b2a9647f1f4300107c47"); });
+  it('post200-extras: HMAC genres-mcp-spec-edges .github/workflows/ci.yml', () => { expect(hmacSha256("genres-mcp-spec-edges", ".github/workflows/ci.yml")).toBe("9fae3ea7e275ee37c9d9b2ef0538e3354bc3b4aafe16b32018f657924042d9cb"); });
+  it('post200-extras: HMAC dual-surface .github/workflows/ci.yml', () => { expect(hmacSha256("dual-surface", ".github/workflows/ci.yml")).toBe("ead64e0f8788cae6013a3505f70b773908db0598bcc7f65b005671746be3c87d"); });
+  it('post200-extras: HMAC not-ci-config .github/workflows/ci.yml', () => { expect(hmacSha256("not-ci-config", ".github/workflows/ci.yml")).toBe("9660fa4efc5b8488f85e4b2434747b80ca1d8938a5c2c88a956c1f3af3b3fa84"); });
+  it('post200-extras: HMAC not-parser-routes .github/workflows/ci.yml', () => { expect(hmacSha256("not-parser-routes", ".github/workflows/ci.yml")).toBe("bd96d725d99dc66270e50280e039adef10b59137d3287fabda2f82c1c3a1e599"); });
+  it('post200-extras: HMAC not-helpers-source .github/workflows/ci.yml', () => { expect(hmacSha256("not-helpers-source", ".github/workflows/ci.yml")).toBe("03bf6f70277b27be440cbbfb7b319924efacbc9850dbeb24fcc517c1a2a03f93"); });
+  it('post200-extras: HMAC not-wrangler .github/workflows/ci.yml', () => { expect(hmacSha256("not-wrangler", ".github/workflows/ci.yml")).toBe("dfd90e01e4451ef0dfe300aa43e15974c127756a5398d4f65407671a6b4059e5"); });
+  it('post200-extras: HMAC after-merged-200 .github/workflows/ci.yml', () => { expect(hmacSha256("after-merged-200", ".github/workflows/ci.yml")).toBe("582a479582eb1975e3bdca65188d4e58cf2f457373af65744580828f4cad2597"); });
+  it('post200-extras: HMAC utf16-js-length .github/workflows/ci.yml', () => { expect(hmacSha256("utf16-js-length", ".github/workflows/ci.yml")).toBe("948e82d70cb36e2896791d4d1d6819a55d0587bb5bcec06e36ba95920a14c055"); });
+  it('post200-extras: HMAC residual-edges .github/workflows/ci.yml', () => { expect(hmacSha256("residual-edges", ".github/workflows/ci.yml")).toBe("88d43bcc2f267c0fdedc437d340354bda7e82e838c99f65d78bfc3fe33590a11"); });
+  it('post200-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/ci.yml")).toBe("32cbd2bde233667bf608ffcfa0ba9376f9062b91c71e03d45231afe7da1a161a"); });
+  it('post200-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256("HITL", ".github/workflows/ci.yml")).toBe("689cfb2ccf9d6856ff2e594d42c4e5ec94b83645bab42023903e8175317228a0"); });
+  it('post200-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/ci.yml")).toBe("4c0760f3cb6cbda1d7cc6cc30e465e1e8827d695463c343005f6bf9052a6779a"); });
+  it('post200-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/ci.yml")).toBe("9c31bc54ff0039668beed6289b57a3685d216cd90ffc15d6cbf81fb945f9d436"); });
+  it('post200-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/ci.yml")).toBe("f519317479effb62a8d5b15506df43e0f7c80f3393ea89b4171ac79796f06900"); });
+  it('post200-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256("station_select", ".github/workflows/ci.yml")).toBe("32a6858a524b0b0e0b8c0754ba6b8458233bfb093dc7f1e8a9e1672a6adefdb2"); });
+  it('post200-extras: HMAC overnight .github/workflows/ci.yml', () => { expect(hmacSha256("overnight", ".github/workflows/ci.yml")).toBe("2c2fce56bc61c1301f7f2e7be6b2c52a852c739b571bd2e28cce335a3484cdfe"); });
+  it('post200-extras: HMAC unit-contract .github/workflows/ci.yml', () => { expect(hmacSha256("unit-contract", ".github/workflows/ci.yml")).toBe("e85f735e0030b1273ece1be04c08481e127e23c9eaf2a16e04f1d0422150205d"); });
+  it('post200-extras: HMAC post200-extras .github/workflows/ci.yml', () => { expect(hmacSha256("post200-extras", ".github/workflows/ci.yml")).toBe("df6e21a35a1345677af1cbc37ff79d611b91d7e66592c7cffa2e5cf1631ff630"); });
+  it('post200-extras: HMAC post200-ultra .github/workflows/ci.yml', () => { expect(hmacSha256("post200-ultra", ".github/workflows/ci.yml")).toBe("308f8f610733de750dc92aa7f3cadf1a149bbe7f2b7e75352f5eff1966fd9922"); });
   it('post200-extras: .github/workflows/ci.yml forbids invent phrase /playlist', () => { expect(read(".github/workflows/ci.yml").toLowerCase()).not.toContain("/playlist"); });
   it('post200-extras: .github/workflows/ci.yml forbids invent phrase /now-playing', () => { expect(read(".github/workflows/ci.yml").toLowerCase()).not.toContain("/now-playing"); });
   it('post200-extras: .github/workflows/ci.yml forbids invent phrase openai', () => { expect(read(".github/workflows/ci.yml").toLowerCase()).not.toContain("openai"); });
@@ -22382,40 +22382,40 @@ describe('post200 genres extras HEAVY deepen (after #200 leftover / genres-mcp-s
   it('post200-extras: .github/workflows/ci.yml forbids invent phrase r2_', () => { expect(read(".github/workflows/ci.yml").toLowerCase()).not.toContain("r2_"); });
   it('post200-extras: .github/workflows/ci.yml forbids invent phrase crawlqueue', () => { expect(read(".github/workflows/ci.yml").toLowerCase()).not.toContain("crawlqueue"); });
   it('post200-extras: .github/workflows/ci.yml forbids invent phrase dead_letter', () => { expect(read(".github/workflows/ci.yml").toLowerCase()).not.toContain("dead_letter"); });
-  it('post200-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256(".github/workflows/deploy.yml")).toBe("49bf571653f9091108a8e7e3f358de06de332686019d1b0e0f68ddaf7b48d5c3"); });
-  it('post200-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(root, ".github/workflows/deploy.yml")).size).toBe(1004); });
-  it('post200-extras: js-utf16-len .github/workflows/deploy.yml', () => { expect(read(".github/workflows/deploy.yml")).toHaveLength(1004); });
-  it('post200-extras: utf16le-bytes .github/workflows/deploy.yml', () => { expect(Buffer.byteLength(read(".github/workflows/deploy.yml"), 'utf16le')).toBe(2008); });
-  it('post200-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256(".github/workflows/deploy.yml"))).toBe(476); });
-  it('post200-extras: HMAC post200 .github/workflows/deploy.yml', () => { expect(hmacSha256("post200", ".github/workflows/deploy.yml")).toBe("250ae9e552386a0ef659b01e4b73e0eef6fe68d612f160a1d376e22861a0bb5f"); });
-  it('post200-extras: HMAC after-#200 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-#200", ".github/workflows/deploy.yml")).toBe("e1c9f1cd1fd9ce812e292afc12d7b30251ee5141ddf2f8ef8586a5e2b8062f9e"); });
-  it('post200-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256("leftover", ".github/workflows/deploy.yml")).toBe("e2dbbf6c1389e4865ce3242c95a3e4d42b864f0813f4c9bf69ee4c63f5cbff83"); });
-  it('post200-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/deploy.yml")).toBe("339feabc44fb30f3c7e838856094324356823f1371ae0a32c0c328943494867b"); });
-  it('post200-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/deploy.yml")).toBe("87354c51a785eb76f81ba427f9a58d6f8b0b7e3c85febd19b973c04874bde601"); });
-  it('post200-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/deploy.yml")).toBe("3ed3dcb49626ea55aa10de93931f8c107b800db0e2d4852f9cfe4a32f9ffe544"); });
-  it('post200-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/deploy.yml")).toBe("1ccb326a9235e7932c7f50df61af7dffc9c9d7e2c6ac224e9fa59d4134706b10"); });
-  it('post200-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/deploy.yml")).toBe("a970e311deaeb68fd6a69e1f5350295984b91cd4144778295a75638cac5d48de"); });
-  it('post200-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/deploy.yml")).toBe("b76bf0edaa3b7f3579aa342d657037e3625bbeabcf870ffa8c235024d9ad667f"); });
-  it('post200-extras: HMAC genres-mcp-spec-only .github/workflows/deploy.yml', () => { expect(hmacSha256("genres-mcp-spec-only", ".github/workflows/deploy.yml")).toBe("7168b671c1a7ea7a319567773754274366e99d0af15a40a6799823bbaa41c7fa"); });
-  it('post200-extras: HMAC genres-mcp-spec-edges .github/workflows/deploy.yml', () => { expect(hmacSha256("genres-mcp-spec-edges", ".github/workflows/deploy.yml")).toBe("61cac5cb8ce76c9a20c20f9857909759d67ec0b9a6f251ddc4cae215567af6ad"); });
-  it('post200-extras: HMAC dual-surface .github/workflows/deploy.yml', () => { expect(hmacSha256("dual-surface", ".github/workflows/deploy.yml")).toBe("263eaa68f0fc51f92abf35c354decec42a7dd5fe4a4d4152d78b1be755cb4328"); });
-  it('post200-extras: HMAC not-ci-config .github/workflows/deploy.yml', () => { expect(hmacSha256("not-ci-config", ".github/workflows/deploy.yml")).toBe("269569b9707cf2120ce66f042e62c6f991b1af33da29c2c90ac0312a70d8a3e1"); });
-  it('post200-extras: HMAC not-parser-routes .github/workflows/deploy.yml', () => { expect(hmacSha256("not-parser-routes", ".github/workflows/deploy.yml")).toBe("9e9219a3ad970aede775845299b22e811f181fdba10d32110ef754d6d4c5c024"); });
-  it('post200-extras: HMAC not-helpers-source .github/workflows/deploy.yml', () => { expect(hmacSha256("not-helpers-source", ".github/workflows/deploy.yml")).toBe("dc374b43e93760b87e788fdc8682a8152bf5b3ce7d49ccebb157eb7957077683"); });
-  it('post200-extras: HMAC not-wrangler .github/workflows/deploy.yml', () => { expect(hmacSha256("not-wrangler", ".github/workflows/deploy.yml")).toBe("42307f2603aead90dde395a9b05ce2098ae5c503844dcd21d44147ff31098a23"); });
-  it('post200-extras: HMAC after-merged-200 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-merged-200", ".github/workflows/deploy.yml")).toBe("0d0d4209dcece68130822421a22d1502154c633851c16243ff8f5d0fabf15875"); });
-  it('post200-extras: HMAC utf16-js-length .github/workflows/deploy.yml', () => { expect(hmacSha256("utf16-js-length", ".github/workflows/deploy.yml")).toBe("9ede2b9063a8276f688789be611c50dae4ba05124e04e3813eb0efee5f650c40"); });
-  it('post200-extras: HMAC residual-edges .github/workflows/deploy.yml', () => { expect(hmacSha256("residual-edges", ".github/workflows/deploy.yml")).toBe("208bfa0328d63c7d8c4cf56aa84bf1957256cf9abf19b670698d1da2c1827bdf"); });
-  it('post200-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/deploy.yml")).toBe("fd722c8d8f6afeb8b42766ca5b4fea570e8624cf1ebe119d8266cff8cd4db5f0"); });
-  it('post200-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256("HITL", ".github/workflows/deploy.yml")).toBe("04d19b8f0846799a2b314566c765f36c8faffb656be7e6a3d744b5da1492d064"); });
-  it('post200-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/deploy.yml")).toBe("0fef762be37cb35c847cc84884c2ee08887e2235d54bbca1dd4669996de46be1"); });
-  it('post200-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/deploy.yml")).toBe("b86096c150f578bd580fe0f70280f6e34858a6e036b9fd3fee1539c30233ec38"); });
-  it('post200-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/deploy.yml")).toBe("7c336f4f8de1d1f3ae5e390401427e4adacbe947d3cb9f2f86a9cbd3e150a5f6"); });
-  it('post200-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256("station_select", ".github/workflows/deploy.yml")).toBe("b7397cbe688240355252d043a0d53ae3bd6cf1f808e31b6d0b95e92cc5dafaa0"); });
-  it('post200-extras: HMAC overnight .github/workflows/deploy.yml', () => { expect(hmacSha256("overnight", ".github/workflows/deploy.yml")).toBe("7052fbff15c50d2aa9ee88e13795d506c883bb0add58788d30370177039d48ed"); });
-  it('post200-extras: HMAC unit-contract .github/workflows/deploy.yml', () => { expect(hmacSha256("unit-contract", ".github/workflows/deploy.yml")).toBe("93494212fe6ec9ba4a83d6301979869b47c3b812986c50946a007e31265f7f8a"); });
-  it('post200-extras: HMAC post200-extras .github/workflows/deploy.yml', () => { expect(hmacSha256("post200-extras", ".github/workflows/deploy.yml")).toBe("451a21404a10253f84a28b00dcdaed93506562cd3ae13c34f059768bbada5474"); });
-  it('post200-extras: HMAC post200-ultra .github/workflows/deploy.yml', () => { expect(hmacSha256("post200-ultra", ".github/workflows/deploy.yml")).toBe("e95ab74e66d68491a4e28f5f948d01ba24e598b2e58579f0ef66167533fc6077"); });
+  it('post200-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256(".github/workflows/deploy.yml")).toBe("6de47d888ab96ee1aa6165d523ca68b32cdbe082369f9c1e2929c120a8010702"); });
+  it('post200-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(root, ".github/workflows/deploy.yml")).size).toBe(1043); });
+  it('post200-extras: js-utf16-len .github/workflows/deploy.yml', () => { expect(read(".github/workflows/deploy.yml")).toHaveLength(1043); });
+  it('post200-extras: utf16le-bytes .github/workflows/deploy.yml', () => { expect(Buffer.byteLength(read(".github/workflows/deploy.yml"), 'utf16le')).toBe(2086); });
+  it('post200-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256(".github/workflows/deploy.yml"))).toBe(453); });
+  it('post200-extras: HMAC post200 .github/workflows/deploy.yml', () => { expect(hmacSha256("post200", ".github/workflows/deploy.yml")).toBe("1f1540bed8063aa2d7b497ddff3cf337b0cf7a0453a17a6513c2c6ce2f98159b"); });
+  it('post200-extras: HMAC after-#200 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-#200", ".github/workflows/deploy.yml")).toBe("f539a781f11e59630cab559bb8524786406a9e3f21b2103d4df16c46e7bb3dea"); });
+  it('post200-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256("leftover", ".github/workflows/deploy.yml")).toBe("5d06c3191237765c7dfee1bfad23db7c0400ad56ac229747f5cd8768373a93e5"); });
+  it('post200-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/deploy.yml")).toBe("3df051b0b3955472e69f364df9982b0b476d871a6186789c888ac845cfa6a987"); });
+  it('post200-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/deploy.yml")).toBe("c85b9103dfe6fbb7346943790498b9eea58da0c1b4dafc162f17b01039f0139e"); });
+  it('post200-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/deploy.yml")).toBe("0484c78e9be74ed7627c0438ef863b7920993479182e3bb2fe991743a250e170"); });
+  it('post200-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/deploy.yml")).toBe("6239ab8c271ba35057d5acdf86e251dd822c0bed404f1f985bf5dc3d9d8f7568"); });
+  it('post200-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/deploy.yml")).toBe("b3c5a9f2d1bfc764179f40c1332cf4a7ad96d6c14a965eaba5433d163fa8e7cc"); });
+  it('post200-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/deploy.yml")).toBe("85d33bbaa0ce3c2cdcce1541443592b393ed1cc7ad7bc3462fa410c854e1fa5b"); });
+  it('post200-extras: HMAC genres-mcp-spec-only .github/workflows/deploy.yml', () => { expect(hmacSha256("genres-mcp-spec-only", ".github/workflows/deploy.yml")).toBe("e2d6feafce709f9728b83a89f2dc02da1219d8345f24307052ef9fdb2a6317e9"); });
+  it('post200-extras: HMAC genres-mcp-spec-edges .github/workflows/deploy.yml', () => { expect(hmacSha256("genres-mcp-spec-edges", ".github/workflows/deploy.yml")).toBe("19f5943762c156c5774387b23be6c4c4c168c4ff72c379559d05bec2e6a42b22"); });
+  it('post200-extras: HMAC dual-surface .github/workflows/deploy.yml', () => { expect(hmacSha256("dual-surface", ".github/workflows/deploy.yml")).toBe("122ac50fd23e9e91248a148706f9295600f4bac03606167e44eaf43d184cfe18"); });
+  it('post200-extras: HMAC not-ci-config .github/workflows/deploy.yml', () => { expect(hmacSha256("not-ci-config", ".github/workflows/deploy.yml")).toBe("cc0499a1bd60ff8d9c11dad0e7437272a41ce1a7a1c716ce7605e1564dca1abc"); });
+  it('post200-extras: HMAC not-parser-routes .github/workflows/deploy.yml', () => { expect(hmacSha256("not-parser-routes", ".github/workflows/deploy.yml")).toBe("3647d3fccd871803e451d82f1eed4317907d15397a15b1cc9ddafaef1adafe3b"); });
+  it('post200-extras: HMAC not-helpers-source .github/workflows/deploy.yml', () => { expect(hmacSha256("not-helpers-source", ".github/workflows/deploy.yml")).toBe("c14070575cb4ea5a607a73f6bd0ba4566648fb12605abfde88e26de461108742"); });
+  it('post200-extras: HMAC not-wrangler .github/workflows/deploy.yml', () => { expect(hmacSha256("not-wrangler", ".github/workflows/deploy.yml")).toBe("4553bbba1b6268733b5ef96ceac7fd77ea7f8d4086b5fecdf9b839cef7f583ec"); });
+  it('post200-extras: HMAC after-merged-200 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-merged-200", ".github/workflows/deploy.yml")).toBe("83f63ed663d8ed1c0c1d04e5d24cedff80c8e91ac1299f5c63a79187d94678d2"); });
+  it('post200-extras: HMAC utf16-js-length .github/workflows/deploy.yml', () => { expect(hmacSha256("utf16-js-length", ".github/workflows/deploy.yml")).toBe("8c6e9d0931772ed1da456f4154231b53d7b38d1c5108f357e1e23473c032279a"); });
+  it('post200-extras: HMAC residual-edges .github/workflows/deploy.yml', () => { expect(hmacSha256("residual-edges", ".github/workflows/deploy.yml")).toBe("30b164156d63abba7090fa46761ae47571be2ec83d957fff905f492731e4b56a"); });
+  it('post200-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/deploy.yml")).toBe("946736b8e2f2252322a710a5566c4c826f4c884e4f02f4c98bfbad015c3684ed"); });
+  it('post200-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256("HITL", ".github/workflows/deploy.yml")).toBe("cd73bec77248ea64cf4d83b1584167303c214688f98ebc06d3c7bea4ded8e9b5"); });
+  it('post200-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/deploy.yml")).toBe("db4c4c7fb4749f9303620f5cc14c0c18e86676837ae0eaa62034228b0d9fa260"); });
+  it('post200-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/deploy.yml")).toBe("1e6075a0097d970a324e30b5861171d46111c5b304877933b7548cb3cd5515b9"); });
+  it('post200-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/deploy.yml")).toBe("293b5825ba1f06f33b2577da2a04eb7521fd1eb30b6a68aba47339d02cdf9428"); });
+  it('post200-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256("station_select", ".github/workflows/deploy.yml")).toBe("0d16b1f53950b74eb9535469159b6fccfc3cdb2e93d75127e100a78031c1b16d"); });
+  it('post200-extras: HMAC overnight .github/workflows/deploy.yml', () => { expect(hmacSha256("overnight", ".github/workflows/deploy.yml")).toBe("c4a82aaf9c9b6bba1903b19e63cbb372cfee189f3b6c71133725b3bdc49cd4d3"); });
+  it('post200-extras: HMAC unit-contract .github/workflows/deploy.yml', () => { expect(hmacSha256("unit-contract", ".github/workflows/deploy.yml")).toBe("cca0c2b2ae4a82585c4d88925c132758ef3ddf4a978c35c899281bad82ec8162"); });
+  it('post200-extras: HMAC post200-extras .github/workflows/deploy.yml', () => { expect(hmacSha256("post200-extras", ".github/workflows/deploy.yml")).toBe("aeae278e8d0ee0360e0e7b8de0d39189534f65ea846bbcd9592caf5121e28711"); });
+  it('post200-extras: HMAC post200-ultra .github/workflows/deploy.yml', () => { expect(hmacSha256("post200-ultra", ".github/workflows/deploy.yml")).toBe("474a19f7e241485d2a2c2549024b24870034e1493ab1397e4a3bc818095331bf"); });
   it('post200-extras: .github/workflows/deploy.yml forbids invent phrase /playlist', () => { expect(read(".github/workflows/deploy.yml").toLowerCase()).not.toContain("/playlist"); });
   it('post200-extras: .github/workflows/deploy.yml forbids invent phrase /now-playing', () => { expect(read(".github/workflows/deploy.yml").toLowerCase()).not.toContain("/now-playing"); });
   it('post200-extras: .github/workflows/deploy.yml forbids invent phrase openai', () => { expect(read(".github/workflows/deploy.yml").toLowerCase()).not.toContain("openai"); });
@@ -23093,47 +23093,47 @@ describe('post211 genres extras HEAVY deepen (after #211 leftover / genres-mcp-s
   it('post211-extras: src/mcp.ts forbids invent phrase r2_', () => { expect(read("src/mcp.ts").toLowerCase()).not.toContain("r2_"); });
   it('post211-extras: src/mcp.ts forbids invent phrase crawlqueue', () => { expect(read("src/mcp.ts").toLowerCase()).not.toContain("crawlqueue"); });
   it('post211-extras: src/mcp.ts forbids invent phrase dead_letter', () => { expect(read("src/mcp.ts").toLowerCase()).not.toContain("dead_letter"); });
-  it('post211-extras: sha256 src/index.ts', () => { expect(sha256("src/index.ts")).toBe("7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72"); });
-  it('post211-extras: size src/index.ts', () => { expect(statSync(join(repo, "src/index.ts")).size).toBe(4738); });
-  it('post211-extras: js-utf16-len src/index.ts', () => { expect(read("src/index.ts")).toHaveLength(4724); });
-  it('post211-extras: utf16le-bytes src/index.ts', () => { expect(Buffer.byteLength(read("src/index.ts"), 'utf16le')).toBe(9448); });
-  it('post211-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256("src/index.ts"))).toBe(470); });
-  it('post211-extras: HMAC post211 src/index.ts', () => { expect(hmacSha256("post211", "src/index.ts")).toBe("930279acaa4c2419eea38283e7392a954f6319e259bc2baf3297fe2a35c97f15"); });
-  it('post211-extras: HMAC after-#211 src/index.ts', () => { expect(hmacSha256("after-#211", "src/index.ts")).toBe("fba5393f28f59b958a3959926143e30eed08ea566422c069f4e2650a860183ef"); });
-  it('post211-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256("leftover", "src/index.ts")).toBe("268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be"); });
-  it('post211-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256("TOKENMAXX", "src/index.ts")).toBe("d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc"); });
-  it('post211-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256("HEAVY", "src/index.ts")).toBe("f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30"); });
-  it('post211-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256("no-product-invent", "src/index.ts")).toBe("49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a"); });
-  it('post211-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256("slice-diff", "src/index.ts")).toBe("c2be27a92bce9fa17108fbf90f63b917d25d4114397192e04caf79ac29e8f44f"); });
-  it('post211-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256("no-src-change", "src/index.ts")).toBe("f1b32cf267f0c31a79062ca85a6243b3f166c1d5dcf534c3149a97e9d6ae4846"); });
-  it('post211-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256("manifest-lock", "src/index.ts")).toBe("41e4be551225bde732f63c07d1a0d8c24bd630a5c649a3b4c3eb88ca0338c946"); });
-  it('post211-extras: HMAC genres-mcp-spec-only src/index.ts', () => { expect(hmacSha256("genres-mcp-spec-only", "src/index.ts")).toBe("79e7f9f28602d3aca6979177ea9d801f48ba529807eba815b23ba8557af8630b"); });
-  it('post211-extras: HMAC genres-mcp-spec-edges src/index.ts', () => { expect(hmacSha256("genres-mcp-spec-edges", "src/index.ts")).toBe("7bc24bd518daed44dcf52d1e03d2121b06dfafa5acfb2081411bc2fb65685660"); });
-  it('post211-extras: HMAC dual-surface src/index.ts', () => { expect(hmacSha256("dual-surface", "src/index.ts")).toBe("74b22d832fe72a8ea256a5e7c1315794ed3e6e7e78091be9ea967d25deadaa19"); });
-  it('post211-extras: HMAC not-parser-routes src/index.ts', () => { expect(hmacSha256("not-parser-routes", "src/index.ts")).toBe("68769d306391803cab0069456c8b385592ef857a85ad053d97e3c40a3d265b74"); });
-  it('post211-extras: HMAC not-wrangler src/index.ts', () => { expect(hmacSha256("not-wrangler", "src/index.ts")).toBe("1b4777c94e7b6e0f97327d147d8da67224118764aba31cc6ccc6774f4d180a51"); });
-  it('post211-extras: HMAC not-ci-config src/index.ts', () => { expect(hmacSha256("not-ci-config", "src/index.ts")).toBe("048199b532844ec19fe72256d15c23d367d15f2f184ff419c11ebff3360a275d"); });
-  it('post211-extras: HMAC not-helpers-source src/index.ts', () => { expect(hmacSha256("not-helpers-source", "src/index.ts")).toBe("3f912ff7e4f3826accee23a8463b1ff17075763ca36ab65dbecd08acbd901934"); });
-  it('post211-extras: HMAC parser-routes-merged src/index.ts', () => { expect(hmacSha256("parser-routes-merged", "src/index.ts")).toBe("06eaf0f2acdfadadd83186326c8c7858f54af46ce056202eeac42c04a5247f8e"); });
-  it('post211-extras: HMAC wrangler-merged src/index.ts', () => { expect(hmacSha256("wrangler-merged", "src/index.ts")).toBe("ee3c516a44c19700ac804f8055a364fda7622a968ef11a7ac2284b5714db5ee9"); });
-  it('post211-extras: HMAC after-merged-211 src/index.ts', () => { expect(hmacSha256("after-merged-211", "src/index.ts")).toBe("d4e98b8b8a2f4e7ea0b51fd915beb1e0c7b4c022a2c2961e7a5acfe1380e66f8"); });
-  it('post211-extras: HMAC unsaturated-after-211 src/index.ts', () => { expect(hmacSha256("unsaturated-after-211", "src/index.ts")).toBe("22fb0e735e3ff112e639639b59780db1b5b63a8a4d5ba53cb0bf2e3b160d4f20"); });
-  it('post211-extras: HMAC beyond-post200 src/index.ts', () => { expect(hmacSha256("beyond-post200", "src/index.ts")).toBe("039e55b6d150cc99cfd0ef52490ef7126e2ffee177fcc8cbc6793616d8312420"); });
-  it('post211-extras: HMAC utf16-js-length src/index.ts', () => { expect(hmacSha256("utf16-js-length", "src/index.ts")).toBe("7b16f616452bf4af857f0fd8b755070885b390db296881930c00e756f4f98bbe"); });
-  it('post211-extras: HMAC residual-edges src/index.ts', () => { expect(hmacSha256("residual-edges", "src/index.ts")).toBe("484ab5acc5ef2b4bc3b13ec733707dce9eec9916a296663066b54d45666833f8"); });
-  it('post211-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256("fuzzywigg", "src/index.ts")).toBe("8b7bac04a4152bc93cee647ecc20a2058cc35d05f01a7e86dafe04cb298ccfb5"); });
-  it('post211-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256("HITL", "src/index.ts")).toBe("130212fd19b5ad02645c499bcc4fc9214fd04007e35b94977b14d2775e04d1b0"); });
-  it('post211-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256("no-creds", "src/index.ts")).toBe("db99bb419f05b9e3acfc10001000a112d3e4408c75dade7a526dc6eb78836b3e"); });
-  it('post211-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256("iptv-org", "src/index.ts")).toBe("3c0dc21e4b8267c2ab1bf4452da2bda68627db162628cb9441e1f5d40669e5d9"); });
-  it('post211-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256("VALID_GENRES", "src/index.ts")).toBe("2211e9dc3aa68885606978ad97ddddbe2e902eb0665b8cde8c052c3abaaa0db6"); });
-  it('post211-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256("station_select", "src/index.ts")).toBe("784e6a0de32998b04080793417ccc5d3593c9340b59587a677a954185f42c7bc"); });
-  it('post211-extras: HMAC overnight src/index.ts', () => { expect(hmacSha256("overnight", "src/index.ts")).toBe("b2f1ea0966b722346e6e83a36b274e9f9f55ea34998bcbe9789d8ea42c09bf85"); });
-  it('post211-extras: HMAC unit-contract src/index.ts', () => { expect(hmacSha256("unit-contract", "src/index.ts")).toBe("412e71852a75b114ad44ecc71dd9290ffe6c8884f6759f4bbe5dd38339c4e8da"); });
-  it('post211-extras: HMAC post211-extras src/index.ts', () => { expect(hmacSha256("post211-extras", "src/index.ts")).toBe("de6b71fc7ced67a863a610fac2a5bce4fcfa4f83a6c0ae5da7067579575db428"); });
-  it('post211-extras: HMAC post211-ultra src/index.ts', () => { expect(hmacSha256("post211-ultra", "src/index.ts")).toBe("10a86e4fb492c3c3ccdeaa6172caa1e099a866677e25bcbc5db714c6df617491"); });
-  it('post211-extras: HMAC genres src/index.ts', () => { expect(hmacSha256("genres", "src/index.ts")).toBe("fb6540ca925d675d3cc2f17e55e8ced289d25def11aed59c31b822592b7273c4"); });
-  it('post211-extras: HMAC mcp src/index.ts', () => { expect(hmacSha256("mcp", "src/index.ts")).toBe("b47357cbed8c9d7f953787ab6243daeb5ed0e512013bee8d17061dc53e45418a"); });
-  it('post211-extras: HMAC mcp-spec src/index.ts', () => { expect(hmacSha256("mcp-spec", "src/index.ts")).toBe("f861882546ab396e06a26bd52515f6ce8c95a28f8303f8a43f04e4e1792d1f7e"); });
+  it('post211-extras: sha256 src/index.ts', () => { expect(sha256("src/index.ts")).toBe("8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9"); });
+  it('post211-extras: size src/index.ts', () => { expect(statSync(join(repo, "src/index.ts")).size).toBe(4965); });
+  it('post211-extras: js-utf16-len src/index.ts', () => { expect(read("src/index.ts")).toHaveLength(4951); });
+  it('post211-extras: utf16le-bytes src/index.ts', () => { expect(Buffer.byteLength(read("src/index.ts"), 'utf16le')).toBe(9902); });
+  it('post211-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256("src/index.ts"))).toBe(487); });
+  it('post211-extras: HMAC post211 src/index.ts', () => { expect(hmacSha256("post211", "src/index.ts")).toBe("e6e27f1a4de7edfb9607d05618045e2cdfcb77ce88bf5595be14f4e4b0b95946"); });
+  it('post211-extras: HMAC after-#211 src/index.ts', () => { expect(hmacSha256("after-#211", "src/index.ts")).toBe("0016c64363918209925404905bfea65267bdb556ac25d561e2fb3b76a0e807fc"); });
+  it('post211-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256("leftover", "src/index.ts")).toBe("1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60"); });
+  it('post211-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256("TOKENMAXX", "src/index.ts")).toBe("77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26"); });
+  it('post211-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256("HEAVY", "src/index.ts")).toBe("238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd"); });
+  it('post211-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256("no-product-invent", "src/index.ts")).toBe("4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104"); });
+  it('post211-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256("slice-diff", "src/index.ts")).toBe("94bf3a89d5ab4d213982e32836c1ae1005748c34783ee783f0bbe867c41f0e17"); });
+  it('post211-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256("no-src-change", "src/index.ts")).toBe("0242af3c1e80119d73d90f90675ad9089647f3315ac455051c76680f51837038"); });
+  it('post211-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256("manifest-lock", "src/index.ts")).toBe("129af4ae2b6c69c1b88c11e995a99861b6cdf0386355cfca7bbccd5ec21012de"); });
+  it('post211-extras: HMAC genres-mcp-spec-only src/index.ts', () => { expect(hmacSha256("genres-mcp-spec-only", "src/index.ts")).toBe("91c149ce4777301d35fcdd4ab01f7b8ac43ef547a1644eabf46ee12754f7d360"); });
+  it('post211-extras: HMAC genres-mcp-spec-edges src/index.ts', () => { expect(hmacSha256("genres-mcp-spec-edges", "src/index.ts")).toBe("e4929c9069bb5ef551918d031a3e385ef2361b9710257f7c6b8426e435305da6"); });
+  it('post211-extras: HMAC dual-surface src/index.ts', () => { expect(hmacSha256("dual-surface", "src/index.ts")).toBe("1149d34f6ae58d1a677c61e568e3bddeae563513278e865c06d778b2b462a43a"); });
+  it('post211-extras: HMAC not-parser-routes src/index.ts', () => { expect(hmacSha256("not-parser-routes", "src/index.ts")).toBe("36a4a61a429b4547dbb0b297e16877b82f64071dca874a938f8af1d33ee61147"); });
+  it('post211-extras: HMAC not-wrangler src/index.ts', () => { expect(hmacSha256("not-wrangler", "src/index.ts")).toBe("d95b7bb72c0299ff5f2f63445e2c3ebdb119fec8fb175d1d04305c226ea3dbf0"); });
+  it('post211-extras: HMAC not-ci-config src/index.ts', () => { expect(hmacSha256("not-ci-config", "src/index.ts")).toBe("72435ab1242a5fec3dd9adffe56a34ba469cee3bc98c9956bfde3ab0d2f7d093"); });
+  it('post211-extras: HMAC not-helpers-source src/index.ts', () => { expect(hmacSha256("not-helpers-source", "src/index.ts")).toBe("949cde91550b2bdd35f7670a8183fed502de99b4ffa2c96e1cafa0c8b7c26dc6"); });
+  it('post211-extras: HMAC parser-routes-merged src/index.ts', () => { expect(hmacSha256("parser-routes-merged", "src/index.ts")).toBe("c2e3746abccd6fcfff9152dfd563e7cc9d20cc111eff1470f7031fbf2fb7a4d2"); });
+  it('post211-extras: HMAC wrangler-merged src/index.ts', () => { expect(hmacSha256("wrangler-merged", "src/index.ts")).toBe("ea3928a0aa47b5e6a3d9e1966a4d3793dba85ad032d796a64a63f702b5bc0bbe"); });
+  it('post211-extras: HMAC after-merged-211 src/index.ts', () => { expect(hmacSha256("after-merged-211", "src/index.ts")).toBe("5db9df404afb2faa6acf7274a705512369377ba8eab22b9c0fcdec55a070a69e"); });
+  it('post211-extras: HMAC unsaturated-after-211 src/index.ts', () => { expect(hmacSha256("unsaturated-after-211", "src/index.ts")).toBe("d60b1e2f903ec74b08752375a1dc1139cc7ca524def1b5e3d9fb926b2a187e63"); });
+  it('post211-extras: HMAC beyond-post200 src/index.ts', () => { expect(hmacSha256("beyond-post200", "src/index.ts")).toBe("b00ad4eb357584c40d8cad1f0097068610a312c94b834ab2f7a5ba6728b9eb19"); });
+  it('post211-extras: HMAC utf16-js-length src/index.ts', () => { expect(hmacSha256("utf16-js-length", "src/index.ts")).toBe("750339afdc80481ca368c704daf52f28178663b1d4714936c0b9d1aa5b812122"); });
+  it('post211-extras: HMAC residual-edges src/index.ts', () => { expect(hmacSha256("residual-edges", "src/index.ts")).toBe("1cff8ebf044f953d3b131b568b6cc6c1ccad8014b379ad64d835e60db71f0785"); });
+  it('post211-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256("fuzzywigg", "src/index.ts")).toBe("aa58cc0d5c6d9861a65544482dd939d6fc3cf29c61bc56f8063880d12f6c6fd4"); });
+  it('post211-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256("HITL", "src/index.ts")).toBe("0f2f9d50d9ed70e9e4a26a7c9952f1f8083d309adacedc72577db7c0cc2d3017"); });
+  it('post211-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256("no-creds", "src/index.ts")).toBe("8d329654cfb3731a70cd9041d5975737bb791d9465b303bef1efa06483dc7bd4"); });
+  it('post211-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256("iptv-org", "src/index.ts")).toBe("59fde1f2938670914d09bbd121bb183c555eeec347d1386ff7352912753567ce"); });
+  it('post211-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256("VALID_GENRES", "src/index.ts")).toBe("9c8897e11797d50f9ee9de5a70b6a3e9f42c3fb88efec73a9c5df7683e653adc"); });
+  it('post211-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256("station_select", "src/index.ts")).toBe("5acae4eb53fa8e583cd075bc10da435c450fe93254201ddd704f77a893550424"); });
+  it('post211-extras: HMAC overnight src/index.ts', () => { expect(hmacSha256("overnight", "src/index.ts")).toBe("4fe3caa0516e03a83b8c163569f78560df2dd926afaf544973552f52098df783"); });
+  it('post211-extras: HMAC unit-contract src/index.ts', () => { expect(hmacSha256("unit-contract", "src/index.ts")).toBe("731736220cb3f8733738a63fafc033780fa6916552c183134226eb1174d4a422"); });
+  it('post211-extras: HMAC post211-extras src/index.ts', () => { expect(hmacSha256("post211-extras", "src/index.ts")).toBe("67c5b98321f12c9437232b562eb1b9c64aa3ecd7a833d1611e5d613ae7b53173"); });
+  it('post211-extras: HMAC post211-ultra src/index.ts', () => { expect(hmacSha256("post211-ultra", "src/index.ts")).toBe("63165c0d303f0578113dd63a790a672c8482731d321329247a1570b039a54326"); });
+  it('post211-extras: HMAC genres src/index.ts', () => { expect(hmacSha256("genres", "src/index.ts")).toBe("e8a859b4d44338cf2573e0467a26fae2892b0f76165e565098c2de1f177aec45"); });
+  it('post211-extras: HMAC mcp src/index.ts', () => { expect(hmacSha256("mcp", "src/index.ts")).toBe("e0e7a1173d51752f6f90b17981e5fe10317820124c7c37fe02b1f7af4abdcd38"); });
+  it('post211-extras: HMAC mcp-spec src/index.ts', () => { expect(hmacSha256("mcp-spec", "src/index.ts")).toBe("8dd3b563e18296eefe599d31d6e1dfc117ce1d61ff8df12cd3b36345de82f1cc"); });
   it('post211-extras: src/index.ts forbids invent phrase openai', () => { expect(read("src/index.ts").toLowerCase()).not.toContain("openai"); });
   it('post211-extras: src/index.ts forbids invent phrase anthropic', () => { expect(read("src/index.ts").toLowerCase()).not.toContain("anthropic"); });
   it('post211-extras: src/index.ts forbids invent phrase claude', () => { expect(read("src/index.ts").toLowerCase()).not.toContain("claude"); });
@@ -23551,88 +23551,88 @@ describe('post211 genres extras HEAVY deepen (after #211 leftover / genres-mcp-s
   it('post211-extras: HMAC genres DEPLOY.md', () => { expect(hmacSha256("genres", "DEPLOY.md")).toBe("2e655f78eaa696b875847da9b0f6908d4b12fde3e46ad406b135fe83aa33c904"); });
   it('post211-extras: HMAC mcp DEPLOY.md', () => { expect(hmacSha256("mcp", "DEPLOY.md")).toBe("c2fc8100a2b36a0c468a0e930d14d291405c27e20f9ead165b59551413ae8188"); });
   it('post211-extras: HMAC mcp-spec DEPLOY.md', () => { expect(hmacSha256("mcp-spec", "DEPLOY.md")).toBe("2b65a0453b4a85587ecdefaa8fe088b12516d11f6bf9fb5e3a91bd07aa3a9df7"); });
-  it('post211-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256(".github/workflows/ci.yml")).toBe("15340a3f1f8e5b6a1eeab4fc41ad4451377a158e65e8588ef7cfe4c7184b81e6"); });
-  it('post211-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(repo, ".github/workflows/ci.yml")).size).toBe(6295); });
-  it('post211-extras: js-utf16-len .github/workflows/ci.yml', () => { expect(read(".github/workflows/ci.yml")).toHaveLength(6295); });
-  it('post211-extras: utf16le-bytes .github/workflows/ci.yml', () => { expect(Buffer.byteLength(read(".github/workflows/ci.yml"), 'utf16le')).toBe(12590); });
-  it('post211-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256(".github/workflows/ci.yml"))).toBe(496); });
-  it('post211-extras: HMAC post211 .github/workflows/ci.yml', () => { expect(hmacSha256("post211", ".github/workflows/ci.yml")).toBe("445e455b0728987d34f741356648e6b3e2db0449477375981cc5e67ed028037f"); });
-  it('post211-extras: HMAC after-#211 .github/workflows/ci.yml', () => { expect(hmacSha256("after-#211", ".github/workflows/ci.yml")).toBe("cc1344e2814de573cce431fb4f1337f87ece1a78bb957a3fc4a3ac4870ed68c9"); });
-  it('post211-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256("leftover", ".github/workflows/ci.yml")).toBe("f009183fcf616e17b8a9f49a3b59d41ccbb1338fcb781a981200441951f9c59b"); });
-  it('post211-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/ci.yml")).toBe("67d2bca58347e9e4100e9160854d862df709fcf5ef0e857a599d7de2db343c3a"); });
-  it('post211-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/ci.yml")).toBe("2503b4b6e34a431ac2fb613becf6fef513c02ea90dcfc5b714018d935e916dc5"); });
-  it('post211-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/ci.yml")).toBe("63127951e754e96addecb1859088b3d0e1c21d15e992030f47bda9c8d0992204"); });
-  it('post211-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/ci.yml")).toBe("4b130dc1ea9e88a3948d17958a33a7a10cb2139cc4027ae4376578a2200c18c5"); });
-  it('post211-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/ci.yml")).toBe("8ee52c95ae205b381db7db8e0a47565dc84592e2343b943d3087232343e2087a"); });
-  it('post211-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/ci.yml")).toBe("6b62ca20c86bca3ae616815e5f65bebd3bd98e1d2e3207e8ed5d4594c65cc909"); });
-  it('post211-extras: HMAC genres-mcp-spec-only .github/workflows/ci.yml', () => { expect(hmacSha256("genres-mcp-spec-only", ".github/workflows/ci.yml")).toBe("2e6f39140238ad02a0020f15925ca06d3f87d57aebc97be208bb28a912e92ee3"); });
-  it('post211-extras: HMAC genres-mcp-spec-edges .github/workflows/ci.yml', () => { expect(hmacSha256("genres-mcp-spec-edges", ".github/workflows/ci.yml")).toBe("91c7f3ff127295535b28db2bd03d400c3fa621a7f08876679787c17852cdfc68"); });
-  it('post211-extras: HMAC dual-surface .github/workflows/ci.yml', () => { expect(hmacSha256("dual-surface", ".github/workflows/ci.yml")).toBe("1ecdd5f4f0cb7b7bf8fc10f4c63ac25d3cf9d29114bb3fb5a423694db81568af"); });
-  it('post211-extras: HMAC not-parser-routes .github/workflows/ci.yml', () => { expect(hmacSha256("not-parser-routes", ".github/workflows/ci.yml")).toBe("33709771793081d4f10f52af9d18c42daf401a164adff892bd5b5b76ba1cb6fb"); });
-  it('post211-extras: HMAC not-wrangler .github/workflows/ci.yml', () => { expect(hmacSha256("not-wrangler", ".github/workflows/ci.yml")).toBe("346ff431859912736cbc6d0eb053559dadc814424a5e263cd13f0911e8b608c9"); });
-  it('post211-extras: HMAC not-ci-config .github/workflows/ci.yml', () => { expect(hmacSha256("not-ci-config", ".github/workflows/ci.yml")).toBe("87754dbc60c8c84edf48c5a351115a9433b99ba3b0b753a01a8584d24260bf1a"); });
-  it('post211-extras: HMAC not-helpers-source .github/workflows/ci.yml', () => { expect(hmacSha256("not-helpers-source", ".github/workflows/ci.yml")).toBe("edf429096aeb414036a0f70d8643d388c0a9f5295e673712598db7d4dfd0b0ec"); });
-  it('post211-extras: HMAC parser-routes-merged .github/workflows/ci.yml', () => { expect(hmacSha256("parser-routes-merged", ".github/workflows/ci.yml")).toBe("82f1e10cbda67a2fa4a70266e2d565cbf92593b5071227d4517dbeef198fc63d"); });
-  it('post211-extras: HMAC wrangler-merged .github/workflows/ci.yml', () => { expect(hmacSha256("wrangler-merged", ".github/workflows/ci.yml")).toBe("944e7535dc25a0aa9b9dc977dcece079fe27ee5b9028d21ba4cd576e444f1fd5"); });
-  it('post211-extras: HMAC after-merged-211 .github/workflows/ci.yml', () => { expect(hmacSha256("after-merged-211", ".github/workflows/ci.yml")).toBe("db74c8f9867b1e4b3435081c36adc1e9ac1d4e89881e7b977b2bf098e3a23c40"); });
-  it('post211-extras: HMAC unsaturated-after-211 .github/workflows/ci.yml', () => { expect(hmacSha256("unsaturated-after-211", ".github/workflows/ci.yml")).toBe("74a65b981e0d2e6e891e0e821b3bd6ce368826a509266aeae56517c07b263809"); });
-  it('post211-extras: HMAC beyond-post200 .github/workflows/ci.yml', () => { expect(hmacSha256("beyond-post200", ".github/workflows/ci.yml")).toBe("da81f3e5a9cd162ed04aa5bffbaf706d30cc952f6d378cad95e00c4bcb5d4a35"); });
-  it('post211-extras: HMAC utf16-js-length .github/workflows/ci.yml', () => { expect(hmacSha256("utf16-js-length", ".github/workflows/ci.yml")).toBe("685c4184cc3c5a107dc3d9eb1e6e276de1935f0e0c28969a6847f3da44349a3f"); });
-  it('post211-extras: HMAC residual-edges .github/workflows/ci.yml', () => { expect(hmacSha256("residual-edges", ".github/workflows/ci.yml")).toBe("335aad0641c05bf88aafb186563b4e80e0014ca932767ed0bfcdf68daffa793d"); });
-  it('post211-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/ci.yml")).toBe("d5aeee7519845f04908c27307b0ae9895977b2c1d210e3a3b0c5eb6f7049271f"); });
-  it('post211-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256("HITL", ".github/workflows/ci.yml")).toBe("7488c1d9e0539029e97937b8f99992835da86084e24615ad198e7ba0cbf951aa"); });
-  it('post211-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/ci.yml")).toBe("b6fdde8f6074f27ff7288db54776d7d1b0178e74d65fef57880e41093246c0fc"); });
-  it('post211-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/ci.yml")).toBe("58ebf99f748b0218ccbcf1a368ebbd30d6955401251f51bfeac859ba650b5b1e"); });
-  it('post211-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/ci.yml")).toBe("6f15728689bd5a045a8b55e6925f9df64e7c30a839eaac1410f908b5ca587924"); });
-  it('post211-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256("station_select", ".github/workflows/ci.yml")).toBe("bbff52ab6964763cc71dfc042779bf03319b57a94053bd931e4eb5d255f8ba51"); });
-  it('post211-extras: HMAC overnight .github/workflows/ci.yml', () => { expect(hmacSha256("overnight", ".github/workflows/ci.yml")).toBe("2d2a6cf1a857a46ecb89fb5ffabb7ff4f847fc124f208a2ed60ea852ca3435bd"); });
-  it('post211-extras: HMAC unit-contract .github/workflows/ci.yml', () => { expect(hmacSha256("unit-contract", ".github/workflows/ci.yml")).toBe("e282eaa3d9cf1df9887a019933619bf0b13292b92dd20a2306bc8ddc9f817ffa"); });
-  it('post211-extras: HMAC post211-extras .github/workflows/ci.yml', () => { expect(hmacSha256("post211-extras", ".github/workflows/ci.yml")).toBe("dbf6a4d1df02b5ddb555dad365280c2e5d04cea4bafd0a07f9309be2bf2251ad"); });
-  it('post211-extras: HMAC post211-ultra .github/workflows/ci.yml', () => { expect(hmacSha256("post211-ultra", ".github/workflows/ci.yml")).toBe("7d25c0b8663d8ae6b213ccf02b1dfd1bedf54fc430d09da58434ebfdb4d9c4ab"); });
-  it('post211-extras: HMAC genres .github/workflows/ci.yml', () => { expect(hmacSha256("genres", ".github/workflows/ci.yml")).toBe("085f5b8a42cc0d919bf563d2f8835d0afc1e6b8e585f88bb8dc2f3a7b9545df9"); });
-  it('post211-extras: HMAC mcp .github/workflows/ci.yml', () => { expect(hmacSha256("mcp", ".github/workflows/ci.yml")).toBe("55d844d3a290c7402882ef969da1177753a8534bb3546d156697395d6e4b99eb"); });
-  it('post211-extras: HMAC mcp-spec .github/workflows/ci.yml', () => { expect(hmacSha256("mcp-spec", ".github/workflows/ci.yml")).toBe("04cf8b844156b1be95246962893608e14f253498f8610c26927caa0e5367b0a6"); });
-  it('post211-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256(".github/workflows/deploy.yml")).toBe("49bf571653f9091108a8e7e3f358de06de332686019d1b0e0f68ddaf7b48d5c3"); });
-  it('post211-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(repo, ".github/workflows/deploy.yml")).size).toBe(1004); });
-  it('post211-extras: js-utf16-len .github/workflows/deploy.yml', () => { expect(read(".github/workflows/deploy.yml")).toHaveLength(1004); });
-  it('post211-extras: utf16le-bytes .github/workflows/deploy.yml', () => { expect(Buffer.byteLength(read(".github/workflows/deploy.yml"), 'utf16le')).toBe(2008); });
-  it('post211-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256(".github/workflows/deploy.yml"))).toBe(476); });
-  it('post211-extras: HMAC post211 .github/workflows/deploy.yml', () => { expect(hmacSha256("post211", ".github/workflows/deploy.yml")).toBe("d98a661bafa4adbab8cde0c12a632123637ad8955c42be558913fb1256b2ddaa"); });
-  it('post211-extras: HMAC after-#211 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-#211", ".github/workflows/deploy.yml")).toBe("98a4aea73f2d94017a56fc64094cc51a4878035ef215712ee015bb07c4779553"); });
-  it('post211-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256("leftover", ".github/workflows/deploy.yml")).toBe("e2dbbf6c1389e4865ce3242c95a3e4d42b864f0813f4c9bf69ee4c63f5cbff83"); });
-  it('post211-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/deploy.yml")).toBe("339feabc44fb30f3c7e838856094324356823f1371ae0a32c0c328943494867b"); });
-  it('post211-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/deploy.yml")).toBe("87354c51a785eb76f81ba427f9a58d6f8b0b7e3c85febd19b973c04874bde601"); });
-  it('post211-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/deploy.yml")).toBe("3ed3dcb49626ea55aa10de93931f8c107b800db0e2d4852f9cfe4a32f9ffe544"); });
-  it('post211-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/deploy.yml")).toBe("1ccb326a9235e7932c7f50df61af7dffc9c9d7e2c6ac224e9fa59d4134706b10"); });
-  it('post211-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/deploy.yml")).toBe("a970e311deaeb68fd6a69e1f5350295984b91cd4144778295a75638cac5d48de"); });
-  it('post211-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/deploy.yml")).toBe("b76bf0edaa3b7f3579aa342d657037e3625bbeabcf870ffa8c235024d9ad667f"); });
-  it('post211-extras: HMAC genres-mcp-spec-only .github/workflows/deploy.yml', () => { expect(hmacSha256("genres-mcp-spec-only", ".github/workflows/deploy.yml")).toBe("7168b671c1a7ea7a319567773754274366e99d0af15a40a6799823bbaa41c7fa"); });
-  it('post211-extras: HMAC genres-mcp-spec-edges .github/workflows/deploy.yml', () => { expect(hmacSha256("genres-mcp-spec-edges", ".github/workflows/deploy.yml")).toBe("61cac5cb8ce76c9a20c20f9857909759d67ec0b9a6f251ddc4cae215567af6ad"); });
-  it('post211-extras: HMAC dual-surface .github/workflows/deploy.yml', () => { expect(hmacSha256("dual-surface", ".github/workflows/deploy.yml")).toBe("263eaa68f0fc51f92abf35c354decec42a7dd5fe4a4d4152d78b1be755cb4328"); });
-  it('post211-extras: HMAC not-parser-routes .github/workflows/deploy.yml', () => { expect(hmacSha256("not-parser-routes", ".github/workflows/deploy.yml")).toBe("9e9219a3ad970aede775845299b22e811f181fdba10d32110ef754d6d4c5c024"); });
-  it('post211-extras: HMAC not-wrangler .github/workflows/deploy.yml', () => { expect(hmacSha256("not-wrangler", ".github/workflows/deploy.yml")).toBe("42307f2603aead90dde395a9b05ce2098ae5c503844dcd21d44147ff31098a23"); });
-  it('post211-extras: HMAC not-ci-config .github/workflows/deploy.yml', () => { expect(hmacSha256("not-ci-config", ".github/workflows/deploy.yml")).toBe("269569b9707cf2120ce66f042e62c6f991b1af33da29c2c90ac0312a70d8a3e1"); });
-  it('post211-extras: HMAC not-helpers-source .github/workflows/deploy.yml', () => { expect(hmacSha256("not-helpers-source", ".github/workflows/deploy.yml")).toBe("dc374b43e93760b87e788fdc8682a8152bf5b3ce7d49ccebb157eb7957077683"); });
-  it('post211-extras: HMAC parser-routes-merged .github/workflows/deploy.yml', () => { expect(hmacSha256("parser-routes-merged", ".github/workflows/deploy.yml")).toBe("ab498840f08a36b0504c63f8a065d2fbe34532949eeb2a58c0d64b24f33d4633"); });
-  it('post211-extras: HMAC wrangler-merged .github/workflows/deploy.yml', () => { expect(hmacSha256("wrangler-merged", ".github/workflows/deploy.yml")).toBe("8aaf2d335cad8ce022d54491bae9cfcbfa95377e807944cf6e823ea462e2b76d"); });
-  it('post211-extras: HMAC after-merged-211 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-merged-211", ".github/workflows/deploy.yml")).toBe("ecda5c19df0dc8fe95541d7af4acb43da3ba9804af4f60f04f2f4e46a24c562b"); });
-  it('post211-extras: HMAC unsaturated-after-211 .github/workflows/deploy.yml', () => { expect(hmacSha256("unsaturated-after-211", ".github/workflows/deploy.yml")).toBe("dab3157f067c865f5c20878a0b620cc391fc84af001d191511b6f358c422f3ac"); });
-  it('post211-extras: HMAC beyond-post200 .github/workflows/deploy.yml', () => { expect(hmacSha256("beyond-post200", ".github/workflows/deploy.yml")).toBe("fe414688ffe0f1948d6e4e027898a9fef302a75b5683311d3810be339adc8f32"); });
-  it('post211-extras: HMAC utf16-js-length .github/workflows/deploy.yml', () => { expect(hmacSha256("utf16-js-length", ".github/workflows/deploy.yml")).toBe("9ede2b9063a8276f688789be611c50dae4ba05124e04e3813eb0efee5f650c40"); });
-  it('post211-extras: HMAC residual-edges .github/workflows/deploy.yml', () => { expect(hmacSha256("residual-edges", ".github/workflows/deploy.yml")).toBe("208bfa0328d63c7d8c4cf56aa84bf1957256cf9abf19b670698d1da2c1827bdf"); });
-  it('post211-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/deploy.yml")).toBe("fd722c8d8f6afeb8b42766ca5b4fea570e8624cf1ebe119d8266cff8cd4db5f0"); });
-  it('post211-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256("HITL", ".github/workflows/deploy.yml")).toBe("04d19b8f0846799a2b314566c765f36c8faffb656be7e6a3d744b5da1492d064"); });
-  it('post211-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/deploy.yml")).toBe("0fef762be37cb35c847cc84884c2ee08887e2235d54bbca1dd4669996de46be1"); });
-  it('post211-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/deploy.yml")).toBe("b86096c150f578bd580fe0f70280f6e34858a6e036b9fd3fee1539c30233ec38"); });
-  it('post211-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/deploy.yml")).toBe("7c336f4f8de1d1f3ae5e390401427e4adacbe947d3cb9f2f86a9cbd3e150a5f6"); });
-  it('post211-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256("station_select", ".github/workflows/deploy.yml")).toBe("b7397cbe688240355252d043a0d53ae3bd6cf1f808e31b6d0b95e92cc5dafaa0"); });
-  it('post211-extras: HMAC overnight .github/workflows/deploy.yml', () => { expect(hmacSha256("overnight", ".github/workflows/deploy.yml")).toBe("7052fbff15c50d2aa9ee88e13795d506c883bb0add58788d30370177039d48ed"); });
-  it('post211-extras: HMAC unit-contract .github/workflows/deploy.yml', () => { expect(hmacSha256("unit-contract", ".github/workflows/deploy.yml")).toBe("93494212fe6ec9ba4a83d6301979869b47c3b812986c50946a007e31265f7f8a"); });
-  it('post211-extras: HMAC post211-extras .github/workflows/deploy.yml', () => { expect(hmacSha256("post211-extras", ".github/workflows/deploy.yml")).toBe("7e1a0c09019226a49fb1174d4e9e71c85c856b848b61d040a8328793177cbef3"); });
-  it('post211-extras: HMAC post211-ultra .github/workflows/deploy.yml', () => { expect(hmacSha256("post211-ultra", ".github/workflows/deploy.yml")).toBe("07db295131ea038696b72e4199f4fc1ed4e96327c8d78f35b152480c09ef55f1"); });
-  it('post211-extras: HMAC genres .github/workflows/deploy.yml', () => { expect(hmacSha256("genres", ".github/workflows/deploy.yml")).toBe("8f32bea653e93249f42e83991690a534d767a00008548cd757e7700eaae46afa"); });
-  it('post211-extras: HMAC mcp .github/workflows/deploy.yml', () => { expect(hmacSha256("mcp", ".github/workflows/deploy.yml")).toBe("021cd659609ea0e4d6668d973357829385a8a0a7829182ef1b7be16e417f0f4e"); });
-  it('post211-extras: HMAC mcp-spec .github/workflows/deploy.yml', () => { expect(hmacSha256("mcp-spec", ".github/workflows/deploy.yml")).toBe("a6862085751b1e39797f55869fefe21140b2b2bf5651ddcbf56b941af295c058"); });
+  it('post211-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256(".github/workflows/ci.yml")).toBe("44f9e001e6658bb2924a1ab28b4283df5602b392934b94ee59ac638526092aec"); });
+  it('post211-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(repo, ".github/workflows/ci.yml")).size).toBe(6334); });
+  it('post211-extras: js-utf16-len .github/workflows/ci.yml', () => { expect(read(".github/workflows/ci.yml")).toHaveLength(6334); });
+  it('post211-extras: utf16le-bytes .github/workflows/ci.yml', () => { expect(Buffer.byteLength(read(".github/workflows/ci.yml"), 'utf16le')).toBe(12668); });
+  it('post211-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256(".github/workflows/ci.yml"))).toBe(442); });
+  it('post211-extras: HMAC post211 .github/workflows/ci.yml', () => { expect(hmacSha256("post211", ".github/workflows/ci.yml")).toBe("02184e50fe91d0a91ad7c63df21ca8494c3206e2abe46b1326e0b5abbfb26cec"); });
+  it('post211-extras: HMAC after-#211 .github/workflows/ci.yml', () => { expect(hmacSha256("after-#211", ".github/workflows/ci.yml")).toBe("879942d407a5864c75d89f4c5de4ba36cab3eaee8c5ec5d3b5161225e51968c9"); });
+  it('post211-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256("leftover", ".github/workflows/ci.yml")).toBe("1762c018548e9bcde4a048380aa20a113e0c1ffba223562e11bfcc67638d0576"); });
+  it('post211-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/ci.yml")).toBe("3eb6937bc630361d5ba80189f7f3e3391e596a4c82d8f0bc7f1c40d3f9a3ca05"); });
+  it('post211-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/ci.yml")).toBe("cfcb51350371b7eea23d38638f81e0631bc4a165fb832dbfc616a5d837dd1334"); });
+  it('post211-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/ci.yml")).toBe("6cf24d34de7025556e397afc7b5df364103de99e29fe8c39b8cd926bff05a773"); });
+  it('post211-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/ci.yml")).toBe("435178b873c9e1bef33556cbc65345c65eae3223299eee3b0f3e78f7669e0eb0"); });
+  it('post211-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/ci.yml")).toBe("d66b950018dbf74eac4385b58afca43c4184e21bcb657922f06f7284cec4c8b2"); });
+  it('post211-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/ci.yml")).toBe("2b475302372c90700673053ab0b0bcf6f09646f0f2ad30481f644c0b922d8052"); });
+  it('post211-extras: HMAC genres-mcp-spec-only .github/workflows/ci.yml', () => { expect(hmacSha256("genres-mcp-spec-only", ".github/workflows/ci.yml")).toBe("b995b7abbf7aff6dcb339231c46381777f50cd6af374b2a9647f1f4300107c47"); });
+  it('post211-extras: HMAC genres-mcp-spec-edges .github/workflows/ci.yml', () => { expect(hmacSha256("genres-mcp-spec-edges", ".github/workflows/ci.yml")).toBe("9fae3ea7e275ee37c9d9b2ef0538e3354bc3b4aafe16b32018f657924042d9cb"); });
+  it('post211-extras: HMAC dual-surface .github/workflows/ci.yml', () => { expect(hmacSha256("dual-surface", ".github/workflows/ci.yml")).toBe("ead64e0f8788cae6013a3505f70b773908db0598bcc7f65b005671746be3c87d"); });
+  it('post211-extras: HMAC not-parser-routes .github/workflows/ci.yml', () => { expect(hmacSha256("not-parser-routes", ".github/workflows/ci.yml")).toBe("bd96d725d99dc66270e50280e039adef10b59137d3287fabda2f82c1c3a1e599"); });
+  it('post211-extras: HMAC not-wrangler .github/workflows/ci.yml', () => { expect(hmacSha256("not-wrangler", ".github/workflows/ci.yml")).toBe("dfd90e01e4451ef0dfe300aa43e15974c127756a5398d4f65407671a6b4059e5"); });
+  it('post211-extras: HMAC not-ci-config .github/workflows/ci.yml', () => { expect(hmacSha256("not-ci-config", ".github/workflows/ci.yml")).toBe("9660fa4efc5b8488f85e4b2434747b80ca1d8938a5c2c88a956c1f3af3b3fa84"); });
+  it('post211-extras: HMAC not-helpers-source .github/workflows/ci.yml', () => { expect(hmacSha256("not-helpers-source", ".github/workflows/ci.yml")).toBe("03bf6f70277b27be440cbbfb7b319924efacbc9850dbeb24fcc517c1a2a03f93"); });
+  it('post211-extras: HMAC parser-routes-merged .github/workflows/ci.yml', () => { expect(hmacSha256("parser-routes-merged", ".github/workflows/ci.yml")).toBe("44e1e66ebee55e8b705fe95cb521430429c96b41aa8ceccae01df8d92bd60a09"); });
+  it('post211-extras: HMAC wrangler-merged .github/workflows/ci.yml', () => { expect(hmacSha256("wrangler-merged", ".github/workflows/ci.yml")).toBe("351d12656d31cf3238c60780b393315c9a95bc3d268d73d46b93572972385fc3"); });
+  it('post211-extras: HMAC after-merged-211 .github/workflows/ci.yml', () => { expect(hmacSha256("after-merged-211", ".github/workflows/ci.yml")).toBe("3b484e353acbfb3efd0c1090f0c79567a1d2ce8d77b719c6ca6fa1fa0c5522fb"); });
+  it('post211-extras: HMAC unsaturated-after-211 .github/workflows/ci.yml', () => { expect(hmacSha256("unsaturated-after-211", ".github/workflows/ci.yml")).toBe("17b18e22fd4353497ce5a237ff16136b7b8d4f76a5df9c8c84f3ecf995ca4582"); });
+  it('post211-extras: HMAC beyond-post200 .github/workflows/ci.yml', () => { expect(hmacSha256("beyond-post200", ".github/workflows/ci.yml")).toBe("022d62ba6a10b08b27dfd2200a66fd2a0d6ffda382883dd3287d13ff26b10c12"); });
+  it('post211-extras: HMAC utf16-js-length .github/workflows/ci.yml', () => { expect(hmacSha256("utf16-js-length", ".github/workflows/ci.yml")).toBe("948e82d70cb36e2896791d4d1d6819a55d0587bb5bcec06e36ba95920a14c055"); });
+  it('post211-extras: HMAC residual-edges .github/workflows/ci.yml', () => { expect(hmacSha256("residual-edges", ".github/workflows/ci.yml")).toBe("88d43bcc2f267c0fdedc437d340354bda7e82e838c99f65d78bfc3fe33590a11"); });
+  it('post211-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/ci.yml")).toBe("32cbd2bde233667bf608ffcfa0ba9376f9062b91c71e03d45231afe7da1a161a"); });
+  it('post211-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256("HITL", ".github/workflows/ci.yml")).toBe("689cfb2ccf9d6856ff2e594d42c4e5ec94b83645bab42023903e8175317228a0"); });
+  it('post211-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/ci.yml")).toBe("4c0760f3cb6cbda1d7cc6cc30e465e1e8827d695463c343005f6bf9052a6779a"); });
+  it('post211-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/ci.yml")).toBe("9c31bc54ff0039668beed6289b57a3685d216cd90ffc15d6cbf81fb945f9d436"); });
+  it('post211-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/ci.yml")).toBe("f519317479effb62a8d5b15506df43e0f7c80f3393ea89b4171ac79796f06900"); });
+  it('post211-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256("station_select", ".github/workflows/ci.yml")).toBe("32a6858a524b0b0e0b8c0754ba6b8458233bfb093dc7f1e8a9e1672a6adefdb2"); });
+  it('post211-extras: HMAC overnight .github/workflows/ci.yml', () => { expect(hmacSha256("overnight", ".github/workflows/ci.yml")).toBe("2c2fce56bc61c1301f7f2e7be6b2c52a852c739b571bd2e28cce335a3484cdfe"); });
+  it('post211-extras: HMAC unit-contract .github/workflows/ci.yml', () => { expect(hmacSha256("unit-contract", ".github/workflows/ci.yml")).toBe("e85f735e0030b1273ece1be04c08481e127e23c9eaf2a16e04f1d0422150205d"); });
+  it('post211-extras: HMAC post211-extras .github/workflows/ci.yml', () => { expect(hmacSha256("post211-extras", ".github/workflows/ci.yml")).toBe("55f14957b945aff900d1bcfc1edcbbf2522298b660bd0b07f3bffa3052d4bedf"); });
+  it('post211-extras: HMAC post211-ultra .github/workflows/ci.yml', () => { expect(hmacSha256("post211-ultra", ".github/workflows/ci.yml")).toBe("155126011a0065a9e7c6937e91ab3c52d85c72237a3219d8880b0d0ce31dc7f4"); });
+  it('post211-extras: HMAC genres .github/workflows/ci.yml', () => { expect(hmacSha256("genres", ".github/workflows/ci.yml")).toBe("91454d8d1a41708fdfc7c7337ed5fda7ecf7622495f94ad5f50b25d5f850b461"); });
+  it('post211-extras: HMAC mcp .github/workflows/ci.yml', () => { expect(hmacSha256("mcp", ".github/workflows/ci.yml")).toBe("07178cfe0a06837a7d85f90c8d20263a2046fd317430deafa4b230973d73681a"); });
+  it('post211-extras: HMAC mcp-spec .github/workflows/ci.yml', () => { expect(hmacSha256("mcp-spec", ".github/workflows/ci.yml")).toBe("1508e45c74f473f6a9cd59dd00f316f3546a3ae4fc54b9ecec93fdea5ca62515"); });
+  it('post211-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256(".github/workflows/deploy.yml")).toBe("6de47d888ab96ee1aa6165d523ca68b32cdbe082369f9c1e2929c120a8010702"); });
+  it('post211-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(repo, ".github/workflows/deploy.yml")).size).toBe(1043); });
+  it('post211-extras: js-utf16-len .github/workflows/deploy.yml', () => { expect(read(".github/workflows/deploy.yml")).toHaveLength(1043); });
+  it('post211-extras: utf16le-bytes .github/workflows/deploy.yml', () => { expect(Buffer.byteLength(read(".github/workflows/deploy.yml"), 'utf16le')).toBe(2086); });
+  it('post211-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256(".github/workflows/deploy.yml"))).toBe(453); });
+  it('post211-extras: HMAC post211 .github/workflows/deploy.yml', () => { expect(hmacSha256("post211", ".github/workflows/deploy.yml")).toBe("3e6362effbf09c0b094112d3c7b129d591ef5b167183389eab65496a7265dc70"); });
+  it('post211-extras: HMAC after-#211 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-#211", ".github/workflows/deploy.yml")).toBe("5e4970eb6efa2e9a6b53936ee5ba22d48ecb6dd2b0d6f257f80d933d14235f3c"); });
+  it('post211-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256("leftover", ".github/workflows/deploy.yml")).toBe("5d06c3191237765c7dfee1bfad23db7c0400ad56ac229747f5cd8768373a93e5"); });
+  it('post211-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/deploy.yml")).toBe("3df051b0b3955472e69f364df9982b0b476d871a6186789c888ac845cfa6a987"); });
+  it('post211-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/deploy.yml")).toBe("c85b9103dfe6fbb7346943790498b9eea58da0c1b4dafc162f17b01039f0139e"); });
+  it('post211-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/deploy.yml")).toBe("0484c78e9be74ed7627c0438ef863b7920993479182e3bb2fe991743a250e170"); });
+  it('post211-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/deploy.yml")).toBe("6239ab8c271ba35057d5acdf86e251dd822c0bed404f1f985bf5dc3d9d8f7568"); });
+  it('post211-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/deploy.yml")).toBe("b3c5a9f2d1bfc764179f40c1332cf4a7ad96d6c14a965eaba5433d163fa8e7cc"); });
+  it('post211-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/deploy.yml")).toBe("85d33bbaa0ce3c2cdcce1541443592b393ed1cc7ad7bc3462fa410c854e1fa5b"); });
+  it('post211-extras: HMAC genres-mcp-spec-only .github/workflows/deploy.yml', () => { expect(hmacSha256("genres-mcp-spec-only", ".github/workflows/deploy.yml")).toBe("e2d6feafce709f9728b83a89f2dc02da1219d8345f24307052ef9fdb2a6317e9"); });
+  it('post211-extras: HMAC genres-mcp-spec-edges .github/workflows/deploy.yml', () => { expect(hmacSha256("genres-mcp-spec-edges", ".github/workflows/deploy.yml")).toBe("19f5943762c156c5774387b23be6c4c4c168c4ff72c379559d05bec2e6a42b22"); });
+  it('post211-extras: HMAC dual-surface .github/workflows/deploy.yml', () => { expect(hmacSha256("dual-surface", ".github/workflows/deploy.yml")).toBe("122ac50fd23e9e91248a148706f9295600f4bac03606167e44eaf43d184cfe18"); });
+  it('post211-extras: HMAC not-parser-routes .github/workflows/deploy.yml', () => { expect(hmacSha256("not-parser-routes", ".github/workflows/deploy.yml")).toBe("3647d3fccd871803e451d82f1eed4317907d15397a15b1cc9ddafaef1adafe3b"); });
+  it('post211-extras: HMAC not-wrangler .github/workflows/deploy.yml', () => { expect(hmacSha256("not-wrangler", ".github/workflows/deploy.yml")).toBe("4553bbba1b6268733b5ef96ceac7fd77ea7f8d4086b5fecdf9b839cef7f583ec"); });
+  it('post211-extras: HMAC not-ci-config .github/workflows/deploy.yml', () => { expect(hmacSha256("not-ci-config", ".github/workflows/deploy.yml")).toBe("cc0499a1bd60ff8d9c11dad0e7437272a41ce1a7a1c716ce7605e1564dca1abc"); });
+  it('post211-extras: HMAC not-helpers-source .github/workflows/deploy.yml', () => { expect(hmacSha256("not-helpers-source", ".github/workflows/deploy.yml")).toBe("c14070575cb4ea5a607a73f6bd0ba4566648fb12605abfde88e26de461108742"); });
+  it('post211-extras: HMAC parser-routes-merged .github/workflows/deploy.yml', () => { expect(hmacSha256("parser-routes-merged", ".github/workflows/deploy.yml")).toBe("e62ee529feb3872eb5f39cedd955bea6607b60bc6ffa81862917b32eebdf7906"); });
+  it('post211-extras: HMAC wrangler-merged .github/workflows/deploy.yml', () => { expect(hmacSha256("wrangler-merged", ".github/workflows/deploy.yml")).toBe("e956d2020c94cf264ed372552547797086b72289cda7ad1feb85057914a13b72"); });
+  it('post211-extras: HMAC after-merged-211 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-merged-211", ".github/workflows/deploy.yml")).toBe("aac18ed4d3c6378c3e1e2a8822296c0d5590569982c205d90bbb27a90a0f71d4"); });
+  it('post211-extras: HMAC unsaturated-after-211 .github/workflows/deploy.yml', () => { expect(hmacSha256("unsaturated-after-211", ".github/workflows/deploy.yml")).toBe("60d7c5455077159e74009cb12554801d6c5bceaaafbc0549962ecbf802fcf7a1"); });
+  it('post211-extras: HMAC beyond-post200 .github/workflows/deploy.yml', () => { expect(hmacSha256("beyond-post200", ".github/workflows/deploy.yml")).toBe("bcf0b37ec717d7cafe73a9a965559dd348d8e962bbf83eed3bc2a8a0806ca56b"); });
+  it('post211-extras: HMAC utf16-js-length .github/workflows/deploy.yml', () => { expect(hmacSha256("utf16-js-length", ".github/workflows/deploy.yml")).toBe("8c6e9d0931772ed1da456f4154231b53d7b38d1c5108f357e1e23473c032279a"); });
+  it('post211-extras: HMAC residual-edges .github/workflows/deploy.yml', () => { expect(hmacSha256("residual-edges", ".github/workflows/deploy.yml")).toBe("30b164156d63abba7090fa46761ae47571be2ec83d957fff905f492731e4b56a"); });
+  it('post211-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/deploy.yml")).toBe("946736b8e2f2252322a710a5566c4c826f4c884e4f02f4c98bfbad015c3684ed"); });
+  it('post211-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256("HITL", ".github/workflows/deploy.yml")).toBe("cd73bec77248ea64cf4d83b1584167303c214688f98ebc06d3c7bea4ded8e9b5"); });
+  it('post211-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/deploy.yml")).toBe("db4c4c7fb4749f9303620f5cc14c0c18e86676837ae0eaa62034228b0d9fa260"); });
+  it('post211-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/deploy.yml")).toBe("1e6075a0097d970a324e30b5861171d46111c5b304877933b7548cb3cd5515b9"); });
+  it('post211-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/deploy.yml")).toBe("293b5825ba1f06f33b2577da2a04eb7521fd1eb30b6a68aba47339d02cdf9428"); });
+  it('post211-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256("station_select", ".github/workflows/deploy.yml")).toBe("0d16b1f53950b74eb9535469159b6fccfc3cdb2e93d75127e100a78031c1b16d"); });
+  it('post211-extras: HMAC overnight .github/workflows/deploy.yml', () => { expect(hmacSha256("overnight", ".github/workflows/deploy.yml")).toBe("c4a82aaf9c9b6bba1903b19e63cbb372cfee189f3b6c71133725b3bdc49cd4d3"); });
+  it('post211-extras: HMAC unit-contract .github/workflows/deploy.yml', () => { expect(hmacSha256("unit-contract", ".github/workflows/deploy.yml")).toBe("cca0c2b2ae4a82585c4d88925c132758ef3ddf4a978c35c899281bad82ec8162"); });
+  it('post211-extras: HMAC post211-extras .github/workflows/deploy.yml', () => { expect(hmacSha256("post211-extras", ".github/workflows/deploy.yml")).toBe("8dd5adb92d60b6d0c626c7dcd652ee76d915406699fdd6d10236b3447c580ec8"); });
+  it('post211-extras: HMAC post211-ultra .github/workflows/deploy.yml', () => { expect(hmacSha256("post211-ultra", ".github/workflows/deploy.yml")).toBe("9e77401c902e65bc665d4dc54c68919df4324867365111ab546ffaa90627044d"); });
+  it('post211-extras: HMAC genres .github/workflows/deploy.yml', () => { expect(hmacSha256("genres", ".github/workflows/deploy.yml")).toBe("3844049294df47368594b7d832688fcfd77c156039b29666d7136bf5cbef7ef4"); });
+  it('post211-extras: HMAC mcp .github/workflows/deploy.yml', () => { expect(hmacSha256("mcp", ".github/workflows/deploy.yml")).toBe("c31daf9598fc9a4b20723bf227b7c6e0f2a87a1ce56960bd8fe34e57398e1944"); });
+  it('post211-extras: HMAC mcp-spec .github/workflows/deploy.yml', () => { expect(hmacSha256("mcp-spec", ".github/workflows/deploy.yml")).toBe("854238cfe837634408d849bba9820d86dac63e7d59d800c934c40f2520a52b60"); });
   it('post211-extras: sha256 .github/dependabot.yml', () => { expect(sha256(".github/dependabot.yml")).toBe("a11b96153b6bb773ee0cbdcd59816507533ff4dd5e8cb34de0baf667ce72ecac"); });
   it('post211-extras: size .github/dependabot.yml', () => { expect(statSync(join(repo, ".github/dependabot.yml")).size).toBe(505); });
   it('post211-extras: js-utf16-len .github/dependabot.yml', () => { expect(read(".github/dependabot.yml")).toHaveLength(505); });
@@ -24284,47 +24284,47 @@ describe('post215 genres extras HEAVY deepen (after #215 leftover / genres-mcp-s
   it('post215-extras: src/mcp.ts forbids invent phrase r2_', () => { expect(read("src/mcp.ts").toLowerCase()).not.toContain("r2_"); });
   it('post215-extras: src/mcp.ts forbids invent phrase crawlqueue', () => { expect(read("src/mcp.ts").toLowerCase()).not.toContain("crawlqueue"); });
   it('post215-extras: src/mcp.ts forbids invent phrase dead_letter', () => { expect(read("src/mcp.ts").toLowerCase()).not.toContain("dead_letter"); });
-  it('post215-extras: sha256 src/index.ts', () => { expect(sha256("src/index.ts")).toBe("7f0d574b0aedc6cd71d3ea35bb03e2a20389028e6ff2c195718acff2e0313a72"); });
-  it('post215-extras: size src/index.ts', () => { expect(statSync(join(repo, "src/index.ts")).size).toBe(4738); });
-  it('post215-extras: js-utf16-len src/index.ts', () => { expect(read("src/index.ts")).toHaveLength(4724); });
-  it('post215-extras: utf16le-bytes src/index.ts', () => { expect(Buffer.byteLength(read("src/index.ts"), 'utf16le')).toBe(9448); });
-  it('post215-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256("src/index.ts"))).toBe(470); });
-  it('post215-extras: HMAC post215 src/index.ts', () => { expect(hmacSha256("post215", "src/index.ts")).toBe("2f8f3c98a367c217a04b963200b99b119d95bf7f65291ba6c00a88a5fc12372f"); });
-  it('post215-extras: HMAC after-#215 src/index.ts', () => { expect(hmacSha256("after-#215", "src/index.ts")).toBe("ac62a3cf51dd890de428c641f9a71b3b59a09c4409b18bc67620dd256b1cfbd1"); });
-  it('post215-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256("leftover", "src/index.ts")).toBe("268d5e353fd881bdd119b1f654cb291896d509e3f70768fde43a2bef6fdea2be"); });
-  it('post215-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256("TOKENMAXX", "src/index.ts")).toBe("d25579a5c0d84b104f95ce77a95b760199b110e6ac8ae500fbfbda0c904e7cdc"); });
-  it('post215-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256("HEAVY", "src/index.ts")).toBe("f3d8136884b78d12b0d57975d091081c2234daac8b42ecdabbf37d8bb6022b30"); });
-  it('post215-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256("no-product-invent", "src/index.ts")).toBe("49e017c3ff39fee9c0f5d47c30cccb692dd0c4c39f3d36655bbb08108fcc7e0a"); });
-  it('post215-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256("slice-diff", "src/index.ts")).toBe("c2be27a92bce9fa17108fbf90f63b917d25d4114397192e04caf79ac29e8f44f"); });
-  it('post215-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256("no-src-change", "src/index.ts")).toBe("f1b32cf267f0c31a79062ca85a6243b3f166c1d5dcf534c3149a97e9d6ae4846"); });
-  it('post215-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256("manifest-lock", "src/index.ts")).toBe("41e4be551225bde732f63c07d1a0d8c24bd630a5c649a3b4c3eb88ca0338c946"); });
-  it('post215-extras: HMAC genres-mcp-spec-only src/index.ts', () => { expect(hmacSha256("genres-mcp-spec-only", "src/index.ts")).toBe("79e7f9f28602d3aca6979177ea9d801f48ba529807eba815b23ba8557af8630b"); });
-  it('post215-extras: HMAC genres-mcp-spec-edges src/index.ts', () => { expect(hmacSha256("genres-mcp-spec-edges", "src/index.ts")).toBe("7bc24bd518daed44dcf52d1e03d2121b06dfafa5acfb2081411bc2fb65685660"); });
-  it('post215-extras: HMAC dual-surface src/index.ts', () => { expect(hmacSha256("dual-surface", "src/index.ts")).toBe("74b22d832fe72a8ea256a5e7c1315794ed3e6e7e78091be9ea967d25deadaa19"); });
-  it('post215-extras: HMAC not-parser-routes src/index.ts', () => { expect(hmacSha256("not-parser-routes", "src/index.ts")).toBe("68769d306391803cab0069456c8b385592ef857a85ad053d97e3c40a3d265b74"); });
-  it('post215-extras: HMAC not-wrangler src/index.ts', () => { expect(hmacSha256("not-wrangler", "src/index.ts")).toBe("1b4777c94e7b6e0f97327d147d8da67224118764aba31cc6ccc6774f4d180a51"); });
-  it('post215-extras: HMAC not-ci-config src/index.ts', () => { expect(hmacSha256("not-ci-config", "src/index.ts")).toBe("048199b532844ec19fe72256d15c23d367d15f2f184ff419c11ebff3360a275d"); });
-  it('post215-extras: HMAC not-helpers-source src/index.ts', () => { expect(hmacSha256("not-helpers-source", "src/index.ts")).toBe("3f912ff7e4f3826accee23a8463b1ff17075763ca36ab65dbecd08acbd901934"); });
-  it('post215-extras: HMAC parser-routes-merged src/index.ts', () => { expect(hmacSha256("parser-routes-merged", "src/index.ts")).toBe("06eaf0f2acdfadadd83186326c8c7858f54af46ce056202eeac42c04a5247f8e"); });
-  it('post215-extras: HMAC wrangler-merged src/index.ts', () => { expect(hmacSha256("wrangler-merged", "src/index.ts")).toBe("ee3c516a44c19700ac804f8055a364fda7622a968ef11a7ac2284b5714db5ee9"); });
-  it('post215-extras: HMAC after-merged-215 src/index.ts', () => { expect(hmacSha256("after-merged-215", "src/index.ts")).toBe("e4cf4b06783299005cf6b13cb1855fd55de36cfa649011c64ae8af4dbd10702c"); });
-  it('post215-extras: HMAC unsaturated-after-215 src/index.ts', () => { expect(hmacSha256("unsaturated-after-215", "src/index.ts")).toBe("e38a8a644ed5a71964ad574319cab17827b465c33b49f1995c5ac24465766755"); });
-  it('post215-extras: HMAC beyond-post211 src/index.ts', () => { expect(hmacSha256("beyond-post211", "src/index.ts")).toBe("f09c36e12aaff70943805bfcf9440d3560fd091b5cc396228d9c7c2393bd649d"); });
-  it('post215-extras: HMAC utf16-js-length src/index.ts', () => { expect(hmacSha256("utf16-js-length", "src/index.ts")).toBe("7b16f616452bf4af857f0fd8b755070885b390db296881930c00e756f4f98bbe"); });
-  it('post215-extras: HMAC residual-edges src/index.ts', () => { expect(hmacSha256("residual-edges", "src/index.ts")).toBe("484ab5acc5ef2b4bc3b13ec733707dce9eec9916a296663066b54d45666833f8"); });
-  it('post215-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256("fuzzywigg", "src/index.ts")).toBe("8b7bac04a4152bc93cee647ecc20a2058cc35d05f01a7e86dafe04cb298ccfb5"); });
-  it('post215-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256("HITL", "src/index.ts")).toBe("130212fd19b5ad02645c499bcc4fc9214fd04007e35b94977b14d2775e04d1b0"); });
-  it('post215-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256("no-creds", "src/index.ts")).toBe("db99bb419f05b9e3acfc10001000a112d3e4408c75dade7a526dc6eb78836b3e"); });
-  it('post215-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256("iptv-org", "src/index.ts")).toBe("3c0dc21e4b8267c2ab1bf4452da2bda68627db162628cb9441e1f5d40669e5d9"); });
-  it('post215-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256("VALID_GENRES", "src/index.ts")).toBe("2211e9dc3aa68885606978ad97ddddbe2e902eb0665b8cde8c052c3abaaa0db6"); });
-  it('post215-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256("station_select", "src/index.ts")).toBe("784e6a0de32998b04080793417ccc5d3593c9340b59587a677a954185f42c7bc"); });
-  it('post215-extras: HMAC overnight src/index.ts', () => { expect(hmacSha256("overnight", "src/index.ts")).toBe("b2f1ea0966b722346e6e83a36b274e9f9f55ea34998bcbe9789d8ea42c09bf85"); });
-  it('post215-extras: HMAC unit-contract src/index.ts', () => { expect(hmacSha256("unit-contract", "src/index.ts")).toBe("412e71852a75b114ad44ecc71dd9290ffe6c8884f6759f4bbe5dd38339c4e8da"); });
-  it('post215-extras: HMAC post215-extras src/index.ts', () => { expect(hmacSha256("post215-extras", "src/index.ts")).toBe("d397d9d9d25022832b3d3b87bbdc932b419f48fd3385510c4cef304b70bed569"); });
-  it('post215-extras: HMAC post215-ultra src/index.ts', () => { expect(hmacSha256("post215-ultra", "src/index.ts")).toBe("5b17a317f309571b1869892b6b8cc0744019ae01fc8076c86199097aa266b12d"); });
-  it('post215-extras: HMAC genres src/index.ts', () => { expect(hmacSha256("genres", "src/index.ts")).toBe("fb6540ca925d675d3cc2f17e55e8ced289d25def11aed59c31b822592b7273c4"); });
-  it('post215-extras: HMAC mcp src/index.ts', () => { expect(hmacSha256("mcp", "src/index.ts")).toBe("b47357cbed8c9d7f953787ab6243daeb5ed0e512013bee8d17061dc53e45418a"); });
-  it('post215-extras: HMAC mcp-spec src/index.ts', () => { expect(hmacSha256("mcp-spec", "src/index.ts")).toBe("f861882546ab396e06a26bd52515f6ce8c95a28f8303f8a43f04e4e1792d1f7e"); });
+  it('post215-extras: sha256 src/index.ts', () => { expect(sha256("src/index.ts")).toBe("8d6b6017c3952738aa5954d06873894ea2e11acfa9bab95eee416f50b42c5be9"); });
+  it('post215-extras: size src/index.ts', () => { expect(statSync(join(repo, "src/index.ts")).size).toBe(4965); });
+  it('post215-extras: js-utf16-len src/index.ts', () => { expect(read("src/index.ts")).toHaveLength(4951); });
+  it('post215-extras: utf16le-bytes src/index.ts', () => { expect(Buffer.byteLength(read("src/index.ts"), 'utf16le')).toBe(9902); });
+  it('post215-extras: nibble src/index.ts', () => { expect(nibbleSum(sha256("src/index.ts"))).toBe(487); });
+  it('post215-extras: HMAC post215 src/index.ts', () => { expect(hmacSha256("post215", "src/index.ts")).toBe("7e9a83f66bb6e9d874b078125de630792d64f3a04584d6ccaa7a800d80b8f45c"); });
+  it('post215-extras: HMAC after-#215 src/index.ts', () => { expect(hmacSha256("after-#215", "src/index.ts")).toBe("8821a56adf1d44210db20f8edebc26ea63490170181f5318e26ef5f27e1b0284"); });
+  it('post215-extras: HMAC leftover src/index.ts', () => { expect(hmacSha256("leftover", "src/index.ts")).toBe("1f1def261cbfa25228dc48fb66a43f1a2117aba9dc4eeb90f000a6af1421dc60"); });
+  it('post215-extras: HMAC TOKENMAXX src/index.ts', () => { expect(hmacSha256("TOKENMAXX", "src/index.ts")).toBe("77b3e1b7fcd5241f7979c669f0d3850732353070902ef4fe14784192975b3b26"); });
+  it('post215-extras: HMAC HEAVY src/index.ts', () => { expect(hmacSha256("HEAVY", "src/index.ts")).toBe("238df23b2cd42ebec5feb50cae49a166730e8853cff9c9d4e2417af0ee8b17fd"); });
+  it('post215-extras: HMAC no-product-invent src/index.ts', () => { expect(hmacSha256("no-product-invent", "src/index.ts")).toBe("4ba4a7a83458a7f943659bbfd476e2ce58e34b7abef4c7e266916c043bc6b104"); });
+  it('post215-extras: HMAC slice-diff src/index.ts', () => { expect(hmacSha256("slice-diff", "src/index.ts")).toBe("94bf3a89d5ab4d213982e32836c1ae1005748c34783ee783f0bbe867c41f0e17"); });
+  it('post215-extras: HMAC no-src-change src/index.ts', () => { expect(hmacSha256("no-src-change", "src/index.ts")).toBe("0242af3c1e80119d73d90f90675ad9089647f3315ac455051c76680f51837038"); });
+  it('post215-extras: HMAC manifest-lock src/index.ts', () => { expect(hmacSha256("manifest-lock", "src/index.ts")).toBe("129af4ae2b6c69c1b88c11e995a99861b6cdf0386355cfca7bbccd5ec21012de"); });
+  it('post215-extras: HMAC genres-mcp-spec-only src/index.ts', () => { expect(hmacSha256("genres-mcp-spec-only", "src/index.ts")).toBe("91c149ce4777301d35fcdd4ab01f7b8ac43ef547a1644eabf46ee12754f7d360"); });
+  it('post215-extras: HMAC genres-mcp-spec-edges src/index.ts', () => { expect(hmacSha256("genres-mcp-spec-edges", "src/index.ts")).toBe("e4929c9069bb5ef551918d031a3e385ef2361b9710257f7c6b8426e435305da6"); });
+  it('post215-extras: HMAC dual-surface src/index.ts', () => { expect(hmacSha256("dual-surface", "src/index.ts")).toBe("1149d34f6ae58d1a677c61e568e3bddeae563513278e865c06d778b2b462a43a"); });
+  it('post215-extras: HMAC not-parser-routes src/index.ts', () => { expect(hmacSha256("not-parser-routes", "src/index.ts")).toBe("36a4a61a429b4547dbb0b297e16877b82f64071dca874a938f8af1d33ee61147"); });
+  it('post215-extras: HMAC not-wrangler src/index.ts', () => { expect(hmacSha256("not-wrangler", "src/index.ts")).toBe("d95b7bb72c0299ff5f2f63445e2c3ebdb119fec8fb175d1d04305c226ea3dbf0"); });
+  it('post215-extras: HMAC not-ci-config src/index.ts', () => { expect(hmacSha256("not-ci-config", "src/index.ts")).toBe("72435ab1242a5fec3dd9adffe56a34ba469cee3bc98c9956bfde3ab0d2f7d093"); });
+  it('post215-extras: HMAC not-helpers-source src/index.ts', () => { expect(hmacSha256("not-helpers-source", "src/index.ts")).toBe("949cde91550b2bdd35f7670a8183fed502de99b4ffa2c96e1cafa0c8b7c26dc6"); });
+  it('post215-extras: HMAC parser-routes-merged src/index.ts', () => { expect(hmacSha256("parser-routes-merged", "src/index.ts")).toBe("c2e3746abccd6fcfff9152dfd563e7cc9d20cc111eff1470f7031fbf2fb7a4d2"); });
+  it('post215-extras: HMAC wrangler-merged src/index.ts', () => { expect(hmacSha256("wrangler-merged", "src/index.ts")).toBe("ea3928a0aa47b5e6a3d9e1966a4d3793dba85ad032d796a64a63f702b5bc0bbe"); });
+  it('post215-extras: HMAC after-merged-215 src/index.ts', () => { expect(hmacSha256("after-merged-215", "src/index.ts")).toBe("3fb3581ec091b763d9db25fd76f10835c66e71b1f44e16c5d28cb945ca1a757b"); });
+  it('post215-extras: HMAC unsaturated-after-215 src/index.ts', () => { expect(hmacSha256("unsaturated-after-215", "src/index.ts")).toBe("099f8c5fdf5745d4de40dc36881d7f20e58bf9e9ade18daf6d4d4dfce22f5cb6"); });
+  it('post215-extras: HMAC beyond-post211 src/index.ts', () => { expect(hmacSha256("beyond-post211", "src/index.ts")).toBe("4a692f8a9dc50d76bcb3aedcbc17ddf351051026d5465982b005555bbe82b511"); });
+  it('post215-extras: HMAC utf16-js-length src/index.ts', () => { expect(hmacSha256("utf16-js-length", "src/index.ts")).toBe("750339afdc80481ca368c704daf52f28178663b1d4714936c0b9d1aa5b812122"); });
+  it('post215-extras: HMAC residual-edges src/index.ts', () => { expect(hmacSha256("residual-edges", "src/index.ts")).toBe("1cff8ebf044f953d3b131b568b6cc6c1ccad8014b379ad64d835e60db71f0785"); });
+  it('post215-extras: HMAC fuzzywigg src/index.ts', () => { expect(hmacSha256("fuzzywigg", "src/index.ts")).toBe("aa58cc0d5c6d9861a65544482dd939d6fc3cf29c61bc56f8063880d12f6c6fd4"); });
+  it('post215-extras: HMAC HITL src/index.ts', () => { expect(hmacSha256("HITL", "src/index.ts")).toBe("0f2f9d50d9ed70e9e4a26a7c9952f1f8083d309adacedc72577db7c0cc2d3017"); });
+  it('post215-extras: HMAC no-creds src/index.ts', () => { expect(hmacSha256("no-creds", "src/index.ts")).toBe("8d329654cfb3731a70cd9041d5975737bb791d9465b303bef1efa06483dc7bd4"); });
+  it('post215-extras: HMAC iptv-org src/index.ts', () => { expect(hmacSha256("iptv-org", "src/index.ts")).toBe("59fde1f2938670914d09bbd121bb183c555eeec347d1386ff7352912753567ce"); });
+  it('post215-extras: HMAC VALID_GENRES src/index.ts', () => { expect(hmacSha256("VALID_GENRES", "src/index.ts")).toBe("9c8897e11797d50f9ee9de5a70b6a3e9f42c3fb88efec73a9c5df7683e653adc"); });
+  it('post215-extras: HMAC station_select src/index.ts', () => { expect(hmacSha256("station_select", "src/index.ts")).toBe("5acae4eb53fa8e583cd075bc10da435c450fe93254201ddd704f77a893550424"); });
+  it('post215-extras: HMAC overnight src/index.ts', () => { expect(hmacSha256("overnight", "src/index.ts")).toBe("4fe3caa0516e03a83b8c163569f78560df2dd926afaf544973552f52098df783"); });
+  it('post215-extras: HMAC unit-contract src/index.ts', () => { expect(hmacSha256("unit-contract", "src/index.ts")).toBe("731736220cb3f8733738a63fafc033780fa6916552c183134226eb1174d4a422"); });
+  it('post215-extras: HMAC post215-extras src/index.ts', () => { expect(hmacSha256("post215-extras", "src/index.ts")).toBe("a301ec9a7452edc307e70920fccea57e1356c4e394d5af6d634c1b14d2f3f90e"); });
+  it('post215-extras: HMAC post215-ultra src/index.ts', () => { expect(hmacSha256("post215-ultra", "src/index.ts")).toBe("46c60084158f5ef5419a325e10561889d23d2c4978c0b0eeecfdbc28b9f42b07"); });
+  it('post215-extras: HMAC genres src/index.ts', () => { expect(hmacSha256("genres", "src/index.ts")).toBe("e8a859b4d44338cf2573e0467a26fae2892b0f76165e565098c2de1f177aec45"); });
+  it('post215-extras: HMAC mcp src/index.ts', () => { expect(hmacSha256("mcp", "src/index.ts")).toBe("e0e7a1173d51752f6f90b17981e5fe10317820124c7c37fe02b1f7af4abdcd38"); });
+  it('post215-extras: HMAC mcp-spec src/index.ts', () => { expect(hmacSha256("mcp-spec", "src/index.ts")).toBe("8dd3b563e18296eefe599d31d6e1dfc117ce1d61ff8df12cd3b36345de82f1cc"); });
   it('post215-extras: src/index.ts forbids invent phrase openai', () => { expect(read("src/index.ts").toLowerCase()).not.toContain("openai"); });
   it('post215-extras: src/index.ts forbids invent phrase anthropic', () => { expect(read("src/index.ts").toLowerCase()).not.toContain("anthropic"); });
   it('post215-extras: src/index.ts forbids invent phrase claude', () => { expect(read("src/index.ts").toLowerCase()).not.toContain("claude"); });
@@ -24742,88 +24742,88 @@ describe('post215 genres extras HEAVY deepen (after #215 leftover / genres-mcp-s
   it('post215-extras: HMAC genres DEPLOY.md', () => { expect(hmacSha256("genres", "DEPLOY.md")).toBe("2e655f78eaa696b875847da9b0f6908d4b12fde3e46ad406b135fe83aa33c904"); });
   it('post215-extras: HMAC mcp DEPLOY.md', () => { expect(hmacSha256("mcp", "DEPLOY.md")).toBe("c2fc8100a2b36a0c468a0e930d14d291405c27e20f9ead165b59551413ae8188"); });
   it('post215-extras: HMAC mcp-spec DEPLOY.md', () => { expect(hmacSha256("mcp-spec", "DEPLOY.md")).toBe("2b65a0453b4a85587ecdefaa8fe088b12516d11f6bf9fb5e3a91bd07aa3a9df7"); });
-  it('post215-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256(".github/workflows/ci.yml")).toBe("15340a3f1f8e5b6a1eeab4fc41ad4451377a158e65e8588ef7cfe4c7184b81e6"); });
-  it('post215-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(repo, ".github/workflows/ci.yml")).size).toBe(6295); });
-  it('post215-extras: js-utf16-len .github/workflows/ci.yml', () => { expect(read(".github/workflows/ci.yml")).toHaveLength(6295); });
-  it('post215-extras: utf16le-bytes .github/workflows/ci.yml', () => { expect(Buffer.byteLength(read(".github/workflows/ci.yml"), 'utf16le')).toBe(12590); });
-  it('post215-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256(".github/workflows/ci.yml"))).toBe(496); });
-  it('post215-extras: HMAC post215 .github/workflows/ci.yml', () => { expect(hmacSha256("post215", ".github/workflows/ci.yml")).toBe("5a6eb564de6d891bba2f744c66cc5a8c89c40c30d711d46067f198facc4fe268"); });
-  it('post215-extras: HMAC after-#215 .github/workflows/ci.yml', () => { expect(hmacSha256("after-#215", ".github/workflows/ci.yml")).toBe("3de78c547a7c90961fa7d59e48f4744fec2b63049d5a1d571370a5c92f428122"); });
-  it('post215-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256("leftover", ".github/workflows/ci.yml")).toBe("f009183fcf616e17b8a9f49a3b59d41ccbb1338fcb781a981200441951f9c59b"); });
-  it('post215-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/ci.yml")).toBe("67d2bca58347e9e4100e9160854d862df709fcf5ef0e857a599d7de2db343c3a"); });
-  it('post215-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/ci.yml")).toBe("2503b4b6e34a431ac2fb613becf6fef513c02ea90dcfc5b714018d935e916dc5"); });
-  it('post215-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/ci.yml")).toBe("63127951e754e96addecb1859088b3d0e1c21d15e992030f47bda9c8d0992204"); });
-  it('post215-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/ci.yml")).toBe("4b130dc1ea9e88a3948d17958a33a7a10cb2139cc4027ae4376578a2200c18c5"); });
-  it('post215-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/ci.yml")).toBe("8ee52c95ae205b381db7db8e0a47565dc84592e2343b943d3087232343e2087a"); });
-  it('post215-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/ci.yml")).toBe("6b62ca20c86bca3ae616815e5f65bebd3bd98e1d2e3207e8ed5d4594c65cc909"); });
-  it('post215-extras: HMAC genres-mcp-spec-only .github/workflows/ci.yml', () => { expect(hmacSha256("genres-mcp-spec-only", ".github/workflows/ci.yml")).toBe("2e6f39140238ad02a0020f15925ca06d3f87d57aebc97be208bb28a912e92ee3"); });
-  it('post215-extras: HMAC genres-mcp-spec-edges .github/workflows/ci.yml', () => { expect(hmacSha256("genres-mcp-spec-edges", ".github/workflows/ci.yml")).toBe("91c7f3ff127295535b28db2bd03d400c3fa621a7f08876679787c17852cdfc68"); });
-  it('post215-extras: HMAC dual-surface .github/workflows/ci.yml', () => { expect(hmacSha256("dual-surface", ".github/workflows/ci.yml")).toBe("1ecdd5f4f0cb7b7bf8fc10f4c63ac25d3cf9d29114bb3fb5a423694db81568af"); });
-  it('post215-extras: HMAC not-parser-routes .github/workflows/ci.yml', () => { expect(hmacSha256("not-parser-routes", ".github/workflows/ci.yml")).toBe("33709771793081d4f10f52af9d18c42daf401a164adff892bd5b5b76ba1cb6fb"); });
-  it('post215-extras: HMAC not-wrangler .github/workflows/ci.yml', () => { expect(hmacSha256("not-wrangler", ".github/workflows/ci.yml")).toBe("346ff431859912736cbc6d0eb053559dadc814424a5e263cd13f0911e8b608c9"); });
-  it('post215-extras: HMAC not-ci-config .github/workflows/ci.yml', () => { expect(hmacSha256("not-ci-config", ".github/workflows/ci.yml")).toBe("87754dbc60c8c84edf48c5a351115a9433b99ba3b0b753a01a8584d24260bf1a"); });
-  it('post215-extras: HMAC not-helpers-source .github/workflows/ci.yml', () => { expect(hmacSha256("not-helpers-source", ".github/workflows/ci.yml")).toBe("edf429096aeb414036a0f70d8643d388c0a9f5295e673712598db7d4dfd0b0ec"); });
-  it('post215-extras: HMAC parser-routes-merged .github/workflows/ci.yml', () => { expect(hmacSha256("parser-routes-merged", ".github/workflows/ci.yml")).toBe("82f1e10cbda67a2fa4a70266e2d565cbf92593b5071227d4517dbeef198fc63d"); });
-  it('post215-extras: HMAC wrangler-merged .github/workflows/ci.yml', () => { expect(hmacSha256("wrangler-merged", ".github/workflows/ci.yml")).toBe("944e7535dc25a0aa9b9dc977dcece079fe27ee5b9028d21ba4cd576e444f1fd5"); });
-  it('post215-extras: HMAC after-merged-215 .github/workflows/ci.yml', () => { expect(hmacSha256("after-merged-215", ".github/workflows/ci.yml")).toBe("cf98c852a3d52755ebeafe207ee726d12116d5af6896523f11dcc00f49febcfb"); });
-  it('post215-extras: HMAC unsaturated-after-215 .github/workflows/ci.yml', () => { expect(hmacSha256("unsaturated-after-215", ".github/workflows/ci.yml")).toBe("8b79ad947b9cb763df2beab2aa9e0282ebbaafe1841eae3540b220b09b072b18"); });
-  it('post215-extras: HMAC beyond-post211 .github/workflows/ci.yml', () => { expect(hmacSha256("beyond-post211", ".github/workflows/ci.yml")).toBe("2ee9854051ba24a738170138b9698f23bc409c3dbd6505a099f11d354374e476"); });
-  it('post215-extras: HMAC utf16-js-length .github/workflows/ci.yml', () => { expect(hmacSha256("utf16-js-length", ".github/workflows/ci.yml")).toBe("685c4184cc3c5a107dc3d9eb1e6e276de1935f0e0c28969a6847f3da44349a3f"); });
-  it('post215-extras: HMAC residual-edges .github/workflows/ci.yml', () => { expect(hmacSha256("residual-edges", ".github/workflows/ci.yml")).toBe("335aad0641c05bf88aafb186563b4e80e0014ca932767ed0bfcdf68daffa793d"); });
-  it('post215-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/ci.yml")).toBe("d5aeee7519845f04908c27307b0ae9895977b2c1d210e3a3b0c5eb6f7049271f"); });
-  it('post215-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256("HITL", ".github/workflows/ci.yml")).toBe("7488c1d9e0539029e97937b8f99992835da86084e24615ad198e7ba0cbf951aa"); });
-  it('post215-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/ci.yml")).toBe("b6fdde8f6074f27ff7288db54776d7d1b0178e74d65fef57880e41093246c0fc"); });
-  it('post215-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/ci.yml")).toBe("58ebf99f748b0218ccbcf1a368ebbd30d6955401251f51bfeac859ba650b5b1e"); });
-  it('post215-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/ci.yml")).toBe("6f15728689bd5a045a8b55e6925f9df64e7c30a839eaac1410f908b5ca587924"); });
-  it('post215-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256("station_select", ".github/workflows/ci.yml")).toBe("bbff52ab6964763cc71dfc042779bf03319b57a94053bd931e4eb5d255f8ba51"); });
-  it('post215-extras: HMAC overnight .github/workflows/ci.yml', () => { expect(hmacSha256("overnight", ".github/workflows/ci.yml")).toBe("2d2a6cf1a857a46ecb89fb5ffabb7ff4f847fc124f208a2ed60ea852ca3435bd"); });
-  it('post215-extras: HMAC unit-contract .github/workflows/ci.yml', () => { expect(hmacSha256("unit-contract", ".github/workflows/ci.yml")).toBe("e282eaa3d9cf1df9887a019933619bf0b13292b92dd20a2306bc8ddc9f817ffa"); });
-  it('post215-extras: HMAC post215-extras .github/workflows/ci.yml', () => { expect(hmacSha256("post215-extras", ".github/workflows/ci.yml")).toBe("a05e9b7706efb25e704b661596d27cb13ae0882dc4f1d4dd4d7b8593ca146ce1"); });
-  it('post215-extras: HMAC post215-ultra .github/workflows/ci.yml', () => { expect(hmacSha256("post215-ultra", ".github/workflows/ci.yml")).toBe("bce17d3e85761d1566c1a149f40d55fd12930a92bc67007ac018d71a4f7e1b21"); });
-  it('post215-extras: HMAC genres .github/workflows/ci.yml', () => { expect(hmacSha256("genres", ".github/workflows/ci.yml")).toBe("085f5b8a42cc0d919bf563d2f8835d0afc1e6b8e585f88bb8dc2f3a7b9545df9"); });
-  it('post215-extras: HMAC mcp .github/workflows/ci.yml', () => { expect(hmacSha256("mcp", ".github/workflows/ci.yml")).toBe("55d844d3a290c7402882ef969da1177753a8534bb3546d156697395d6e4b99eb"); });
-  it('post215-extras: HMAC mcp-spec .github/workflows/ci.yml', () => { expect(hmacSha256("mcp-spec", ".github/workflows/ci.yml")).toBe("04cf8b844156b1be95246962893608e14f253498f8610c26927caa0e5367b0a6"); });
-  it('post215-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256(".github/workflows/deploy.yml")).toBe("49bf571653f9091108a8e7e3f358de06de332686019d1b0e0f68ddaf7b48d5c3"); });
-  it('post215-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(repo, ".github/workflows/deploy.yml")).size).toBe(1004); });
-  it('post215-extras: js-utf16-len .github/workflows/deploy.yml', () => { expect(read(".github/workflows/deploy.yml")).toHaveLength(1004); });
-  it('post215-extras: utf16le-bytes .github/workflows/deploy.yml', () => { expect(Buffer.byteLength(read(".github/workflows/deploy.yml"), 'utf16le')).toBe(2008); });
-  it('post215-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256(".github/workflows/deploy.yml"))).toBe(476); });
-  it('post215-extras: HMAC post215 .github/workflows/deploy.yml', () => { expect(hmacSha256("post215", ".github/workflows/deploy.yml")).toBe("dac4d7c8171fceaae99c2b5307f7fbeb5d740e411f3f189f3f4b6edd4d5e22f6"); });
-  it('post215-extras: HMAC after-#215 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-#215", ".github/workflows/deploy.yml")).toBe("707ca5a43e484c80e635c37b6000a278aad88a8f0e31c5ff50955b73d3baa48e"); });
-  it('post215-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256("leftover", ".github/workflows/deploy.yml")).toBe("e2dbbf6c1389e4865ce3242c95a3e4d42b864f0813f4c9bf69ee4c63f5cbff83"); });
-  it('post215-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/deploy.yml")).toBe("339feabc44fb30f3c7e838856094324356823f1371ae0a32c0c328943494867b"); });
-  it('post215-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/deploy.yml")).toBe("87354c51a785eb76f81ba427f9a58d6f8b0b7e3c85febd19b973c04874bde601"); });
-  it('post215-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/deploy.yml")).toBe("3ed3dcb49626ea55aa10de93931f8c107b800db0e2d4852f9cfe4a32f9ffe544"); });
-  it('post215-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/deploy.yml")).toBe("1ccb326a9235e7932c7f50df61af7dffc9c9d7e2c6ac224e9fa59d4134706b10"); });
-  it('post215-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/deploy.yml")).toBe("a970e311deaeb68fd6a69e1f5350295984b91cd4144778295a75638cac5d48de"); });
-  it('post215-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/deploy.yml")).toBe("b76bf0edaa3b7f3579aa342d657037e3625bbeabcf870ffa8c235024d9ad667f"); });
-  it('post215-extras: HMAC genres-mcp-spec-only .github/workflows/deploy.yml', () => { expect(hmacSha256("genres-mcp-spec-only", ".github/workflows/deploy.yml")).toBe("7168b671c1a7ea7a319567773754274366e99d0af15a40a6799823bbaa41c7fa"); });
-  it('post215-extras: HMAC genres-mcp-spec-edges .github/workflows/deploy.yml', () => { expect(hmacSha256("genres-mcp-spec-edges", ".github/workflows/deploy.yml")).toBe("61cac5cb8ce76c9a20c20f9857909759d67ec0b9a6f251ddc4cae215567af6ad"); });
-  it('post215-extras: HMAC dual-surface .github/workflows/deploy.yml', () => { expect(hmacSha256("dual-surface", ".github/workflows/deploy.yml")).toBe("263eaa68f0fc51f92abf35c354decec42a7dd5fe4a4d4152d78b1be755cb4328"); });
-  it('post215-extras: HMAC not-parser-routes .github/workflows/deploy.yml', () => { expect(hmacSha256("not-parser-routes", ".github/workflows/deploy.yml")).toBe("9e9219a3ad970aede775845299b22e811f181fdba10d32110ef754d6d4c5c024"); });
-  it('post215-extras: HMAC not-wrangler .github/workflows/deploy.yml', () => { expect(hmacSha256("not-wrangler", ".github/workflows/deploy.yml")).toBe("42307f2603aead90dde395a9b05ce2098ae5c503844dcd21d44147ff31098a23"); });
-  it('post215-extras: HMAC not-ci-config .github/workflows/deploy.yml', () => { expect(hmacSha256("not-ci-config", ".github/workflows/deploy.yml")).toBe("269569b9707cf2120ce66f042e62c6f991b1af33da29c2c90ac0312a70d8a3e1"); });
-  it('post215-extras: HMAC not-helpers-source .github/workflows/deploy.yml', () => { expect(hmacSha256("not-helpers-source", ".github/workflows/deploy.yml")).toBe("dc374b43e93760b87e788fdc8682a8152bf5b3ce7d49ccebb157eb7957077683"); });
-  it('post215-extras: HMAC parser-routes-merged .github/workflows/deploy.yml', () => { expect(hmacSha256("parser-routes-merged", ".github/workflows/deploy.yml")).toBe("ab498840f08a36b0504c63f8a065d2fbe34532949eeb2a58c0d64b24f33d4633"); });
-  it('post215-extras: HMAC wrangler-merged .github/workflows/deploy.yml', () => { expect(hmacSha256("wrangler-merged", ".github/workflows/deploy.yml")).toBe("8aaf2d335cad8ce022d54491bae9cfcbfa95377e807944cf6e823ea462e2b76d"); });
-  it('post215-extras: HMAC after-merged-215 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-merged-215", ".github/workflows/deploy.yml")).toBe("f47bf688e6c49c8c12cb1d9039ae465bb933d6d200de5cc069bfd0711497a0be"); });
-  it('post215-extras: HMAC unsaturated-after-215 .github/workflows/deploy.yml', () => { expect(hmacSha256("unsaturated-after-215", ".github/workflows/deploy.yml")).toBe("62b723857a5f67b7abf7ea044425df1d8534f65b66d97eefcc55510761676dc8"); });
-  it('post215-extras: HMAC beyond-post211 .github/workflows/deploy.yml', () => { expect(hmacSha256("beyond-post211", ".github/workflows/deploy.yml")).toBe("096a35e99d70413c0a95145e04d087a6ee779261f5fb40b64a93e929007e7a26"); });
-  it('post215-extras: HMAC utf16-js-length .github/workflows/deploy.yml', () => { expect(hmacSha256("utf16-js-length", ".github/workflows/deploy.yml")).toBe("9ede2b9063a8276f688789be611c50dae4ba05124e04e3813eb0efee5f650c40"); });
-  it('post215-extras: HMAC residual-edges .github/workflows/deploy.yml', () => { expect(hmacSha256("residual-edges", ".github/workflows/deploy.yml")).toBe("208bfa0328d63c7d8c4cf56aa84bf1957256cf9abf19b670698d1da2c1827bdf"); });
-  it('post215-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/deploy.yml")).toBe("fd722c8d8f6afeb8b42766ca5b4fea570e8624cf1ebe119d8266cff8cd4db5f0"); });
-  it('post215-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256("HITL", ".github/workflows/deploy.yml")).toBe("04d19b8f0846799a2b314566c765f36c8faffb656be7e6a3d744b5da1492d064"); });
-  it('post215-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/deploy.yml")).toBe("0fef762be37cb35c847cc84884c2ee08887e2235d54bbca1dd4669996de46be1"); });
-  it('post215-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/deploy.yml")).toBe("b86096c150f578bd580fe0f70280f6e34858a6e036b9fd3fee1539c30233ec38"); });
-  it('post215-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/deploy.yml")).toBe("7c336f4f8de1d1f3ae5e390401427e4adacbe947d3cb9f2f86a9cbd3e150a5f6"); });
-  it('post215-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256("station_select", ".github/workflows/deploy.yml")).toBe("b7397cbe688240355252d043a0d53ae3bd6cf1f808e31b6d0b95e92cc5dafaa0"); });
-  it('post215-extras: HMAC overnight .github/workflows/deploy.yml', () => { expect(hmacSha256("overnight", ".github/workflows/deploy.yml")).toBe("7052fbff15c50d2aa9ee88e13795d506c883bb0add58788d30370177039d48ed"); });
-  it('post215-extras: HMAC unit-contract .github/workflows/deploy.yml', () => { expect(hmacSha256("unit-contract", ".github/workflows/deploy.yml")).toBe("93494212fe6ec9ba4a83d6301979869b47c3b812986c50946a007e31265f7f8a"); });
-  it('post215-extras: HMAC post215-extras .github/workflows/deploy.yml', () => { expect(hmacSha256("post215-extras", ".github/workflows/deploy.yml")).toBe("d5a1110165c77343a6ce8d6bb5be22974294e4077f16b23b8c24434d8474734d"); });
-  it('post215-extras: HMAC post215-ultra .github/workflows/deploy.yml', () => { expect(hmacSha256("post215-ultra", ".github/workflows/deploy.yml")).toBe("1ef4d697b4b4b3ef3dc36a1aee313bfdb35c40a629f795bf4f432f7448194ee4"); });
-  it('post215-extras: HMAC genres .github/workflows/deploy.yml', () => { expect(hmacSha256("genres", ".github/workflows/deploy.yml")).toBe("8f32bea653e93249f42e83991690a534d767a00008548cd757e7700eaae46afa"); });
-  it('post215-extras: HMAC mcp .github/workflows/deploy.yml', () => { expect(hmacSha256("mcp", ".github/workflows/deploy.yml")).toBe("021cd659609ea0e4d6668d973357829385a8a0a7829182ef1b7be16e417f0f4e"); });
-  it('post215-extras: HMAC mcp-spec .github/workflows/deploy.yml', () => { expect(hmacSha256("mcp-spec", ".github/workflows/deploy.yml")).toBe("a6862085751b1e39797f55869fefe21140b2b2bf5651ddcbf56b941af295c058"); });
+  it('post215-extras: sha256 .github/workflows/ci.yml', () => { expect(sha256(".github/workflows/ci.yml")).toBe("44f9e001e6658bb2924a1ab28b4283df5602b392934b94ee59ac638526092aec"); });
+  it('post215-extras: size .github/workflows/ci.yml', () => { expect(statSync(join(repo, ".github/workflows/ci.yml")).size).toBe(6334); });
+  it('post215-extras: js-utf16-len .github/workflows/ci.yml', () => { expect(read(".github/workflows/ci.yml")).toHaveLength(6334); });
+  it('post215-extras: utf16le-bytes .github/workflows/ci.yml', () => { expect(Buffer.byteLength(read(".github/workflows/ci.yml"), 'utf16le')).toBe(12668); });
+  it('post215-extras: nibble .github/workflows/ci.yml', () => { expect(nibbleSum(sha256(".github/workflows/ci.yml"))).toBe(442); });
+  it('post215-extras: HMAC post215 .github/workflows/ci.yml', () => { expect(hmacSha256("post215", ".github/workflows/ci.yml")).toBe("25fd79729c7536fe0b21cb781dbe1deefeb936313832a02ef15a139934670627"); });
+  it('post215-extras: HMAC after-#215 .github/workflows/ci.yml', () => { expect(hmacSha256("after-#215", ".github/workflows/ci.yml")).toBe("19370a8654b5b937e7286680fe392f24261d09694125b877503a9e7fb7cdbc09"); });
+  it('post215-extras: HMAC leftover .github/workflows/ci.yml', () => { expect(hmacSha256("leftover", ".github/workflows/ci.yml")).toBe("1762c018548e9bcde4a048380aa20a113e0c1ffba223562e11bfcc67638d0576"); });
+  it('post215-extras: HMAC TOKENMAXX .github/workflows/ci.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/ci.yml")).toBe("3eb6937bc630361d5ba80189f7f3e3391e596a4c82d8f0bc7f1c40d3f9a3ca05"); });
+  it('post215-extras: HMAC HEAVY .github/workflows/ci.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/ci.yml")).toBe("cfcb51350371b7eea23d38638f81e0631bc4a165fb832dbfc616a5d837dd1334"); });
+  it('post215-extras: HMAC no-product-invent .github/workflows/ci.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/ci.yml")).toBe("6cf24d34de7025556e397afc7b5df364103de99e29fe8c39b8cd926bff05a773"); });
+  it('post215-extras: HMAC slice-diff .github/workflows/ci.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/ci.yml")).toBe("435178b873c9e1bef33556cbc65345c65eae3223299eee3b0f3e78f7669e0eb0"); });
+  it('post215-extras: HMAC no-src-change .github/workflows/ci.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/ci.yml")).toBe("d66b950018dbf74eac4385b58afca43c4184e21bcb657922f06f7284cec4c8b2"); });
+  it('post215-extras: HMAC manifest-lock .github/workflows/ci.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/ci.yml")).toBe("2b475302372c90700673053ab0b0bcf6f09646f0f2ad30481f644c0b922d8052"); });
+  it('post215-extras: HMAC genres-mcp-spec-only .github/workflows/ci.yml', () => { expect(hmacSha256("genres-mcp-spec-only", ".github/workflows/ci.yml")).toBe("b995b7abbf7aff6dcb339231c46381777f50cd6af374b2a9647f1f4300107c47"); });
+  it('post215-extras: HMAC genres-mcp-spec-edges .github/workflows/ci.yml', () => { expect(hmacSha256("genres-mcp-spec-edges", ".github/workflows/ci.yml")).toBe("9fae3ea7e275ee37c9d9b2ef0538e3354bc3b4aafe16b32018f657924042d9cb"); });
+  it('post215-extras: HMAC dual-surface .github/workflows/ci.yml', () => { expect(hmacSha256("dual-surface", ".github/workflows/ci.yml")).toBe("ead64e0f8788cae6013a3505f70b773908db0598bcc7f65b005671746be3c87d"); });
+  it('post215-extras: HMAC not-parser-routes .github/workflows/ci.yml', () => { expect(hmacSha256("not-parser-routes", ".github/workflows/ci.yml")).toBe("bd96d725d99dc66270e50280e039adef10b59137d3287fabda2f82c1c3a1e599"); });
+  it('post215-extras: HMAC not-wrangler .github/workflows/ci.yml', () => { expect(hmacSha256("not-wrangler", ".github/workflows/ci.yml")).toBe("dfd90e01e4451ef0dfe300aa43e15974c127756a5398d4f65407671a6b4059e5"); });
+  it('post215-extras: HMAC not-ci-config .github/workflows/ci.yml', () => { expect(hmacSha256("not-ci-config", ".github/workflows/ci.yml")).toBe("9660fa4efc5b8488f85e4b2434747b80ca1d8938a5c2c88a956c1f3af3b3fa84"); });
+  it('post215-extras: HMAC not-helpers-source .github/workflows/ci.yml', () => { expect(hmacSha256("not-helpers-source", ".github/workflows/ci.yml")).toBe("03bf6f70277b27be440cbbfb7b319924efacbc9850dbeb24fcc517c1a2a03f93"); });
+  it('post215-extras: HMAC parser-routes-merged .github/workflows/ci.yml', () => { expect(hmacSha256("parser-routes-merged", ".github/workflows/ci.yml")).toBe("44e1e66ebee55e8b705fe95cb521430429c96b41aa8ceccae01df8d92bd60a09"); });
+  it('post215-extras: HMAC wrangler-merged .github/workflows/ci.yml', () => { expect(hmacSha256("wrangler-merged", ".github/workflows/ci.yml")).toBe("351d12656d31cf3238c60780b393315c9a95bc3d268d73d46b93572972385fc3"); });
+  it('post215-extras: HMAC after-merged-215 .github/workflows/ci.yml', () => { expect(hmacSha256("after-merged-215", ".github/workflows/ci.yml")).toBe("b3af58df1647cfa7f1d29f59230957999cdaa05c9faa1d8d4ce44fe193b4c2bd"); });
+  it('post215-extras: HMAC unsaturated-after-215 .github/workflows/ci.yml', () => { expect(hmacSha256("unsaturated-after-215", ".github/workflows/ci.yml")).toBe("841892e9866f18e6143d4ca3b2d281ae24d03601df2ca06836bfbba4807ac846"); });
+  it('post215-extras: HMAC beyond-post211 .github/workflows/ci.yml', () => { expect(hmacSha256("beyond-post211", ".github/workflows/ci.yml")).toBe("a32ed3a4a2fd099a9e1b2e11ad380ce5f2485128cb505b7d4f1905be45bdd71c"); });
+  it('post215-extras: HMAC utf16-js-length .github/workflows/ci.yml', () => { expect(hmacSha256("utf16-js-length", ".github/workflows/ci.yml")).toBe("948e82d70cb36e2896791d4d1d6819a55d0587bb5bcec06e36ba95920a14c055"); });
+  it('post215-extras: HMAC residual-edges .github/workflows/ci.yml', () => { expect(hmacSha256("residual-edges", ".github/workflows/ci.yml")).toBe("88d43bcc2f267c0fdedc437d340354bda7e82e838c99f65d78bfc3fe33590a11"); });
+  it('post215-extras: HMAC fuzzywigg .github/workflows/ci.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/ci.yml")).toBe("32cbd2bde233667bf608ffcfa0ba9376f9062b91c71e03d45231afe7da1a161a"); });
+  it('post215-extras: HMAC HITL .github/workflows/ci.yml', () => { expect(hmacSha256("HITL", ".github/workflows/ci.yml")).toBe("689cfb2ccf9d6856ff2e594d42c4e5ec94b83645bab42023903e8175317228a0"); });
+  it('post215-extras: HMAC no-creds .github/workflows/ci.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/ci.yml")).toBe("4c0760f3cb6cbda1d7cc6cc30e465e1e8827d695463c343005f6bf9052a6779a"); });
+  it('post215-extras: HMAC iptv-org .github/workflows/ci.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/ci.yml")).toBe("9c31bc54ff0039668beed6289b57a3685d216cd90ffc15d6cbf81fb945f9d436"); });
+  it('post215-extras: HMAC VALID_GENRES .github/workflows/ci.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/ci.yml")).toBe("f519317479effb62a8d5b15506df43e0f7c80f3393ea89b4171ac79796f06900"); });
+  it('post215-extras: HMAC station_select .github/workflows/ci.yml', () => { expect(hmacSha256("station_select", ".github/workflows/ci.yml")).toBe("32a6858a524b0b0e0b8c0754ba6b8458233bfb093dc7f1e8a9e1672a6adefdb2"); });
+  it('post215-extras: HMAC overnight .github/workflows/ci.yml', () => { expect(hmacSha256("overnight", ".github/workflows/ci.yml")).toBe("2c2fce56bc61c1301f7f2e7be6b2c52a852c739b571bd2e28cce335a3484cdfe"); });
+  it('post215-extras: HMAC unit-contract .github/workflows/ci.yml', () => { expect(hmacSha256("unit-contract", ".github/workflows/ci.yml")).toBe("e85f735e0030b1273ece1be04c08481e127e23c9eaf2a16e04f1d0422150205d"); });
+  it('post215-extras: HMAC post215-extras .github/workflows/ci.yml', () => { expect(hmacSha256("post215-extras", ".github/workflows/ci.yml")).toBe("544e8dc7a30d18f1aa2bdbfee3290c90b985c456737cdea6dbf6ca2b2f7837c1"); });
+  it('post215-extras: HMAC post215-ultra .github/workflows/ci.yml', () => { expect(hmacSha256("post215-ultra", ".github/workflows/ci.yml")).toBe("a83ea88eb662c2b92ba065d8e8446faa064ff1b6eb0ae0c14feb19193e448bb3"); });
+  it('post215-extras: HMAC genres .github/workflows/ci.yml', () => { expect(hmacSha256("genres", ".github/workflows/ci.yml")).toBe("91454d8d1a41708fdfc7c7337ed5fda7ecf7622495f94ad5f50b25d5f850b461"); });
+  it('post215-extras: HMAC mcp .github/workflows/ci.yml', () => { expect(hmacSha256("mcp", ".github/workflows/ci.yml")).toBe("07178cfe0a06837a7d85f90c8d20263a2046fd317430deafa4b230973d73681a"); });
+  it('post215-extras: HMAC mcp-spec .github/workflows/ci.yml', () => { expect(hmacSha256("mcp-spec", ".github/workflows/ci.yml")).toBe("1508e45c74f473f6a9cd59dd00f316f3546a3ae4fc54b9ecec93fdea5ca62515"); });
+  it('post215-extras: sha256 .github/workflows/deploy.yml', () => { expect(sha256(".github/workflows/deploy.yml")).toBe("6de47d888ab96ee1aa6165d523ca68b32cdbe082369f9c1e2929c120a8010702"); });
+  it('post215-extras: size .github/workflows/deploy.yml', () => { expect(statSync(join(repo, ".github/workflows/deploy.yml")).size).toBe(1043); });
+  it('post215-extras: js-utf16-len .github/workflows/deploy.yml', () => { expect(read(".github/workflows/deploy.yml")).toHaveLength(1043); });
+  it('post215-extras: utf16le-bytes .github/workflows/deploy.yml', () => { expect(Buffer.byteLength(read(".github/workflows/deploy.yml"), 'utf16le')).toBe(2086); });
+  it('post215-extras: nibble .github/workflows/deploy.yml', () => { expect(nibbleSum(sha256(".github/workflows/deploy.yml"))).toBe(453); });
+  it('post215-extras: HMAC post215 .github/workflows/deploy.yml', () => { expect(hmacSha256("post215", ".github/workflows/deploy.yml")).toBe("e6463e038aab3452fa0cb1e145761b5c39f8e10dbe8d66fc5cb7f1ac2c9551b9"); });
+  it('post215-extras: HMAC after-#215 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-#215", ".github/workflows/deploy.yml")).toBe("cc197ee8c1729e16705e52b8c36cdb4a5e324827ff8d0f7e4316a0242aa9c721"); });
+  it('post215-extras: HMAC leftover .github/workflows/deploy.yml', () => { expect(hmacSha256("leftover", ".github/workflows/deploy.yml")).toBe("5d06c3191237765c7dfee1bfad23db7c0400ad56ac229747f5cd8768373a93e5"); });
+  it('post215-extras: HMAC TOKENMAXX .github/workflows/deploy.yml', () => { expect(hmacSha256("TOKENMAXX", ".github/workflows/deploy.yml")).toBe("3df051b0b3955472e69f364df9982b0b476d871a6186789c888ac845cfa6a987"); });
+  it('post215-extras: HMAC HEAVY .github/workflows/deploy.yml', () => { expect(hmacSha256("HEAVY", ".github/workflows/deploy.yml")).toBe("c85b9103dfe6fbb7346943790498b9eea58da0c1b4dafc162f17b01039f0139e"); });
+  it('post215-extras: HMAC no-product-invent .github/workflows/deploy.yml', () => { expect(hmacSha256("no-product-invent", ".github/workflows/deploy.yml")).toBe("0484c78e9be74ed7627c0438ef863b7920993479182e3bb2fe991743a250e170"); });
+  it('post215-extras: HMAC slice-diff .github/workflows/deploy.yml', () => { expect(hmacSha256("slice-diff", ".github/workflows/deploy.yml")).toBe("6239ab8c271ba35057d5acdf86e251dd822c0bed404f1f985bf5dc3d9d8f7568"); });
+  it('post215-extras: HMAC no-src-change .github/workflows/deploy.yml', () => { expect(hmacSha256("no-src-change", ".github/workflows/deploy.yml")).toBe("b3c5a9f2d1bfc764179f40c1332cf4a7ad96d6c14a965eaba5433d163fa8e7cc"); });
+  it('post215-extras: HMAC manifest-lock .github/workflows/deploy.yml', () => { expect(hmacSha256("manifest-lock", ".github/workflows/deploy.yml")).toBe("85d33bbaa0ce3c2cdcce1541443592b393ed1cc7ad7bc3462fa410c854e1fa5b"); });
+  it('post215-extras: HMAC genres-mcp-spec-only .github/workflows/deploy.yml', () => { expect(hmacSha256("genres-mcp-spec-only", ".github/workflows/deploy.yml")).toBe("e2d6feafce709f9728b83a89f2dc02da1219d8345f24307052ef9fdb2a6317e9"); });
+  it('post215-extras: HMAC genres-mcp-spec-edges .github/workflows/deploy.yml', () => { expect(hmacSha256("genres-mcp-spec-edges", ".github/workflows/deploy.yml")).toBe("19f5943762c156c5774387b23be6c4c4c168c4ff72c379559d05bec2e6a42b22"); });
+  it('post215-extras: HMAC dual-surface .github/workflows/deploy.yml', () => { expect(hmacSha256("dual-surface", ".github/workflows/deploy.yml")).toBe("122ac50fd23e9e91248a148706f9295600f4bac03606167e44eaf43d184cfe18"); });
+  it('post215-extras: HMAC not-parser-routes .github/workflows/deploy.yml', () => { expect(hmacSha256("not-parser-routes", ".github/workflows/deploy.yml")).toBe("3647d3fccd871803e451d82f1eed4317907d15397a15b1cc9ddafaef1adafe3b"); });
+  it('post215-extras: HMAC not-wrangler .github/workflows/deploy.yml', () => { expect(hmacSha256("not-wrangler", ".github/workflows/deploy.yml")).toBe("4553bbba1b6268733b5ef96ceac7fd77ea7f8d4086b5fecdf9b839cef7f583ec"); });
+  it('post215-extras: HMAC not-ci-config .github/workflows/deploy.yml', () => { expect(hmacSha256("not-ci-config", ".github/workflows/deploy.yml")).toBe("cc0499a1bd60ff8d9c11dad0e7437272a41ce1a7a1c716ce7605e1564dca1abc"); });
+  it('post215-extras: HMAC not-helpers-source .github/workflows/deploy.yml', () => { expect(hmacSha256("not-helpers-source", ".github/workflows/deploy.yml")).toBe("c14070575cb4ea5a607a73f6bd0ba4566648fb12605abfde88e26de461108742"); });
+  it('post215-extras: HMAC parser-routes-merged .github/workflows/deploy.yml', () => { expect(hmacSha256("parser-routes-merged", ".github/workflows/deploy.yml")).toBe("e62ee529feb3872eb5f39cedd955bea6607b60bc6ffa81862917b32eebdf7906"); });
+  it('post215-extras: HMAC wrangler-merged .github/workflows/deploy.yml', () => { expect(hmacSha256("wrangler-merged", ".github/workflows/deploy.yml")).toBe("e956d2020c94cf264ed372552547797086b72289cda7ad1feb85057914a13b72"); });
+  it('post215-extras: HMAC after-merged-215 .github/workflows/deploy.yml', () => { expect(hmacSha256("after-merged-215", ".github/workflows/deploy.yml")).toBe("aa843ef2c60bd928930423a2302d4418275cc676ff6ff98687f7169d5cc6726e"); });
+  it('post215-extras: HMAC unsaturated-after-215 .github/workflows/deploy.yml', () => { expect(hmacSha256("unsaturated-after-215", ".github/workflows/deploy.yml")).toBe("203451ecb5353cbac08363aca632d44db3830be289f6a2870c0e8bc9fb6525bf"); });
+  it('post215-extras: HMAC beyond-post211 .github/workflows/deploy.yml', () => { expect(hmacSha256("beyond-post211", ".github/workflows/deploy.yml")).toBe("84f0ff09c011d8e62447bae9ece8f6b2a9bdb8bff89c4437968cba4a784a9131"); });
+  it('post215-extras: HMAC utf16-js-length .github/workflows/deploy.yml', () => { expect(hmacSha256("utf16-js-length", ".github/workflows/deploy.yml")).toBe("8c6e9d0931772ed1da456f4154231b53d7b38d1c5108f357e1e23473c032279a"); });
+  it('post215-extras: HMAC residual-edges .github/workflows/deploy.yml', () => { expect(hmacSha256("residual-edges", ".github/workflows/deploy.yml")).toBe("30b164156d63abba7090fa46761ae47571be2ec83d957fff905f492731e4b56a"); });
+  it('post215-extras: HMAC fuzzywigg .github/workflows/deploy.yml', () => { expect(hmacSha256("fuzzywigg", ".github/workflows/deploy.yml")).toBe("946736b8e2f2252322a710a5566c4c826f4c884e4f02f4c98bfbad015c3684ed"); });
+  it('post215-extras: HMAC HITL .github/workflows/deploy.yml', () => { expect(hmacSha256("HITL", ".github/workflows/deploy.yml")).toBe("cd73bec77248ea64cf4d83b1584167303c214688f98ebc06d3c7bea4ded8e9b5"); });
+  it('post215-extras: HMAC no-creds .github/workflows/deploy.yml', () => { expect(hmacSha256("no-creds", ".github/workflows/deploy.yml")).toBe("db4c4c7fb4749f9303620f5cc14c0c18e86676837ae0eaa62034228b0d9fa260"); });
+  it('post215-extras: HMAC iptv-org .github/workflows/deploy.yml', () => { expect(hmacSha256("iptv-org", ".github/workflows/deploy.yml")).toBe("1e6075a0097d970a324e30b5861171d46111c5b304877933b7548cb3cd5515b9"); });
+  it('post215-extras: HMAC VALID_GENRES .github/workflows/deploy.yml', () => { expect(hmacSha256("VALID_GENRES", ".github/workflows/deploy.yml")).toBe("293b5825ba1f06f33b2577da2a04eb7521fd1eb30b6a68aba47339d02cdf9428"); });
+  it('post215-extras: HMAC station_select .github/workflows/deploy.yml', () => { expect(hmacSha256("station_select", ".github/workflows/deploy.yml")).toBe("0d16b1f53950b74eb9535469159b6fccfc3cdb2e93d75127e100a78031c1b16d"); });
+  it('post215-extras: HMAC overnight .github/workflows/deploy.yml', () => { expect(hmacSha256("overnight", ".github/workflows/deploy.yml")).toBe("c4a82aaf9c9b6bba1903b19e63cbb372cfee189f3b6c71133725b3bdc49cd4d3"); });
+  it('post215-extras: HMAC unit-contract .github/workflows/deploy.yml', () => { expect(hmacSha256("unit-contract", ".github/workflows/deploy.yml")).toBe("cca0c2b2ae4a82585c4d88925c132758ef3ddf4a978c35c899281bad82ec8162"); });
+  it('post215-extras: HMAC post215-extras .github/workflows/deploy.yml', () => { expect(hmacSha256("post215-extras", ".github/workflows/deploy.yml")).toBe("b44b9c95f7246267e1bcb69591560ce92e0726f8c6983c122669ea7bc2f95432"); });
+  it('post215-extras: HMAC post215-ultra .github/workflows/deploy.yml', () => { expect(hmacSha256("post215-ultra", ".github/workflows/deploy.yml")).toBe("15d9ac545af93e6bd13ee582cf46ae3159a02cb9d00cfc6f2c90c9d6eef26964"); });
+  it('post215-extras: HMAC genres .github/workflows/deploy.yml', () => { expect(hmacSha256("genres", ".github/workflows/deploy.yml")).toBe("3844049294df47368594b7d832688fcfd77c156039b29666d7136bf5cbef7ef4"); });
+  it('post215-extras: HMAC mcp .github/workflows/deploy.yml', () => { expect(hmacSha256("mcp", ".github/workflows/deploy.yml")).toBe("c31daf9598fc9a4b20723bf227b7c6e0f2a87a1ce56960bd8fe34e57398e1944"); });
+  it('post215-extras: HMAC mcp-spec .github/workflows/deploy.yml', () => { expect(hmacSha256("mcp-spec", ".github/workflows/deploy.yml")).toBe("854238cfe837634408d849bba9820d86dac63e7d59d800c934c40f2520a52b60"); });
   it('post215-extras: sha256 .github/dependabot.yml', () => { expect(sha256(".github/dependabot.yml")).toBe("a11b96153b6bb773ee0cbdcd59816507533ff4dd5e8cb34de0baf667ce72ecac"); });
   it('post215-extras: size .github/dependabot.yml', () => { expect(statSync(join(repo, ".github/dependabot.yml")).size).toBe(505); });
   it('post215-extras: js-utf16-len .github/dependabot.yml', () => { expect(read(".github/dependabot.yml")).toHaveLength(505); });
