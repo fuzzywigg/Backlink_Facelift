@@ -42,10 +42,10 @@ async function callGemini(
   const prompt = `You are Backlink, an AI radio curator. Given this list of radio stations and the user's request, pick the top 3 stations with a short editorial blurb (1-2 sentences max). Be specific about what makes each station right for the mood. Return JSON only: [{"name": "...", "url": "...", "logo": "...", "editorial": "...", "genre": "..."}]\n\nUser request: ${query}\n\nAvailable stations:\n${stationList}`;
 
   const resp = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${apiKey}`,
+    'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent',
     {
       method: 'POST',
-      headers: { 'content-type': 'application/json' },
+      headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
       body: JSON.stringify({
         contents: [{ parts: [{ text: prompt }] }],
         generationConfig: { maxOutputTokens: 512, temperature: 0.7 },
@@ -131,7 +131,10 @@ app.get('/curate', async (c) => {
   let curated;
   try {
     curated = await callGemini(c.env.GEMINI_API_KEY, stations, genre, mood);
-  } catch {
+  } catch (err) {
+    const detail = err instanceof Error ? err.message : 'unknown error';
+    const safeDetail = detail.split(c.env.GEMINI_API_KEY).join('[redacted]');
+    console.error('Gemini curation failed:', safeDetail);
     // Graceful degradation: return top 5 without editorial
     curated = stations.slice(0, 5).map((s) => ({
       name: s.name,
